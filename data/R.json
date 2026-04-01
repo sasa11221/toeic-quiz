@@ -1,0 +1,721 @@
+{
+  "letter": "R",
+  "vocabulary": [
+    {
+      "word": "Race",
+      "meaning": "賽跑；比"
+    },
+    {
+      "word": "Racial",
+      "meaning": "人種的；種族的"
+    },
+    {
+      "word": "Radical",
+      "meaning": "根本的；基本 的"
+    },
+    {
+      "word": "Radio",
+      "meaning": "無線電；收音機"
+    },
+    {
+      "word": "Radioactive",
+      "meaning": "放射性的"
+    },
+    {
+      "word": "Radius",
+      "meaning": "半徑；半徑距 離"
+    },
+    {
+      "word": "Railroad",
+      "meaning": "鐵路"
+    },
+    {
+      "word": "Raise",
+      "meaning": "舉起；抬起"
+    },
+    {
+      "word": "Random",
+      "meaning": "胡亂的；隨便 的"
+    },
+    {
+      "word": "Randomly",
+      "meaning": "任意地；隨 便地"
+    },
+    {
+      "word": "Range",
+      "meaning": "排，行；一系列"
+    },
+    {
+      "word": "Rank",
+      "meaning": "等級；地位"
+    },
+    {
+      "word": "Rapid",
+      "meaning": "快的；迅速的"
+    },
+    {
+      "word": "Rapidly",
+      "meaning": "很快地；立即"
+    },
+    {
+      "word": "Rare",
+      "meaning": "稀有的；罕見的"
+    },
+    {
+      "word": "Rarely",
+      "meaning": "很少；難得"
+    },
+    {
+      "word": "Rate",
+      "meaning": "比例；率"
+    },
+    {
+      "word": "Rather",
+      "meaning": "相當；頗"
+    },
+    {
+      "word": "Rational",
+      "meaning": "理性的；有理 性的"
+    },
+    {
+      "word": "Reac",
+      "meaning": "抵達；達到"
+    },
+    {
+      "word": "Read",
+      "meaning": "閱讀；攻讀"
+    },
+    {
+      "word": "Reader",
+      "meaning": "讀者"
+    },
+    {
+      "word": "Readership",
+      "meaning": "讀者們"
+    },
+    {
+      "word": "Readiness",
+      "meaning": "準備就緒"
+    },
+    {
+      "word": "Ready",
+      "meaning": "準備好的；願意 的"
+    },
+    {
+      "word": "Realization",
+      "meaning": "領悟；認 識"
+    },
+    {
+      "word": "Realize",
+      "meaning": "領悟；實現"
+    },
+    {
+      "word": "Reason",
+      "meaning": "理由"
+    },
+    {
+      "word": "Reasonable",
+      "meaning": "合理的； 正當的"
+    },
+    {
+      "word": "Rebel",
+      "meaning": "反抗者"
+    },
+    {
+      "word": "Rebellion",
+      "meaning": "反叛；造反； 叛亂"
+    },
+    {
+      "word": "Rebound",
+      "meaning": "彈回；跳回"
+    },
+    {
+      "word": "Rebuild",
+      "meaning": "重建；改建"
+    },
+    {
+      "word": "Recall",
+      "meaning": "回想；回憶"
+    },
+    {
+      "word": "Receipt",
+      "meaning": "收據"
+    },
+    {
+      "word": "Receive",
+      "meaning": "收到；接到"
+    },
+    {
+      "word": "Recent",
+      "meaning": "新近的；最近 的"
+    },
+    {
+      "word": "Recently",
+      "meaning": "最近"
+    },
+    {
+      "word": "Reception",
+      "meaning": "接待；歡迎"
+    },
+    {
+      "word": "Receptionist",
+      "meaning": "接待員"
+    },
+    {
+      "word": "Recharge",
+      "meaning": "再充電於； 再裝填彈藥於"
+    },
+    {
+      "word": "Recipient",
+      "meaning": "接受者；受 領者"
+    },
+    {
+      "word": "Reclaim",
+      "meaning": "使改過；使悔 改"
+    },
+    {
+      "word": "Recognition",
+      "meaning": "認出；識 別"
+    },
+    {
+      "word": "Recognizable",
+      "meaning": "可辨認 的"
+    },
+    {
+      "word": "Recognize",
+      "meaning": "認出；識別"
+    },
+    {
+      "word": "Recommend",
+      "meaning": "推薦"
+    },
+    {
+      "word": "Recommendation",
+      "meaning": "推 薦"
+    },
+    {
+      "word": "Reconsider",
+      "meaning": "重新考慮"
+    },
+    {
+      "word": "Record",
+      "meaning": "記載；記錄"
+    },
+    {
+      "word": "Recover",
+      "meaning": "復原；恢復"
+    },
+    {
+      "word": "Recovery",
+      "meaning": "復原 恢復"
+    },
+    {
+      "word": "Recruit",
+      "meaning": "徵募；僱用"
+    },
+    {
+      "word": "Recruitment",
+      "meaning": "徵募；僱 用"
+    },
+    {
+      "word": "Rectangle",
+      "meaning": "矩形；長方 形"
+    },
+    {
+      "word": "Rectify",
+      "meaning": "矯正；改正"
+    },
+    {
+      "word": "Reduce",
+      "meaning": "減少；縮小"
+    },
+    {
+      "word": "Refer",
+      "meaning": "提到 ; 談論"
+    },
+    {
+      "word": "Reference",
+      "meaning": "提及；參考 文獻"
+    },
+    {
+      "word": "Reflect",
+      "meaning": "反射；照出"
+    },
+    {
+      "word": "Reflection",
+      "meaning": "倒影；反省"
+    },
+    {
+      "word": "Refund",
+      "meaning": "退還；償還"
+    },
+    {
+      "word": "Refurbish",
+      "meaning": "再磨光；刷 新"
+    },
+    {
+      "word": "Refusal",
+      "meaning": "拒絕"
+    },
+    {
+      "word": "Refuse",
+      "meaning": "拒絕"
+    },
+    {
+      "word": "Regard",
+      "meaning": "注重；問候"
+    },
+    {
+      "word": "Regarding",
+      "meaning": "關於； 就⋯⋯而論"
+    },
+    {
+      "word": "Regardless",
+      "meaning": "不顧一切 地"
+    },
+    {
+      "word": "Region",
+      "meaning": "地區；地帶"
+    },
+    {
+      "word": "Registering",
+      "meaning": "登記的； 註冊的"
+    },
+    {
+      "word": "Regular",
+      "meaning": "規則的；有規 律的"
+    },
+    {
+      "word": "Regularly",
+      "meaning": "定期地；有 規律地"
+    },
+    {
+      "word": "Regulate",
+      "meaning": "管理；控制； 校準"
+    },
+    {
+      "word": "Regulation",
+      "meaning": "規章；規則"
+    },
+    {
+      "word": "Rehearsal",
+      "meaning": "排練；試演"
+    },
+    {
+      "word": "Rehearse",
+      "meaning": "排練；排演"
+    },
+    {
+      "word": "Reimburse",
+      "meaning": "償還；歸還"
+    },
+    {
+      "word": "Reimbursement",
+      "meaning": "償還； 退款"
+    },
+    {
+      "word": "Reinforce",
+      "meaning": "增援；加強"
+    },
+    {
+      "word": "Reinforcement",
+      "meaning": "增援； 加強"
+    },
+    {
+      "word": "Reiterate",
+      "meaning": "重做；重申"
+    },
+    {
+      "word": "Reject",
+      "meaning": "拒絕"
+    },
+    {
+      "word": "Rejection",
+      "meaning": "拒絕；反對"
+    },
+    {
+      "word": "Relate",
+      "meaning": "使有聯繫；有關； 涉及"
+    },
+    {
+      "word": "Relation",
+      "meaning": "關係；關聯"
+    },
+    {
+      "word": "Relationship",
+      "meaning": "人際關 係；戀愛關係"
+    },
+    {
+      "word": "Release",
+      "meaning": "釋放；發行"
+    },
+    {
+      "word": "Relevant",
+      "meaning": "有關的；切題 的"
+    },
+    {
+      "word": "Reliable",
+      "meaning": "可信賴的；可 靠的"
+    },
+    {
+      "word": "Relief",
+      "meaning": "緩和；減輕"
+    },
+    {
+      "word": "Relocate",
+      "meaning": "重新安置"
+    },
+    {
+      "word": "Rely",
+      "meaning": "倚靠；依靠"
+    },
+    {
+      "word": "Remain",
+      "meaning": "剩下；餘留"
+    },
+    {
+      "word": "Remake",
+      "meaning": "再製；改造"
+    },
+    {
+      "word": "Remark",
+      "meaning": "談到；評論"
+    },
+    {
+      "word": "Remarkable",
+      "meaning": "非凡的； 卓越的"
+    },
+    {
+      "word": "Remember",
+      "meaning": "記得；記 住"
+    },
+    {
+      "word": "Remind",
+      "meaning": "提醒"
+    },
+    {
+      "word": "Remote",
+      "meaning": "遙遠的；偏僻 的"
+    },
+    {
+      "word": "Remotely",
+      "meaning": "遙遠地；間 接地"
+    },
+    {
+      "word": "Removal",
+      "meaning": "移動；調動； 免職"
+    },
+    {
+      "word": "Remove",
+      "meaning": "移動；調動"
+    },
+    {
+      "word": "Render",
+      "meaning": "使得；提出"
+    },
+    {
+      "word": "Renew",
+      "meaning": "使更新；使復 原"
+    },
+    {
+      "word": "Renewal",
+      "meaning": "更新；復原"
+    },
+    {
+      "word": "Renovation",
+      "meaning": "更新；修 理"
+    },
+    {
+      "word": "Renowned",
+      "meaning": "有名的；有 聲譽的"
+    },
+    {
+      "word": "Rent",
+      "meaning": "租金；租費"
+    },
+    {
+      "word": "Rental",
+      "meaning": "租賃的"
+    },
+    {
+      "word": "Repair",
+      "meaning": "修理；修補"
+    },
+    {
+      "word": "Repeat",
+      "meaning": "重複；重做"
+    },
+    {
+      "word": "Repetition",
+      "meaning": "反覆背誦"
+    },
+    {
+      "word": "Repetitive",
+      "meaning": "重複的"
+    },
+    {
+      "word": "Replace",
+      "meaning": "放置；替代"
+    },
+    {
+      "word": "Replacement",
+      "meaning": "取代； 更換"
+    },
+    {
+      "word": "Replay",
+      "meaning": "重演；重播"
+    },
+    {
+      "word": "Reply",
+      "meaning": "回答；答覆"
+    },
+    {
+      "word": "Report",
+      "meaning": "報導；記述；告 發"
+    },
+    {
+      "word": "Represent",
+      "meaning": "描繪；代表"
+    },
+    {
+      "word": "Representative",
+      "meaning": "代表 性的"
+    },
+    {
+      "word": "Reputation",
+      "meaning": "名譽；名聲"
+    },
+    {
+      "word": "Request",
+      "meaning": "要求；請求"
+    },
+    {
+      "word": "Require",
+      "meaning": "需要；要求"
+    },
+    {
+      "word": "Requirement",
+      "meaning": "需要；必 需品"
+    },
+    {
+      "word": "Reschedule",
+      "meaning": "改期；重 新編排"
+    },
+    {
+      "word": "Research",
+      "meaning": "研究；調查"
+    },
+    {
+      "word": "Resemblance",
+      "meaning": "相似； 相貌相似"
+    },
+    {
+      "word": "Resemble",
+      "meaning": "像；類似"
+    },
+    {
+      "word": "Reservation",
+      "meaning": "預定；保 留"
+    },
+    {
+      "word": "Reserve",
+      "meaning": "儲備；保存"
+    },
+    {
+      "word": "Residence",
+      "meaning": "住所；住宅"
+    },
+    {
+      "word": "Resident",
+      "meaning": "居民"
+    },
+    {
+      "word": "Residential",
+      "meaning": "居住的； 住宅的"
+    },
+    {
+      "word": "Residual",
+      "meaning": "殘留的；剩餘 的"
+    },
+    {
+      "word": "Residue",
+      "meaning": "殘餘；剩餘"
+    },
+    {
+      "word": "Resign",
+      "meaning": "放棄；辭去"
+    },
+    {
+      "word": "Resignation",
+      "meaning": "辭職；放 棄"
+    },
+    {
+      "word": "Resist",
+      "meaning": "抵抗；反抗"
+    },
+    {
+      "word": "Resistance",
+      "meaning": "抵抗；反 抗"
+    },
+    {
+      "word": "Resolute",
+      "meaning": "堅決的；堅定 的"
+    },
+    {
+      "word": "Resolve",
+      "meaning": "解決；決心"
+    },
+    {
+      "word": "Resource",
+      "meaning": "資源；物力"
+    },
+    {
+      "word": "Respect",
+      "meaning": "敬重，尊敬"
+    },
+    {
+      "word": "Respond",
+      "meaning": "回答；答覆"
+    },
+    {
+      "word": "Response",
+      "meaning": "回答；答覆"
+    },
+    {
+      "word": "Responsible",
+      "meaning": "需負責任 的；承擔責任的"
+    },
+    {
+      "word": "Responsive",
+      "meaning": "回答的； 應答的"
+    },
+    {
+      "word": "Restriction",
+      "meaning": "限制；約束"
+    },
+    {
+      "word": "Resume",
+      "meaning": "恢復；重返"
+    },
+    {
+      "word": "Retail",
+      "meaning": "零售"
+    },
+    {
+      "word": "Retailer",
+      "meaning": "零售商；零售 店"
+    },
+    {
+      "word": "Retai",
+      "meaning": "保留；保持"
+    },
+    {
+      "word": "Retainable",
+      "meaning": "能保持的； 可保留的"
+    },
+    {
+      "word": "Retainer",
+      "meaning": "保留者；家臣"
+    },
+    {
+      "word": "Retire",
+      "meaning": "使退卻；使退休"
+    },
+    {
+      "word": "Retirement",
+      "meaning": "退休；退職"
+    },
+    {
+      "word": "Retrieve",
+      "meaning": "重新得到；收 回"
+    },
+    {
+      "word": "Return",
+      "meaning": "返回；歸"
+    },
+    {
+      "word": "Reveal",
+      "meaning": "展現，顯露出"
+    },
+    {
+      "word": "Revenue",
+      "meaning": "收入；稅收"
+    },
+    {
+      "word": "Reverse",
+      "meaning": "相反的；反向 的"
+    },
+    {
+      "word": "Review",
+      "meaning": "批評，評論； 檢閱"
+    },
+    {
+      "word": "Revise",
+      "meaning": "修訂；校訂"
+    },
+    {
+      "word": "Revision",
+      "meaning": "修訂；校訂"
+    },
+    {
+      "word": "Revive",
+      "meaning": "甦醒；復甦"
+    },
+    {
+      "word": "Revolve",
+      "meaning": "旋轉；自轉"
+    },
+    {
+      "word": "Reward",
+      "meaning": "報答；報償"
+    },
+    {
+      "word": "Rigorous",
+      "meaning": "嚴格的；嚴 厲的"
+    },
+    {
+      "word": "Rise",
+      "meaning": "上升；升起"
+    },
+    {
+      "word": "Rival",
+      "meaning": "競爭者；對手"
+    },
+    {
+      "word": "Rivalry",
+      "meaning": "競爭；對抗"
+    },
+    {
+      "word": "Robust",
+      "meaning": "強健的；茁壯 的"
+    },
+    {
+      "word": "Route",
+      "meaning": "路線；路程"
+    },
+    {
+      "word": "Routine",
+      "meaning": "例行公事"
+    },
+    {
+      "word": "Royal",
+      "meaning": "皇家的；盛大的"
+    },
+    {
+      "word": "Royalty",
+      "meaning": "皇族；王位； 王權"
+    },
+    {
+      "word": "Rule",
+      "meaning": "規則；規定"
+    },
+    {
+      "word": "Run",
+      "meaning": "跑；競選"
+    },
+    {
+      "word": "Rush",
+      "meaning": "衝，奔；催促"
+    }
+  ]
+}

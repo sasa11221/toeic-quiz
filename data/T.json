@@ -1,0 +1,385 @@
+{
+  "letter": "T",
+  "vocabulary": [
+    {
+      "word": "Tackle",
+      "meaning": "著手；交涉"
+    },
+    {
+      "word": "Tactful",
+      "meaning": "機智的；圓滑的"
+    },
+    {
+      "word": "Tactic",
+      "meaning": "戰術；策略"
+    },
+    {
+      "word": "Tag",
+      "meaning": "牌子；標籤"
+    },
+    {
+      "word": "Tailor",
+      "meaning": "裁縫師"
+    },
+    {
+      "word": "Take",
+      "meaning": "拿；取；獲得"
+    },
+    {
+      "word": "Takeout",
+      "meaning": "外賣；外賣的"
+    },
+    {
+      "word": "Takeover",
+      "meaning": "接管"
+    },
+    {
+      "word": "Talk",
+      "meaning": "講話；談話"
+    },
+    {
+      "word": "Talkative",
+      "meaning": "多嘴的；健 談的"
+    },
+    {
+      "word": "Tangible",
+      "meaning": "明確的；確鑿 的"
+    },
+    {
+      "word": "Tank",
+      "meaning": "貯水池；坦克"
+    },
+    {
+      "word": "Tap",
+      "meaning": "閥門；塞子"
+    },
+    {
+      "word": "Tape",
+      "meaning": "膠布；錄音帶"
+    },
+    {
+      "word": "Target",
+      "meaning": "靶子；目標"
+    },
+    {
+      "word": "Task",
+      "meaning": "任務；工作"
+    },
+    {
+      "word": "Taste",
+      "meaning": "味覺；味道"
+    },
+    {
+      "word": "Tax",
+      "meaning": "稅金"
+    },
+    {
+      "word": "Tear",
+      "meaning": "撕開；撕裂"
+    },
+    {
+      "word": "Tease",
+      "meaning": "戲弄；逗弄"
+    },
+    {
+      "word": "Technicality",
+      "meaning": "專門性； 學術性"
+    },
+    {
+      "word": "Technician",
+      "meaning": "技術人員； 技師"
+    },
+    {
+      "word": "Technique",
+      "meaning": "技巧；技術； 技法"
+    },
+    {
+      "word": "Technological",
+      "meaning": "技術 （學）的"
+    },
+    {
+      "word": "Technology",
+      "meaning": "技術；科 技"
+    },
+    {
+      "word": "Temper",
+      "meaning": "情緒；性情； 脾氣"
+    },
+    {
+      "word": "Temporary",
+      "meaning": "臨時的；暫 時的"
+    },
+    {
+      "word": "Tenant",
+      "meaning": "房客；承租人"
+    },
+    {
+      "word": "Tender",
+      "meaning": "嫩的；柔軟的"
+    },
+    {
+      "word": "Tense",
+      "meaning": "緊張的；拉緊的"
+    },
+    {
+      "word": "Tension",
+      "meaning": "拉緊；繃緊"
+    },
+    {
+      "word": "Tentative",
+      "meaning": "試驗性的； 嘗試的"
+    },
+    {
+      "word": "Tenure",
+      "meaning": "佔有；佔有權"
+    },
+    {
+      "word": "Term",
+      "meaning": "期；期限；任期"
+    },
+    {
+      "word": "Terminal",
+      "meaning": "末端的；終點 的"
+    },
+    {
+      "word": "Terminology",
+      "meaning": "術語，專 門用語"
+    },
+    {
+      "word": "Terrible",
+      "meaning": "可怕的；嚇人 的"
+    },
+    {
+      "word": "Territory",
+      "meaning": "領土；版圖； 領地"
+    },
+    {
+      "word": "Testify",
+      "meaning": "作證；證實"
+    },
+    {
+      "word": "Testimonial",
+      "meaning": "證明書； 推薦書"
+    },
+    {
+      "word": "Thorough",
+      "meaning": "徹底的；完 全的"
+    },
+    {
+      "word": "Thoroughness",
+      "meaning": "徹底； 完全"
+    },
+    {
+      "word": "Though",
+      "meaning": "雖然；儘管"
+    },
+    {
+      "word": "Thought",
+      "meaning": "思維；思考"
+    },
+    {
+      "word": "Thread",
+      "meaning": "線狀物；頭緒"
+    },
+    {
+      "word": "Threat",
+      "meaning": "威脅；恐嚇"
+    },
+    {
+      "word": "Thrive",
+      "meaning": "興旺；繁榮"
+    },
+    {
+      "word": "Throughout",
+      "meaning": "遍及； 遍布"
+    },
+    {
+      "word": "Thus",
+      "meaning": "如此；這樣"
+    },
+    {
+      "word": "Ticket",
+      "meaning": "票；券"
+    },
+    {
+      "word": "Tie",
+      "meaning": "束縛；約束；平手"
+    },
+    {
+      "word": "Tight",
+      "meaning": "牢固的；緊身的"
+    },
+    {
+      "word": "Time",
+      "meaning": "時間；時光"
+    },
+    {
+      "word": "Timeliness",
+      "meaning": "及時；適時"
+    },
+    {
+      "word": "Titl",
+      "meaning": "標題；題目"
+    },
+    {
+      "word": "Token",
+      "meaning": "標記；標誌；象 徵"
+    },
+    {
+      "word": "Toll",
+      "meaning": "使用費；通行費"
+    },
+    {
+      "word": "Tool",
+      "meaning": "工具；器具"
+    },
+    {
+      "word": "Top",
+      "meaning": "頂部；山頂；最高 程度"
+    },
+    {
+      "word": "Topic",
+      "meaning": "主題；要旨"
+    },
+    {
+      "word": "Total",
+      "meaning": "總計的；總括的"
+    },
+    {
+      "word": "Tour",
+      "meaning": "旅遊；遊覽"
+    },
+    {
+      "word": "Tow",
+      "meaning": "拖；拉；牽引"
+    },
+    {
+      "word": "Town",
+      "meaning": "鎮；市鎮"
+    },
+    {
+      "word": "Track",
+      "meaning": "行蹤；軌道"
+    },
+    {
+      "word": "Trade",
+      "meaning": "貿易；交易"
+    },
+    {
+      "word": "Tradition",
+      "meaning": "傳統 習俗"
+    },
+    {
+      "word": "Traditional",
+      "meaning": "傳統的"
+    },
+    {
+      "word": "Traffic",
+      "meaning": "交通"
+    },
+    {
+      "word": "Trail",
+      "meaning": "拖；曳；跟蹤"
+    },
+    {
+      "word": "Transact",
+      "meaning": "處置；執行"
+    },
+    {
+      "word": "Transaction",
+      "meaning": "交易；執 行"
+    },
+    {
+      "word": "Transfer",
+      "meaning": "轉換；調動"
+    },
+    {
+      "word": "Trash",
+      "meaning": "廢物；垃圾"
+    },
+    {
+      "word": "Travel",
+      "meaning": "旅遊；移動"
+    },
+    {
+      "word": "Traveler",
+      "meaning": "旅行者；旅客"
+    },
+    {
+      "word": "Treasure",
+      "meaning": "金銀財寶； 財富"
+    },
+    {
+      "word": "Treat",
+      "meaning": "對待；處理"
+    },
+    {
+      "word": "Treatment",
+      "meaning": "對待；治療"
+    },
+    {
+      "word": "Treaty",
+      "meaning": "條約；協定"
+    },
+    {
+      "word": "Tremendous",
+      "meaning": "巨大的； 極大的"
+    },
+    {
+      "word": "Trial",
+      "meaning": "試驗；審問"
+    },
+    {
+      "word": "Triangle",
+      "meaning": "三角形"
+    },
+    {
+      "word": "Tribal",
+      "meaning": "部落的；種族的"
+    },
+    {
+      "word": "Tribe",
+      "meaning": "部落；種族"
+    },
+    {
+      "word": "Trivial",
+      "meaning": "瑣細的；不重要 的"
+    },
+    {
+      "word": "Truly",
+      "meaning": "真誠地；忠實地"
+    },
+    {
+      "word": "Trust",
+      "meaning": "信任；信賴"
+    },
+    {
+      "word": "Trustee",
+      "meaning": "受託管理人"
+    },
+    {
+      "word": "Turnover",
+      "meaning": "翻倒；翻轉"
+    },
+    {
+      "word": "Twice",
+      "meaning": "兩次；兩回；兩 倍"
+    },
+    {
+      "word": "Two-sided",
+      "meaning": "兩邊的；兩 面的"
+    },
+    {
+      "word": "Type",
+      "meaning": "類型；型式"
+    },
+    {
+      "word": "Typical",
+      "meaning": "典型的；有代 表性的"
+    },
+    {
+      "word": "Typo",
+      "meaning": "筆誤"
+    }
+  ]
+}

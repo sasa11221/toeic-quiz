@@ -1,0 +1,781 @@
+{
+  "letter": "D",
+  "vocabulary": [
+    {
+      "word": "Daily",
+      "meaning": "每日的；日常的"
+    },
+    {
+      "word": "Damage",
+      "meaning": "損害；損失"
+    },
+    {
+      "word": "Danger",
+      "meaning": "危急；危險"
+    },
+    {
+      "word": "Dangerous",
+      "meaning": "危險的"
+    },
+    {
+      "word": "Dare",
+      "meaning": "敢；竟敢"
+    },
+    {
+      "word": "Daring",
+      "meaning": "大膽的；勇敢的"
+    },
+    {
+      "word": "Data",
+      "meaning": "資料；數據"
+    },
+    {
+      "word": "Database",
+      "meaning": "資料庫"
+    },
+    {
+      "word": "Dawn",
+      "meaning": "黎明，拂曉"
+    },
+    {
+      "word": "Day",
+      "meaning": "一天；日；白天"
+    },
+    {
+      "word": "Daylight",
+      "meaning": "日光；白晝"
+    },
+    {
+      "word": "Date",
+      "meaning": "日期；日子"
+    },
+    {
+      "word": "Daytime",
+      "meaning": "白天；白晝"
+    },
+    {
+      "word": "Dazzle",
+      "meaning": "使目眩；使眼花"
+    },
+    {
+      "word": "Deadline",
+      "meaning": "截止期限；最 後限期"
+    },
+    {
+      "word": "Deal",
+      "meaning": "經營；交易"
+    },
+    {
+      "word": "Dealer",
+      "meaning": "業者；商人"
+    },
+    {
+      "word": "Dealing",
+      "meaning": "行為；商業往 來"
+    },
+    {
+      "word": "Dean",
+      "meaning": "教務長；學院院 長"
+    },
+    {
+      "word": "Dear",
+      "meaning": "親愛的；摯愛的"
+    },
+    {
+      "word": "Debatable",
+      "meaning": "可爭辯的； 可爭論的"
+    },
+    {
+      "word": "Debate",
+      "meaning": "辯論；爭論"
+    },
+    {
+      "word": "Debit",
+      "meaning": "借方"
+    },
+    {
+      "word": "Debt",
+      "meaning": "債務；借款"
+    },
+    {
+      "word": "Debut",
+      "meaning": "首次露面；初次 登臺"
+    },
+    {
+      "word": "Decade",
+      "meaning": "十；十年"
+    },
+    {
+      "word": "Decease",
+      "meaning": "亡故"
+    },
+    {
+      "word": "Deceit",
+      "meaning": "欺騙；欺詐"
+    },
+    {
+      "word": "Deceitful",
+      "meaning": "騙人的；欺詐 的"
+    },
+    {
+      "word": "Deceive",
+      "meaning": "欺騙；蒙蔽"
+    },
+    {
+      "word": "Decelerate",
+      "meaning": "減緩；降低 速度"
+    },
+    {
+      "word": "Deceleration",
+      "meaning": "減速"
+    },
+    {
+      "word": "Decent",
+      "meaning": "正派的；合乎禮 儀的"
+    },
+    {
+      "word": "Decide",
+      "meaning": "決定；決意"
+    },
+    {
+      "word": "Decipher",
+      "meaning": "破解（密碼 等）；解釋（古代文字等）"
+    },
+    {
+      "word": "Decision",
+      "meaning": "決心；判斷"
+    },
+    {
+      "word": "Decisive",
+      "meaning": "決定性的；決 定的"
+    },
+    {
+      "word": "Deck",
+      "meaning": "艙面；甲板"
+    },
+    {
+      "word": "Declaration",
+      "meaning": "宣告；宣 言"
+    },
+    {
+      "word": "Declare",
+      "meaning": "宣告；聲明"
+    },
+    {
+      "word": "Decline",
+      "meaning": "下降；下跌"
+    },
+    {
+      "word": "Decode",
+      "meaning": "譯解（密碼）"
+    },
+    {
+      "word": "Decrease",
+      "meaning": "減；減少"
+    },
+    {
+      "word": "Dedicate",
+      "meaning": "奉獻；獻身"
+    },
+    {
+      "word": "Dedication",
+      "meaning": "奉獻；供奉"
+    },
+    {
+      "word": "Deduce",
+      "meaning": "演繹；推論"
+    },
+    {
+      "word": "Deduct",
+      "meaning": "扣除；減除"
+    },
+    {
+      "word": "Deduction",
+      "meaning": "扣除；減除"
+    },
+    {
+      "word": "Deem",
+      "meaning": "認為；以為"
+    },
+    {
+      "word": "Deep",
+      "meaning": "深的"
+    },
+    {
+      "word": "Deepen",
+      "meaning": "使變深；使加 深；使強烈"
+    },
+    {
+      "word": "Default",
+      "meaning": "違約；拖欠；預 設"
+    },
+    {
+      "word": "Defeat",
+      "meaning": "戰勝；擊敗"
+    },
+    {
+      "word": "Defect",
+      "meaning": "缺點；缺陷"
+    },
+    {
+      "word": "Defend",
+      "meaning": "防衛；保護"
+    },
+    {
+      "word": "Defense",
+      "meaning": "防衛；保護"
+    },
+    {
+      "word": "Defensive",
+      "meaning": "防衛的；保 衛的"
+    },
+    {
+      "word": "Deficiency",
+      "meaning": "不足；缺乏"
+    },
+    {
+      "word": "Definite",
+      "meaning": "明確的；確切 的"
+    },
+    {
+      "word": "Deflate",
+      "meaning": "抽出⋯⋯中的氣"
+    },
+    {
+      "word": "Deflect",
+      "meaning": "使偏斜；使轉向"
+    },
+    {
+      "word": "Defy",
+      "meaning": "公然反抗；蔑視"
+    },
+    {
+      "word": "Degree",
+      "meaning": "度，度數；程 度"
+    },
+    {
+      "word": "Delay",
+      "meaning": "拖延；耽擱"
+    },
+    {
+      "word": "Delegate",
+      "meaning": "委派⋯⋯為代表；委派（某人）做"
+    },
+    {
+      "word": "Deliberate",
+      "meaning": "深思熟慮 的；慎重的"
+    },
+    {
+      "word": "Deliberately",
+      "meaning": "慎重地； 謹慎地"
+    },
+    {
+      "word": "Delicacy",
+      "meaning": "精美；佳餚"
+    },
+    {
+      "word": "Delicate",
+      "meaning": "易碎的；嬌貴 的；纖弱的"
+    },
+    {
+      "word": "Delicious",
+      "meaning": "美味的；香噴 噴的"
+    },
+    {
+      "word": "Delight",
+      "meaning": "欣喜；愉快"
+    },
+    {
+      "word": "Deliver",
+      "meaning": "投遞；傳送"
+    },
+    {
+      "word": "Delivery",
+      "meaning": "投遞；傳送"
+    },
+    {
+      "word": "Delusion",
+      "meaning": "迷惑；欺騙"
+    },
+    {
+      "word": "Demand",
+      "meaning": "要求，請求"
+    },
+    {
+      "word": "Demise",
+      "meaning": "死亡；終止"
+    },
+    {
+      "word": "Demographics",
+      "meaning": "人口統 計資料"
+    },
+    {
+      "word": "Demolish",
+      "meaning": "毀壞；破壞"
+    },
+    {
+      "word": "Demonstrate",
+      "meaning": "論證；證 明；示威"
+    },
+    {
+      "word": "Demonstration",
+      "meaning": "論證； 證明"
+    },
+    {
+      "word": "Denial",
+      "meaning": "否認；否定"
+    },
+    {
+      "word": "Dense",
+      "meaning": "密集的，稠密的"
+    },
+    {
+      "word": "Density",
+      "meaning": "密集度；稠密 度"
+    },
+    {
+      "word": "Deny",
+      "meaning": "否定，否認"
+    },
+    {
+      "word": "Depart",
+      "meaning": "起程，出發"
+    },
+    {
+      "word": "Department",
+      "meaning": "部；司；局； 處；科"
+    },
+    {
+      "word": "Departmental",
+      "meaning": "部門的； 分部的"
+    },
+    {
+      "word": "Departure",
+      "meaning": "離開；出發"
+    },
+    {
+      "word": "Depend",
+      "meaning": "相信；信賴"
+    },
+    {
+      "word": "Dependency",
+      "meaning": "依靠；信 賴"
+    },
+    {
+      "word": "Dependent",
+      "meaning": "依靠的；依 賴的"
+    },
+    {
+      "word": "Depict",
+      "meaning": "描述；描寫"
+    },
+    {
+      "word": "Deposit",
+      "meaning": "放置；寄存"
+    },
+    {
+      "word": "Depression",
+      "meaning": "沮喪；意 氣消沉"
+    },
+    {
+      "word": "Describe",
+      "meaning": "描繪；敘述"
+    },
+    {
+      "word": "Description",
+      "meaning": "敘述；形 容"
+    },
+    {
+      "word": "Deserve",
+      "meaning": "應受；該得"
+    },
+    {
+      "word": "Design",
+      "meaning": "設計構思；繪製"
+    },
+    {
+      "word": "Despite",
+      "meaning": "不管；儘管"
+    },
+    {
+      "word": "Destination",
+      "meaning": "目的地； 終點"
+    },
+    {
+      "word": "Destroy",
+      "meaning": "毀壞；破壞"
+    },
+    {
+      "word": "Destruction",
+      "meaning": "毀壞；破 壞"
+    },
+    {
+      "word": "Detail",
+      "meaning": "細節；詳情"
+    },
+    {
+      "word": "Detailed",
+      "meaning": "詳細的；精細 的"
+    },
+    {
+      "word": "Detect",
+      "meaning": "探測；察覺"
+    },
+    {
+      "word": "Determine",
+      "meaning": "決定；下決 心"
+    },
+    {
+      "word": "Develop",
+      "meaning": "開發：發展"
+    },
+    {
+      "word": "Developer",
+      "meaning": "開發者"
+    },
+    {
+      "word": "Development",
+      "meaning": "進化；發 展"
+    },
+    {
+      "word": "Device",
+      "meaning": "設備；機器"
+    },
+    {
+      "word": "Devise n",
+      "meaning": "設計；發明"
+    },
+    {
+      "word": "Dial",
+      "meaning": "撥打；撥"
+    },
+    {
+      "word": "Diary",
+      "meaning": "日記；日誌"
+    },
+    {
+      "word": "Dictate",
+      "meaning": "口授；口述"
+    },
+    {
+      "word": "Diet",
+      "meaning": "飲食；食物"
+    },
+    {
+      "word": "Dietician",
+      "meaning": "營養學家"
+    },
+    {
+      "word": "Difference",
+      "meaning": "差別；差異"
+    },
+    {
+      "word": "Different",
+      "meaning": "不同的；有差 異的"
+    },
+    {
+      "word": "Difficult",
+      "meaning": "困難的；艱難 的"
+    },
+    {
+      "word": "Difficulty",
+      "meaning": "困難；困境"
+    },
+    {
+      "word": "Digital",
+      "meaning": "數位的"
+    },
+    {
+      "word": "Dignity",
+      "meaning": "尊嚴；自尊"
+    },
+    {
+      "word": "Diligent",
+      "meaning": "勤勉的，勤奮 的"
+    },
+    {
+      "word": "Direct",
+      "meaning": "指向；針對"
+    },
+    {
+      "word": "Directly",
+      "meaning": "直接地；筆直 地"
+    },
+    {
+      "word": "Director",
+      "meaning": "導演；主管； 署長"
+    },
+    {
+      "word": "Directory",
+      "meaning": "工商名錄；號 碼簿"
+    },
+    {
+      "word": "Disagree",
+      "meaning": "不一致；不符"
+    },
+    {
+      "word": "Disappear",
+      "meaning": "消失；離開"
+    },
+    {
+      "word": "Discard",
+      "meaning": "拋棄；摒棄"
+    },
+    {
+      "word": "Discern",
+      "meaning": "分辨；識別"
+    },
+    {
+      "word": "Discipline",
+      "meaning": "紀律；風紀"
+    },
+    {
+      "word": "Disclaimer",
+      "meaning": "放棄；拒絕"
+    },
+    {
+      "word": "Discount",
+      "meaning": "折扣"
+    },
+    {
+      "word": "Discourage",
+      "meaning": "使洩氣； 使沮喪"
+    },
+    {
+      "word": "Discouraged",
+      "meaning": "灰心的； 沮喪的"
+    },
+    {
+      "word": "Discouragement",
+      "meaning": "沮 喪；氣餒"
+    },
+    {
+      "word": "Discover",
+      "meaning": "發現；探索"
+    },
+    {
+      "word": "Discuss",
+      "meaning": "討論；交流"
+    },
+    {
+      "word": "Discussion",
+      "meaning": "討論；交流"
+    },
+    {
+      "word": "Disease",
+      "meaning": "病，疾病"
+    },
+    {
+      "word": "Disembark",
+      "meaning": "登陸；上岸"
+    },
+    {
+      "word": "Dismal",
+      "meaning": "憂鬱的；沉悶的"
+    },
+    {
+      "word": "Dismiss",
+      "meaning": "讓⋯離開；把⋯打發走"
+    },
+    {
+      "word": "Dispense",
+      "meaning": "分配，分發"
+    },
+    {
+      "word": "Display",
+      "meaning": "陳列；展出"
+    },
+    {
+      "word": "Disposal",
+      "meaning": "處理；處置"
+    },
+    {
+      "word": "Dispose",
+      "meaning": "配置，布置"
+    },
+    {
+      "word": "Dispute",
+      "meaning": "爭論；爭執"
+    },
+    {
+      "word": "Disrupt",
+      "meaning": "使分裂；使瓦解"
+    },
+    {
+      "word": "Dissipate",
+      "meaning": "使消散；消 除"
+    },
+    {
+      "word": "Distinctive",
+      "meaning": "有特色的； 特殊的"
+    },
+    {
+      "word": "Distinguish",
+      "meaning": "區別；識別"
+    },
+    {
+      "word": "Distract",
+      "meaning": "轉移；分散"
+    },
+    {
+      "word": "Distributor",
+      "meaning": "分配者；批 發商"
+    },
+    {
+      "word": "Disturb",
+      "meaning": "打擾"
+    },
+    {
+      "word": "Diverse",
+      "meaning": "不同的；多元 的"
+    },
+    {
+      "word": "Diversification",
+      "meaning": "多樣化"
+    },
+    {
+      "word": "Diversity",
+      "meaning": "差異；不同點"
+    },
+    {
+      "word": "Divert",
+      "meaning": "轉向；轉移"
+    },
+    {
+      "word": "Divide",
+      "meaning": "分；劃分"
+    },
+    {
+      "word": "Division",
+      "meaning": "分開；分割"
+    },
+    {
+      "word": "Doctor",
+      "meaning": "醫生"
+    },
+    {
+      "word": "Document",
+      "meaning": "公文；文件"
+    },
+    {
+      "word": "Documentation",
+      "meaning": "文件； 憑證"
+    },
+    {
+      "word": "Domestic",
+      "meaning": "家庭的；國 內的"
+    },
+    {
+      "word": "Dominate",
+      "meaning": "支配；統治"
+    },
+    {
+      "word": "Donate",
+      "meaning": "捐獻；捐款"
+    },
+    {
+      "word": "Donation",
+      "meaning": "捐獻；捐款"
+    },
+    {
+      "word": "Dot",
+      "meaning": "點，小圓點"
+    },
+    {
+      "word": "Dotted",
+      "meaning": "有點子的；星 羅棋布的"
+    },
+    {
+      "word": "Doubt",
+      "meaning": "懷疑；揣測"
+    },
+    {
+      "word": "Download",
+      "meaning": "下載"
+    },
+    {
+      "word": "Downsize",
+      "meaning": "裁減"
+    },
+    {
+      "word": "Downsizing",
+      "meaning": "縮減開支"
+    },
+    {
+      "word": "Downtown",
+      "meaning": "商業區， 鬧區"
+    },
+    {
+      "word": "Downward",
+      "meaning": "向下的； 下降的"
+    },
+    {
+      "word": "Draft",
+      "meaning": "草稿；手稿"
+    },
+    {
+      "word": "Drama",
+      "meaning": "戲劇；劇本"
+    },
+    {
+      "word": "Drastic",
+      "meaning": "激烈的；猛烈 的"
+    },
+    {
+      "word": "Drastically",
+      "meaning": "大大地； 徹底地"
+    },
+    {
+      "word": "Draw",
+      "meaning": "繪製；描寫；拉"
+    },
+    {
+      "word": "Drawer",
+      "meaning": "抽屜"
+    },
+    {
+      "word": "Dress code",
+      "meaning": "穿衣法則； 著裝標準"
+    },
+    {
+      "word": "Drift",
+      "meaning": "漂流；漂"
+    },
+    {
+      "word": "Drive",
+      "meaning": "駕駛；開車"
+    },
+    {
+      "word": "Drug",
+      "meaning": "藥物；藥"
+    },
+    {
+      "word": "Due",
+      "meaning": "應支付的；到期的"
+    },
+    {
+      "word": "Duplicate",
+      "meaning": "複製品；副 本"
+    },
+    {
+      "word": "Durable",
+      "meaning": "經久的，耐用 的；持久的"
+    },
+    {
+      "word": "Duration",
+      "meaning": "持久；持續 期間"
+    },
+    {
+      "word": "During",
+      "meaning": "在⋯的整個期間"
+    },
+    {
+      "word": "Duty",
+      "meaning": "職務；勤務"
+    },
+    {
+      "word": "Dynamic",
+      "meaning": "動力的；充 滿活力的"
+    }
+  ]
+}

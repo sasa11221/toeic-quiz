@@ -1,0 +1,957 @@
+{
+  "letter": "I",
+  "vocabulary": [
+    {
+      "word": "Ice",
+      "meaning": "冰"
+    },
+    {
+      "word": "Ice-cold",
+      "meaning": "冰冷的；毫無 感情的"
+    },
+    {
+      "word": "Icon",
+      "meaning": "畫像；偶像"
+    },
+    {
+      "word": "Icy",
+      "meaning": "多冰的；冷冰冰的"
+    },
+    {
+      "word": "Idea",
+      "meaning": "打算；計畫"
+    },
+    {
+      "word": "Ideal",
+      "meaning": "理想的；完美的"
+    },
+    {
+      "word": "Idealize",
+      "meaning": "形成理想；理 想化"
+    },
+    {
+      "word": "Identical",
+      "meaning": "相同的；完 全相似的"
+    },
+    {
+      "word": "Identification",
+      "meaning": "認出； 識別"
+    },
+    {
+      "word": "Identify",
+      "meaning": "認出；識別"
+    },
+    {
+      "word": "Idle",
+      "meaning": "閒置的；空閒的"
+    },
+    {
+      "word": "Idol",
+      "meaning": "偶像"
+    },
+    {
+      "word": "Idolize",
+      "meaning": "崇拜偶像"
+    },
+    {
+      "word": "Ignite",
+      "meaning": "點燃；使燃燒"
+    },
+    {
+      "word": "Ignition",
+      "meaning": "著火；燃燒"
+    },
+    {
+      "word": "Ignorance",
+      "meaning": "無知；不學 無術"
+    },
+    {
+      "word": "Ignorant",
+      "meaning": "無知的；不 學無術的"
+    },
+    {
+      "word": "Ignore",
+      "meaning": "不理會；忽視"
+    },
+    {
+      "word": "Ill",
+      "meaning": "生病的；壞的"
+    },
+    {
+      "word": "Ill-advised",
+      "meaning": "欠考慮的； 輕率的"
+    },
+    {
+      "word": "Illegal",
+      "meaning": "違法的"
+    },
+    {
+      "word": "Illicit",
+      "meaning": "不法的，違禁的"
+    },
+    {
+      "word": "Illiteracy",
+      "meaning": "不識字；文 盲"
+    },
+    {
+      "word": "Illness",
+      "meaning": "患病；身體不 適"
+    },
+    {
+      "word": "Illogical",
+      "meaning": "不合邏輯的"
+    },
+    {
+      "word": "Illuminate",
+      "meaning": "照亮；照射"
+    },
+    {
+      "word": "Illusion",
+      "meaning": "錯覺；幻覺"
+    },
+    {
+      "word": "Illustrate",
+      "meaning": "說明；闡明"
+    },
+    {
+      "word": "Illustration",
+      "meaning": "描繪；插畫"
+    },
+    {
+      "word": "Image",
+      "meaning": "圖像；圖案"
+    },
+    {
+      "word": "Imaginary",
+      "meaning": "想像的；幻 想的"
+    },
+    {
+      "word": "Imagination",
+      "meaning": "想像力"
+    },
+    {
+      "word": "Imagine",
+      "meaning": "想像"
+    },
+    {
+      "word": "Imitate",
+      "meaning": "模仿"
+    },
+    {
+      "word": "Immature",
+      "meaning": "不成熟的"
+    },
+    {
+      "word": "Immediate",
+      "meaning": "立刻的； 立即的"
+    },
+    {
+      "word": "Immediately",
+      "meaning": "馬上； 直接地"
+    },
+    {
+      "word": "Immense",
+      "meaning": "巨大的；廣 大的"
+    },
+    {
+      "word": "Immigrant",
+      "meaning": "移民；僑民"
+    },
+    {
+      "word": "Immobile",
+      "meaning": "不能動的； 固定的"
+    },
+    {
+      "word": "Immune",
+      "meaning": "免疫的"
+    },
+    {
+      "word": "Impact",
+      "meaning": "產生影響"
+    },
+    {
+      "word": "Impair",
+      "meaning": "損害；損傷"
+    },
+    {
+      "word": "Impartial",
+      "meaning": "公正的；無 偏見的"
+    },
+    {
+      "word": "Impatient",
+      "meaning": "不耐煩的， 沒耐心的"
+    },
+    {
+      "word": "Impeccable",
+      "meaning": "無懈可擊 的；無缺點的"
+    },
+    {
+      "word": "Impede",
+      "meaning": "妨礙；阻礙"
+    },
+    {
+      "word": "Imperative",
+      "meaning": "必要的； 緊急的"
+    },
+    {
+      "word": "Implement",
+      "meaning": "工具；器 具"
+    },
+    {
+      "word": "Implementation",
+      "meaning": "履 行；完成"
+    },
+    {
+      "word": "Implication",
+      "meaning": "牽連；涉 及"
+    },
+    {
+      "word": "Imply",
+      "meaning": "暗指；暗示"
+    },
+    {
+      "word": "Impolite",
+      "meaning": "失禮的"
+    },
+    {
+      "word": "Import",
+      "meaning": "進口；輸入"
+    },
+    {
+      "word": "Importance",
+      "meaning": "重要性"
+    },
+    {
+      "word": "Important",
+      "meaning": "重要的"
+    },
+    {
+      "word": "Impose",
+      "meaning": "強加於"
+    },
+    {
+      "word": "Impossible",
+      "meaning": "不可能的"
+    },
+    {
+      "word": "Impractical",
+      "meaning": "不實際的"
+    },
+    {
+      "word": "Impress",
+      "meaning": "使感動；使銘 記"
+    },
+    {
+      "word": "Impression",
+      "meaning": "印象"
+    },
+    {
+      "word": "Impressive",
+      "meaning": "印象深刻 的"
+    },
+    {
+      "word": "Improper",
+      "meaning": "不合適的"
+    },
+    {
+      "word": "Improve",
+      "meaning": "增強；改善"
+    },
+    {
+      "word": "Improvement",
+      "meaning": "增強； 改善"
+    },
+    {
+      "word": "Impulse",
+      "meaning": "衝動；刺激"
+    },
+    {
+      "word": "Inability",
+      "meaning": "無能；無力"
+    },
+    {
+      "word": "Inaccurate",
+      "meaning": "不正確的"
+    },
+    {
+      "word": "Inactive",
+      "meaning": "不活躍的"
+    },
+    {
+      "word": "Inadequate",
+      "meaning": "不適切的"
+    },
+    {
+      "word": "Inbound",
+      "meaning": "回內地的；歸 本國的"
+    },
+    {
+      "word": "Inc.",
+      "meaning": "法人組織；公司 (="
+    },
+    {
+      "word": "Incentive",
+      "meaning": "鼓勵；動機"
+    },
+    {
+      "word": "Inch",
+      "meaning": "英吋；少許"
+    },
+    {
+      "word": "Incident",
+      "meaning": "事件；事變"
+    },
+    {
+      "word": "Incidental",
+      "meaning": "附帶的；伴 隨的"
+    },
+    {
+      "word": "Incinerate",
+      "meaning": "焚化；灰化"
+    },
+    {
+      "word": "Incinerator",
+      "meaning": "焚化爐"
+    },
+    {
+      "word": "Inclination",
+      "meaning": "傾向；意向"
+    },
+    {
+      "word": "Incline",
+      "meaning": "傾斜；屈身"
+    },
+    {
+      "word": "Include",
+      "meaning": "包括；包含"
+    },
+    {
+      "word": "Including",
+      "meaning": "包括；包 含"
+    },
+    {
+      "word": "Inclusive",
+      "meaning": "包含的，包 括的"
+    },
+    {
+      "word": "Incoherent",
+      "meaning": "無條理的； 不一貫的"
+    },
+    {
+      "word": "Income",
+      "meaning": "收入；收益"
+    },
+    {
+      "word": "Incoming",
+      "meaning": "進來的"
+    },
+    {
+      "word": "Incompetent",
+      "meaning": "無能力 的；不能勝任的"
+    },
+    {
+      "word": "Incomplete",
+      "meaning": "不完全的； 不完整的"
+    },
+    {
+      "word": "Inconsistent",
+      "meaning": "不一致 的；不協調的"
+    },
+    {
+      "word": "Inconvenience",
+      "meaning": "不方 便"
+    },
+    {
+      "word": "Inconvenient",
+      "meaning": "不方便 的"
+    },
+    {
+      "word": "Incorporate",
+      "meaning": "合併；混 合；組成公司"
+    },
+    {
+      "word": "Incorporation",
+      "meaning": "公司； 團結"
+    },
+    {
+      "word": "Incorrect",
+      "meaning": "不正確的"
+    },
+    {
+      "word": "Increase",
+      "meaning": "增加；增多"
+    },
+    {
+      "word": "Incredibility",
+      "meaning": "不可信"
+    },
+    {
+      "word": "Incredible",
+      "meaning": "難以置信 的；驚人的"
+    },
+    {
+      "word": "Incur",
+      "meaning": "招致；惹起"
+    },
+    {
+      "word": "Indebt",
+      "meaning": "使負債"
+    },
+    {
+      "word": "Indecisive",
+      "meaning": "優柔寡斷的"
+    },
+    {
+      "word": "Indeed",
+      "meaning": "真正地；確實"
+    },
+    {
+      "word": "Indefinite",
+      "meaning": "不確定的； 未定的"
+    },
+    {
+      "word": "Independent",
+      "meaning": "獨立的； 自主的"
+    },
+    {
+      "word": "In-depth",
+      "meaning": "深入的；徹 底的"
+    },
+    {
+      "word": "Index",
+      "meaning": "索引"
+    },
+    {
+      "word": "Indicate",
+      "meaning": "指示；指出"
+    },
+    {
+      "word": "Indication",
+      "meaning": "徵兆；跡象"
+    },
+    {
+      "word": "Indicator",
+      "meaning": "指示者；指 示物"
+    },
+    {
+      "word": "Indifference",
+      "meaning": "漠不關 心；冷淡"
+    },
+    {
+      "word": "Indifferent",
+      "meaning": "冷淡的"
+    },
+    {
+      "word": "Indispensable",
+      "meaning": "必需的"
+    },
+    {
+      "word": "Individual",
+      "meaning": "個體的；個 人的"
+    },
+    {
+      "word": "Indoor",
+      "meaning": "室內的"
+    },
+    {
+      "word": "Indoors",
+      "meaning": "在室內；在屋 裡"
+    },
+    {
+      "word": "Industrial",
+      "meaning": "工業的"
+    },
+    {
+      "word": "Industrialize",
+      "meaning": "工業化"
+    },
+    {
+      "word": "Industry",
+      "meaning": "工業；企業"
+    },
+    {
+      "word": "Inevitable",
+      "meaning": "無法避免的"
+    },
+    {
+      "word": "Inevitably",
+      "meaning": "無法避免地"
+    },
+    {
+      "word": "Infamous",
+      "meaning": "聲名狼藉的"
+    },
+    {
+      "word": "Infancy",
+      "meaning": "嬰兒期；幼年"
+    },
+    {
+      "word": "Infant",
+      "meaning": "嬰兒"
+    },
+    {
+      "word": "Infect",
+      "meaning": "使受影響；感染"
+    },
+    {
+      "word": "Infection",
+      "meaning": "傳染；侵染"
+    },
+    {
+      "word": "Infer",
+      "meaning": "推論；推斷"
+    },
+    {
+      "word": "Inference",
+      "meaning": "推論；推斷"
+    },
+    {
+      "word": "Inferior",
+      "meaning": "低等的；下級 的"
+    },
+    {
+      "word": "Infinite",
+      "meaning": "無限的"
+    },
+    {
+      "word": "Infinity",
+      "meaning": "無限"
+    },
+    {
+      "word": "Inflation",
+      "meaning": "通貨膨脹"
+    },
+    {
+      "word": "Inflict",
+      "meaning": "給予（打擊）； 使遭受"
+    },
+    {
+      "word": "Influence",
+      "meaning": "影響；作用"
+    },
+    {
+      "word": "Influx",
+      "meaning": "湧進；匯集"
+    },
+    {
+      "word": "Info",
+      "meaning": "通知；報告"
+    },
+    {
+      "word": "Inform",
+      "meaning": "通知；告知"
+    },
+    {
+      "word": "Informal",
+      "meaning": "不正式的"
+    },
+    {
+      "word": "Information",
+      "meaning": "資訊"
+    },
+    {
+      "word": "Informative",
+      "meaning": "見聞廣博 的"
+    },
+    {
+      "word": "Infrastructure",
+      "meaning": "公共建 設"
+    },
+    {
+      "word": "Ingredient",
+      "meaning": "組成；原料"
+    },
+    {
+      "word": "Inhabit",
+      "meaning": "居住於；棲息 於"
+    },
+    {
+      "word": "Inhabitant",
+      "meaning": "居民；居住 者"
+    },
+    {
+      "word": "Inherent",
+      "meaning": "內在的；固 有的"
+    },
+    {
+      "word": "Initial",
+      "meaning": "開始的；最初的"
+    },
+    {
+      "word": "Initially",
+      "meaning": "開始的；最初 的"
+    },
+    {
+      "word": "Initiate",
+      "meaning": "新加入的"
+    },
+    {
+      "word": "Initiation",
+      "meaning": "開始；創始"
+    },
+    {
+      "word": "Initiative",
+      "meaning": "創始的"
+    },
+    {
+      "word": "Inject",
+      "meaning": "注射"
+    },
+    {
+      "word": "Injection",
+      "meaning": "注射"
+    },
+    {
+      "word": "Injure",
+      "meaning": "傷害；損害"
+    },
+    {
+      "word": "Injured",
+      "meaning": "受傷的"
+    },
+    {
+      "word": "Injury",
+      "meaning": "受傷"
+    },
+    {
+      "word": "Inner",
+      "meaning": "內部的；核心的"
+    },
+    {
+      "word": "Innocent",
+      "meaning": "無辜的；單 純的"
+    },
+    {
+      "word": "Innovate",
+      "meaning": "創立；革新"
+    },
+    {
+      "word": "Innovation",
+      "meaning": "創新"
+    },
+    {
+      "word": "Innovator",
+      "meaning": "創新者"
+    },
+    {
+      "word": "Inquire",
+      "meaning": "詢問；打聽"
+    },
+    {
+      "word": "Inquiry",
+      "meaning": "詢問；打聽"
+    },
+    {
+      "word": "Insane",
+      "meaning": "精神錯亂的； 瘋狂的"
+    },
+    {
+      "word": "Insanity",
+      "meaning": "瘋狂"
+    },
+    {
+      "word": "Insecure",
+      "meaning": "不安全的； 有危險的"
+    },
+    {
+      "word": "Insecurity",
+      "meaning": "不安全；危 險"
+    },
+    {
+      "word": "Insert",
+      "meaning": "插入；嵌入"
+    },
+    {
+      "word": "Inside",
+      "meaning": "內部；裡面"
+    },
+    {
+      "word": "Insider",
+      "meaning": "內部的人；會 員"
+    },
+    {
+      "word": "Insight",
+      "meaning": "見解；看法"
+    },
+    {
+      "word": "Insignificant",
+      "meaning": "不重要的"
+    },
+    {
+      "word": "Insist",
+      "meaning": "堅持"
+    },
+    {
+      "word": "Inspect",
+      "meaning": "檢查；審查"
+    },
+    {
+      "word": "Inspection",
+      "meaning": "檢查；審查"
+    },
+    {
+      "word": "Inspector",
+      "meaning": "檢查員；視 察員"
+    },
+    {
+      "word": "Inspiration",
+      "meaning": "靈感；鼓 舞"
+    },
+    {
+      "word": "Inspire",
+      "meaning": "鼓舞；激勵"
+    },
+    {
+      "word": "Inspiring",
+      "meaning": "激勵人心的"
+    },
+    {
+      "word": "Install",
+      "meaning": "安裝；設置"
+    },
+    {
+      "word": "Installment",
+      "meaning": "安裝；設 置"
+    },
+    {
+      "word": "Instance",
+      "meaning": "例子；實例"
+    },
+    {
+      "word": "Instant",
+      "meaning": "立即的；即刻 的"
+    },
+    {
+      "word": "Instantaneously",
+      "meaning": "即 刻；突如其來地"
+    },
+    {
+      "word": "Instead",
+      "meaning": "反而，卻"
+    },
+    {
+      "word": "Institute",
+      "meaning": "協會；學院"
+    },
+    {
+      "word": "Institution",
+      "meaning": "制度；機構"
+    },
+    {
+      "word": "Instruct",
+      "meaning": "命令；指示"
+    },
+    {
+      "word": "Instruction",
+      "meaning": "命令；指 示"
+    },
+    {
+      "word": "Instructor",
+      "meaning": "教練；指導 者"
+    },
+    {
+      "word": "Instrument",
+      "meaning": "樂器；儀 器；器具"
+    },
+    {
+      "word": "Instrumental",
+      "meaning": "用樂器 演奏的；有幫助的"
+    },
+    {
+      "word": "Insult",
+      "meaning": "侮辱；羞辱"
+    },
+    {
+      "word": "Insurance",
+      "meaning": "保險；保險 契約"
+    },
+    {
+      "word": "Insure",
+      "meaning": "保證；確保"
+    },
+    {
+      "word": "Integrity",
+      "meaning": "正直"
+    },
+    {
+      "word": "Intelligence",
+      "meaning": "聰明才智"
+    },
+    {
+      "word": "Intend",
+      "meaning": "想要；打算"
+    },
+    {
+      "word": "Intense",
+      "meaning": "強烈的；劇烈 的"
+    },
+    {
+      "word": "Intensify",
+      "meaning": "加強；增強"
+    },
+    {
+      "word": "Intensive",
+      "meaning": "加強的；密 集的"
+    },
+    {
+      "word": "Intent",
+      "meaning": "意圖；目的"
+    },
+    {
+      "word": "Intention",
+      "meaning": "意圖；目的"
+    },
+    {
+      "word": "Interchangeable",
+      "meaning": "可交 換的"
+    },
+    {
+      "word": "Interest",
+      "meaning": "興趣；喜好； 利息"
+    },
+    {
+      "word": "Interfere",
+      "meaning": "妨礙；衝突"
+    },
+    {
+      "word": "Interior",
+      "meaning": "內部的；內側 的"
+    },
+    {
+      "word": "Intermittent",
+      "meaning": "間歇的； 週期性的"
+    },
+    {
+      "word": "Internal",
+      "meaning": "內部的"
+    },
+    {
+      "word": "International",
+      "meaning": "國際的"
+    },
+    {
+      "word": "Internationalize",
+      "meaning": "使國 際化"
+    },
+    {
+      "word": "Interpret",
+      "meaning": "解釋；說明"
+    },
+    {
+      "word": "Interpreter",
+      "meaning": "口譯者"
+    },
+    {
+      "word": "Interrupt",
+      "meaning": "打擾；干擾"
+    },
+    {
+      "word": "Interruption",
+      "meaning": "打擾；干 擾"
+    },
+    {
+      "word": "Interview",
+      "meaning": "訪談；面試"
+    },
+    {
+      "word": "Interviewee",
+      "meaning": "被面試的 人"
+    },
+    {
+      "word": "Interviewer",
+      "meaning": "採訪者"
+    },
+    {
+      "word": "Intricate",
+      "meaning": "錯綜複雜的； 複雜精細的"
+    },
+    {
+      "word": "Introduce",
+      "meaning": "介紹；引見"
+    },
+    {
+      "word": "Introduction",
+      "meaning": "介紹；引 見"
+    },
+    {
+      "word": "Introductory",
+      "meaning": "介紹的"
+    },
+    {
+      "word": "Invent",
+      "meaning": "發明；創造"
+    },
+    {
+      "word": "Invention",
+      "meaning": "發明；創造"
+    },
+    {
+      "word": "Inventive",
+      "meaning": "發明的；創 造的"
+    },
+    {
+      "word": "Inventor",
+      "meaning": "發明家；創作 者"
+    },
+    {
+      "word": "Inventory",
+      "meaning": "存貨清單； 目錄"
+    },
+    {
+      "word": "Invest",
+      "meaning": "投資"
+    },
+    {
+      "word": "Investment",
+      "meaning": "投資"
+    },
+    {
+      "word": "Investor",
+      "meaning": "投資者"
+    },
+    {
+      "word": "Invisible",
+      "meaning": "看不見的；無 形的"
+    },
+    {
+      "word": "Invitation",
+      "meaning": "邀請；邀請 函"
+    },
+    {
+      "word": "Invite",
+      "meaning": "邀請"
+    },
+    {
+      "word": "Invoice",
+      "meaning": "發票；發貨單"
+    },
+    {
+      "word": "Involve",
+      "meaning": "涉入；參與"
+    },
+    {
+      "word": "Involvement",
+      "meaning": "參與"
+    },
+    {
+      "word": "Irrelevant",
+      "meaning": "不相干的"
+    },
+    {
+      "word": "Issue",
+      "meaning": "發行；配給"
+    },
+    {
+      "word": "Item",
+      "meaning": "項目；條款"
+    },
+    {
+      "word": "Itemize",
+      "meaning": "分條列述；詳 細列舉"
+    },
+    {
+      "word": "Itinerary",
+      "meaning": "旅程；路線"
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "letter": "L",
+  "vocabulary": [
+    {
+      "word": "Lab",
+      "meaning": "實驗室"
+    },
+    {
+      "word": "Label",
+      "meaning": "貼紙；標籤"
+    },
+    {
+      "word": "Labor",
+      "meaning": "勞工；勞動"
+    },
+    {
+      "word": "Laboratory",
+      "meaning": "實驗室"
+    },
+    {
+      "word": "Lack",
+      "meaning": "缺少；缺乏"
+    },
+    {
+      "word": "Lacking",
+      "meaning": "缺乏的"
+    },
+    {
+      "word": "Lag",
+      "meaning": "落後；延遲"
+    },
+    {
+      "word": "Laid-back",
+      "meaning": "懶散的；閒 散的"
+    },
+    {
+      "word": "Lamentl",
+      "meaning": "哀悼；悲痛"
+    },
+    {
+      "word": "Lamp",
+      "meaning": "燈；油燈"
+    },
+    {
+      "word": "Land",
+      "meaning": "陸地；田地；地 產"
+    },
+    {
+      "word": "Landing",
+      "meaning": "降落，著落"
+    },
+    {
+      "word": "Landlady",
+      "meaning": "女房東；女 地主"
+    },
+    {
+      "word": "Landlord",
+      "meaning": "地主；房東"
+    },
+    {
+      "word": "Landmark",
+      "meaning": "地標；里程 碑"
+    },
+    {
+      "word": "Landscape",
+      "meaning": "風景；景 色"
+    },
+    {
+      "word": "Landscaper",
+      "meaning": "庭園設計 家"
+    },
+    {
+      "word": "Languish",
+      "meaning": "變得無生氣； 衰弱"
+    },
+    {
+      "word": "Lapse",
+      "meaning": "時間流逝；跌落"
+    },
+    {
+      "word": "Large",
+      "meaning": "大的；巨大的"
+    },
+    {
+      "word": "Large-scale",
+      "meaning": "大規模的"
+    },
+    {
+      "word": "Lash",
+      "meaning": "鞭打；抽打"
+    },
+    {
+      "word": "Last",
+      "meaning": "持續；維持"
+    },
+    {
+      "word": "Last-minute",
+      "meaning": "最後的"
+    },
+    {
+      "word": "Late",
+      "meaning": "遲的；已故的；晚 期的"
+    },
+    {
+      "word": "Lately",
+      "meaning": "近來；最近"
+    },
+    {
+      "word": "Later",
+      "meaning": "較晚的；更晚的"
+    },
+    {
+      "word": "Latter",
+      "meaning": "後者的；後面的"
+    },
+    {
+      "word": "Launch",
+      "meaning": "發射；發動"
+    },
+    {
+      "word": "Laundry",
+      "meaning": "洗衣店；送洗 的衣服"
+    },
+    {
+      "word": "Lavatory",
+      "meaning": "盥洗室；洗手 間"
+    },
+    {
+      "word": "Law",
+      "meaning": "法律；規則"
+    },
+    {
+      "word": "Lawful",
+      "meaning": "合法的；法定的"
+    },
+    {
+      "word": "Lawsuit",
+      "meaning": "訴訟"
+    },
+    {
+      "word": "Lawyer",
+      "meaning": "律師"
+    },
+    {
+      "word": "Lay",
+      "meaning": "放；擱；下蛋"
+    },
+    {
+      "word": "Layer",
+      "meaning": "層；階層"
+    },
+    {
+      "word": "Layoff",
+      "meaning": "解雇"
+    },
+    {
+      "word": "Layout",
+      "meaning": "安排；設計陳列"
+    },
+    {
+      "word": "Lead",
+      "meaning": "領導；帶領"
+    },
+    {
+      "word": "Leader",
+      "meaning": "領導"
+    },
+    {
+      "word": "Leading",
+      "meaning": "領路的；帶領 的"
+    },
+    {
+      "word": "Leaflet",
+      "meaning": "傳單；單張印刷 品"
+    },
+    {
+      "word": "League",
+      "meaning": "同盟；聯盟"
+    },
+    {
+      "word": "Leak",
+      "meaning": "漏洞；裂縫"
+    },
+    {
+      "word": "Leakage",
+      "meaning": "漏；洩漏"
+    },
+    {
+      "word": "Lean",
+      "meaning": "傾身；屈身"
+    },
+    {
+      "word": "Leap",
+      "meaning": "跳過；越過"
+    },
+    {
+      "word": "Learn",
+      "meaning": "學習；學會"
+    },
+    {
+      "word": "Lease",
+      "meaning": "租約；租契"
+    },
+    {
+      "word": "Least",
+      "meaning": "最小的；最少的"
+    },
+    {
+      "word": "Leathe",
+      "meaning": "皮革"
+    },
+    {
+      "word": "Leave",
+      "meaning": "離開；脫離"
+    },
+    {
+      "word": "Lecture",
+      "meaning": "授課；演講"
+    },
+    {
+      "word": "Legal",
+      "meaning": "合法的；正當的"
+    },
+    {
+      "word": "Legalize",
+      "meaning": "使合法化"
+    },
+    {
+      "word": "Legitimate",
+      "meaning": "合法的；正 統的"
+    },
+    {
+      "word": "Leisure",
+      "meaning": "閒暇；空暇時 間"
+    },
+    {
+      "word": "Lend",
+      "meaning": "借；提供"
+    },
+    {
+      "word": "Lesson",
+      "meaning": "課程；學習"
+    },
+    {
+      "word": "Letter",
+      "meaning": "信；書信"
+    },
+    {
+      "word": "Letterhead",
+      "meaning": "印在信紙的 信頭"
+    },
+    {
+      "word": "Level",
+      "meaning": "水平面；程度"
+    },
+    {
+      "word": "Leverage",
+      "meaning": "手段；力量； 影響力"
+    },
+    {
+      "word": "Liability",
+      "meaning": "傾向責任"
+    },
+    {
+      "word": "Liable",
+      "meaning": "易⋯⋯的；可能的"
+    },
+    {
+      "word": "Liberal",
+      "meaning": "開明的；不守舊 的"
+    },
+    {
+      "word": "Library",
+      "meaning": "圖書館"
+    },
+    {
+      "word": "License",
+      "meaning": "證照；許可"
+    },
+    {
+      "word": "Lifestyle",
+      "meaning": "生活方式"
+    },
+    {
+      "word": "Likelihood",
+      "meaning": "可能；可能 性"
+    },
+    {
+      "word": "Likely",
+      "meaning": "適當的；可能的"
+    },
+    {
+      "word": "Limit",
+      "meaning": "界線；界限"
+    },
+    {
+      "word": "Limited",
+      "meaning": "有限的；不多 的"
+    },
+    {
+      "word": "Link",
+      "meaning": "連結；聯繫"
+    },
+    {
+      "word": "List",
+      "meaning": "表；名冊"
+    },
+    {
+      "word": "Litter",
+      "meaning": "廢棄物；雜亂"
+    },
+    {
+      "word": "Load",
+      "meaning": "負擔；重任"
+    },
+    {
+      "word": "Loan",
+      "meaning": "貸款"
+    },
+    {
+      "word": "Local",
+      "meaning": "當地的；本地的"
+    },
+    {
+      "word": "Locate",
+      "meaning": "設置在；座落於"
+    },
+    {
+      "word": "Located",
+      "meaning": "坐落的；位於 的"
+    },
+    {
+      "word": "Location",
+      "meaning": "地點；定位"
+    },
+    {
+      "word": "Lock",
+      "meaning": "鎖"
+    },
+    {
+      "word": "Locksmith",
+      "meaning": "鎖匠"
+    },
+    {
+      "word": "Logistics",
+      "meaning": "物流；運籌"
+    },
+    {
+      "word": "Logo",
+      "meaning": "標識"
+    },
+    {
+      "word": "Loom",
+      "meaning": "織布機"
+    },
+    {
+      "word": "Lose",
+      "meaning": "丟失；輸去；賠 錢"
+    },
+    {
+      "word": "Loss",
+      "meaning": "喪失；遺失"
+    },
+    {
+      "word": "Lounge",
+      "meaning": "閒蕩；躺椅"
+    },
+    {
+      "word": "Loyal",
+      "meaning": "忠誠的；忠心的"
+    },
+    {
+      "word": "Loyalty",
+      "meaning": "忠誠；忠心"
+    },
+    {
+      "word": "Lucrative",
+      "meaning": "賺錢的；有 利可圖的"
+    },
+    {
+      "word": "Luggage",
+      "meaning": "行李"
+    },
+    {
+      "word": "Lumber",
+      "meaning": "木材；木料"
+    }
+  ]
+}

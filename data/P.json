@@ -1,0 +1,817 @@
+{
+  "letter": "P",
+  "vocabulary": [
+    {
+      "word": "Package",
+      "meaning": "包裹；包"
+    },
+    {
+      "word": "Panel",
+      "meaning": "控制板；陪審員 名單"
+    },
+    {
+      "word": "Paragraph",
+      "meaning": "（文章的） 段；節"
+    },
+    {
+      "word": "Part",
+      "meaning": "部分；本分"
+    },
+    {
+      "word": "Partial",
+      "meaning": "部分的；局部 的"
+    },
+    {
+      "word": "Participant",
+      "meaning": "參與者"
+    },
+    {
+      "word": "Participate",
+      "meaning": "參加；參 與"
+    },
+    {
+      "word": "Particular",
+      "meaning": "特有的，獨 特的"
+    },
+    {
+      "word": "Particularly",
+      "meaning": "特別；尤 其"
+    },
+    {
+      "word": "Partner",
+      "meaning": "夥伴；同伴"
+    },
+    {
+      "word": "Partnership",
+      "meaning": "合夥關係"
+    },
+    {
+      "word": "Part-time",
+      "meaning": "兼職的"
+    },
+    {
+      "word": "Party",
+      "meaning": "聚會；派對；黨 派"
+    },
+    {
+      "word": "Pass",
+      "meaning": "穿過；通過"
+    },
+    {
+      "word": "Passage",
+      "meaning": "通行；走廊"
+    },
+    {
+      "word": "Passenger",
+      "meaning": "乘客"
+    },
+    {
+      "word": "Passport",
+      "meaning": "護照"
+    },
+    {
+      "word": "Patch",
+      "meaning": "補釘；補片"
+    },
+    {
+      "word": "Path",
+      "meaning": "小徑"
+    },
+    {
+      "word": "Patience",
+      "meaning": "耐心"
+    },
+    {
+      "word": "Patient",
+      "meaning": "有耐心的"
+    },
+    {
+      "word": "Pattern",
+      "meaning": "花樣；圖案"
+    },
+    {
+      "word": "Pay",
+      "meaning": "付；支付"
+    },
+    {
+      "word": "Payable",
+      "meaning": "應支付的；到 期的"
+    },
+    {
+      "word": "Payment",
+      "meaning": "支付；付款"
+    },
+    {
+      "word": "Payroll",
+      "meaning": "薪金總額；發 薪名單"
+    },
+    {
+      "word": "Peace",
+      "meaning": "和平；平靜"
+    },
+    {
+      "word": "Peaceful",
+      "meaning": "和平的；安 詳的"
+    },
+    {
+      "word": "Peculiar",
+      "meaning": "奇怪的；乖癖 的"
+    },
+    {
+      "word": "Penalize",
+      "meaning": "處罰；處刑"
+    },
+    {
+      "word": "Penalty",
+      "meaning": "處罰；刑罰"
+    },
+    {
+      "word": "Perceive",
+      "meaning": "察覺；感知"
+    },
+    {
+      "word": "Percent",
+      "meaning": "百分比；百分 率"
+    },
+    {
+      "word": "Percentage",
+      "meaning": "百分率； 百分比"
+    },
+    {
+      "word": "Perception",
+      "meaning": "感知；感 受"
+    },
+    {
+      "word": "Perfect",
+      "meaning": "完美的；理想 的"
+    },
+    {
+      "word": "Perform",
+      "meaning": "表演；實施"
+    },
+    {
+      "word": "Performance",
+      "meaning": "表演； 成效"
+    },
+    {
+      "word": "Perhaps",
+      "meaning": "也許；大概"
+    },
+    {
+      "word": "Period",
+      "meaning": "時期；期間； 生理期"
+    },
+    {
+      "word": "Periodical",
+      "meaning": "週期的；定 期的"
+    },
+    {
+      "word": "Permanent",
+      "meaning": "永恆的； 永遠的"
+    },
+    {
+      "word": "Permit",
+      "meaning": "允許；許可"
+    },
+    {
+      "word": "Persistence",
+      "meaning": "持續的； 持久的"
+    },
+    {
+      "word": "Persistent",
+      "meaning": "持續的；持 久的"
+    },
+    {
+      "word": "Personnel",
+      "meaning": "人員；員工"
+    },
+    {
+      "word": "Perspective",
+      "meaning": "透視的"
+    },
+    {
+      "word": "Persuade",
+      "meaning": "說服；勸服"
+    },
+    {
+      "word": "Persuasion",
+      "meaning": "說服；勸 服"
+    },
+    {
+      "word": "Pertain",
+      "meaning": "從屬；附屬"
+    },
+    {
+      "word": "Pertinent",
+      "meaning": "恰當的；貼 切的"
+    },
+    {
+      "word": "Petrol",
+      "meaning": "汽油"
+    },
+    {
+      "word": "Ph.D.",
+      "meaning": "博士學位 (="
+    },
+    {
+      "word": "Pharmacy",
+      "meaning": "藥房"
+    },
+    {
+      "word": "Photo",
+      "meaning": "照片"
+    },
+    {
+      "word": "Photograph",
+      "meaning": "攝影照"
+    },
+    {
+      "word": "Photographer",
+      "meaning": "攝影師"
+    },
+    {
+      "word": "Pile",
+      "meaning": "堆；一堆"
+    },
+    {
+      "word": "Pin",
+      "meaning": "大頭針；別針"
+    },
+    {
+      "word": "Pioneer",
+      "meaning": "拓荒者；開拓 者"
+    },
+    {
+      "word": "Pipeline",
+      "meaning": "渠道；路線"
+    },
+    {
+      "word": "Pitch",
+      "meaning": "投；擲；定在"
+    },
+    {
+      "word": "Place",
+      "meaning": "地點；地區；身 分"
+    },
+    {
+      "word": "Placement",
+      "meaning": "布置"
+    },
+    {
+      "word": "Placid",
+      "meaning": "平靜的；寧靜的"
+    },
+    {
+      "word": "Plain",
+      "meaning": "簡樸的；坦白的"
+    },
+    {
+      "word": "Plan",
+      "meaning": "計畫；方案"
+    },
+    {
+      "word": "Plane",
+      "meaning": "飛機"
+    },
+    {
+      "word": "Planet",
+      "meaning": "行星"
+    },
+    {
+      "word": "Plant",
+      "meaning": "植物"
+    },
+    {
+      "word": "Please",
+      "meaning": "請；討人喜歡； 討好"
+    },
+    {
+      "word": "Pleased",
+      "meaning": "喜歡的；滿意 的"
+    },
+    {
+      "word": "Pleasure",
+      "meaning": "愉悅；滿足"
+    },
+    {
+      "word": "Plug",
+      "meaning": "塞子，栓"
+    },
+    {
+      "word": "Plumber",
+      "meaning": "水管工"
+    },
+    {
+      "word": "Pocket",
+      "meaning": "口袋；財力"
+    },
+    {
+      "word": "Policy",
+      "meaning": "政策；方針"
+    },
+    {
+      "word": "Polite",
+      "meaning": "有禮貌的；客氣 的"
+    },
+    {
+      "word": "Poll",
+      "meaning": "投票；選舉"
+    },
+    {
+      "word": "Pollute",
+      "meaning": "汙染"
+    },
+    {
+      "word": "Pollution",
+      "meaning": "汙染"
+    },
+    {
+      "word": "Ponder",
+      "meaning": "仔細考慮；衡 量"
+    },
+    {
+      "word": "Population",
+      "meaning": "人口"
+    },
+    {
+      "word": "Portable",
+      "meaning": "手提式的； 輕便的"
+    },
+    {
+      "word": "Portfolio",
+      "meaning": "文件夾；個人 作品"
+    },
+    {
+      "word": "Pose",
+      "meaning": "姿勢"
+    },
+    {
+      "word": "Position",
+      "meaning": "位置；姿態"
+    },
+    {
+      "word": "Possess",
+      "meaning": "擁有；佔有"
+    },
+    {
+      "word": "Possession",
+      "meaning": "擁有；所 有物；財產"
+    },
+    {
+      "word": "Possibility",
+      "meaning": "可能性"
+    },
+    {
+      "word": "Possible",
+      "meaning": "可能的"
+    },
+    {
+      "word": "Post",
+      "meaning": "崗位；哨所"
+    },
+    {
+      "word": "Postage",
+      "meaning": "郵資；郵費"
+    },
+    {
+      "word": "Posting",
+      "meaning": "任命；委任職 位"
+    },
+    {
+      "word": "Postmaster",
+      "meaning": "郵政局長"
+    },
+    {
+      "word": "Postpone",
+      "meaning": "延遲"
+    },
+    {
+      "word": "Posture",
+      "meaning": "姿勢；姿態"
+    },
+    {
+      "word": "Potency",
+      "meaning": "權力；效力"
+    },
+    {
+      "word": "Potential",
+      "meaning": "有潛力的； 可能的"
+    },
+    {
+      "word": "Power",
+      "meaning": "力量；權力"
+    },
+    {
+      "word": "Powerful",
+      "meaning": "強大的；權 力大的"
+    },
+    {
+      "word": "PR",
+      "meaning": "公共關係 (="
+    },
+    {
+      "word": "Practical",
+      "meaning": "有用的；實 際的"
+    },
+    {
+      "word": "Practice",
+      "meaning": "練習"
+    },
+    {
+      "word": "Precise",
+      "meaning": "精準的"
+    },
+    {
+      "word": "Precisely",
+      "meaning": "精準地"
+    },
+    {
+      "word": "Precondition",
+      "meaning": "先決條 件"
+    },
+    {
+      "word": "Predict",
+      "meaning": "預言；預知"
+    },
+    {
+      "word": "Predictable",
+      "meaning": "可預言的"
+    },
+    {
+      "word": "Prediction",
+      "meaning": "預言；預報"
+    },
+    {
+      "word": "Predisposition",
+      "meaning": "傾向； 素質"
+    },
+    {
+      "word": "Predominate",
+      "meaning": "主宰； 支配"
+    },
+    {
+      "word": "Preface",
+      "meaning": "序言；引語"
+    },
+    {
+      "word": "Prefer",
+      "meaning": "偏好"
+    },
+    {
+      "word": "Preference",
+      "meaning": "偏好；喜 愛"
+    },
+    {
+      "word": "Prejudice",
+      "meaning": "偏見；歧視"
+    },
+    {
+      "word": "Premises",
+      "meaning": "生產場所； 經營場址"
+    },
+    {
+      "word": "Premium",
+      "meaning": "高價的；優 質的"
+    },
+    {
+      "word": "Prepaid",
+      "meaning": "預先付的"
+    },
+    {
+      "word": "Prepare",
+      "meaning": "準備"
+    },
+    {
+      "word": "Prescription",
+      "meaning": "命令；指 示；處方"
+    },
+    {
+      "word": "Present",
+      "meaning": "現在的；當前 的；出席的"
+    },
+    {
+      "word": "Preserve",
+      "meaning": "保存；保藏"
+    },
+    {
+      "word": "President",
+      "meaning": "總統；會長； 主席"
+    },
+    {
+      "word": "Press",
+      "meaning": "按；壓；迫使"
+    },
+    {
+      "word": "Pressure",
+      "meaning": "壓力"
+    },
+    {
+      "word": "Presume",
+      "meaning": "設想；相假 設"
+    },
+    {
+      "word": "Pretend",
+      "meaning": "假裝；佯裝"
+    },
+    {
+      "word": "Pretense",
+      "meaning": "假裝；矯飾"
+    },
+    {
+      "word": "Pretentious",
+      "meaning": "矯飾的； 做作的"
+    },
+    {
+      "word": "Prevail",
+      "meaning": "勝過；戰勝"
+    },
+    {
+      "word": "Prevalent",
+      "meaning": "流行的；盛 行的"
+    },
+    {
+      "word": "Prevent",
+      "meaning": "防止；預防"
+    },
+    {
+      "word": "Preventive",
+      "meaning": "預防的； 防止的"
+    },
+    {
+      "word": "Previous",
+      "meaning": "以前的"
+    },
+    {
+      "word": "Previously",
+      "meaning": "事先；以 前"
+    },
+    {
+      "word": "Price",
+      "meaning": "費用；價錢"
+    },
+    {
+      "word": "Priceless",
+      "meaning": "貴重的；無 價的"
+    },
+    {
+      "word": "Primarily",
+      "meaning": "首先；起初； 主要地"
+    },
+    {
+      "word": "Prime",
+      "meaning": "最初的；原始的"
+    },
+    {
+      "word": "Principal",
+      "meaning": "主要的；首 要的"
+    },
+    {
+      "word": "Principle",
+      "meaning": "原則；原理"
+    },
+    {
+      "word": "Prior",
+      "meaning": "在前的；居先的"
+    },
+    {
+      "word": "Prioritize",
+      "meaning": "按優先順序 處理"
+    },
+    {
+      "word": "Priority",
+      "meaning": "優先；重點"
+    },
+    {
+      "word": "Privacy",
+      "meaning": "隱私"
+    },
+    {
+      "word": "Private",
+      "meaning": "隱私的"
+    },
+    {
+      "word": "Privatize",
+      "meaning": "使私有（民 營）化"
+    },
+    {
+      "word": "Privilege",
+      "meaning": "特權；優特"
+    },
+    {
+      "word": "Prize",
+      "meaning": "獎品；獎賞"
+    },
+    {
+      "word": "Probably",
+      "meaning": "大概；或許"
+    },
+    {
+      "word": "Procedure",
+      "meaning": "程序；手續"
+    },
+    {
+      "word": "Proceed",
+      "meaning": "開始；著手； 出發"
+    },
+    {
+      "word": "Process",
+      "meaning": "過程；進程"
+    },
+    {
+      "word": "Procure",
+      "meaning": "引起；導致"
+    },
+    {
+      "word": "Procurement",
+      "meaning": "取得； 採購"
+    },
+    {
+      "word": "Product",
+      "meaning": "產品；成品"
+    },
+    {
+      "word": "Production",
+      "meaning": "生產；製 作"
+    },
+    {
+      "word": "Productivity",
+      "meaning": "生產力； 生產率"
+    },
+    {
+      "word": "Profession",
+      "meaning": "職業；同 業"
+    },
+    {
+      "word": "Professional",
+      "meaning": "專業的"
+    },
+    {
+      "word": "Proficiency",
+      "meaning": "精通；熟 練"
+    },
+    {
+      "word": "Profit",
+      "meaning": "得益；獲益"
+    },
+    {
+      "word": "Profitable",
+      "meaning": "有利的；贏 利的"
+    },
+    {
+      "word": "Profound",
+      "meaning": "深刻的；深 切的"
+    },
+    {
+      "word": "Program",
+      "meaning": "計畫；方案； 節目"
+    },
+    {
+      "word": "Programmer",
+      "meaning": "程式設 計師"
+    },
+    {
+      "word": "Progress",
+      "meaning": "前進；進行"
+    },
+    {
+      "word": "Progression",
+      "meaning": "前進"
+    },
+    {
+      "word": "Prohibit",
+      "meaning": "禁止；妨礙"
+    },
+    {
+      "word": "Project",
+      "meaning": "計畫；投射"
+    },
+    {
+      "word": "Projection",
+      "meaning": "投擲；發射； 投影"
+    },
+    {
+      "word": "Prolific",
+      "meaning": "多產的；豐富 的"
+    },
+    {
+      "word": "Prolong",
+      "meaning": "延長；拖延"
+    },
+    {
+      "word": "Promise",
+      "meaning": "承諾；允諾"
+    },
+    {
+      "word": "Promote",
+      "meaning": "晉升；促進"
+    },
+    {
+      "word": "Promotional",
+      "meaning": "增進的； 獎勵的"
+    },
+    {
+      "word": "Proof",
+      "meaning": "證據；物證"
+    },
+    {
+      "word": "Proper",
+      "meaning": "適合的；適當 的"
+    },
+    {
+      "word": "Property",
+      "meaning": "資產；所有 物"
+    },
+    {
+      "word": "Proposal",
+      "meaning": "計畫；提案； 求婚"
+    },
+    {
+      "word": "Propose",
+      "meaning": "計畫；建議； 求婚"
+    },
+    {
+      "word": "Prospect",
+      "meaning": "指望；預期"
+    },
+    {
+      "word": "Protect",
+      "meaning": "保護；防護"
+    },
+    {
+      "word": "Protection",
+      "meaning": "保護；防護"
+    },
+    {
+      "word": "Proud",
+      "meaning": "驕傲的；有自尊 心的"
+    },
+    {
+      "word": "Prove",
+      "meaning": "證明；證實"
+    },
+    {
+      "word": "Provide",
+      "meaning": "提供"
+    },
+    {
+      "word": "Proximity",
+      "meaning": "接近；鄰近"
+    },
+    {
+      "word": "Public",
+      "meaning": "公眾的"
+    },
+    {
+      "word": "Publication",
+      "meaning": "出版物； 公布"
+    },
+    {
+      "word": "Publicize",
+      "meaning": "宣傳；公布"
+    },
+    {
+      "word": "Publish",
+      "meaning": "出版；發行"
+    },
+    {
+      "word": "Publisher",
+      "meaning": "出版社"
+    },
+    {
+      "word": "Punish",
+      "meaning": "處罰"
+    },
+    {
+      "word": "Punishment",
+      "meaning": "處罰"
+    },
+    {
+      "word": "Purchase",
+      "meaning": "購買；獲得"
+    },
+    {
+      "word": "Pure",
+      "meaning": "純潔的；完全的"
+    },
+    {
+      "word": "Purely",
+      "meaning": "純粹地"
+    },
+    {
+      "word": "Purify",
+      "meaning": "使純淨；淨化"
+    },
+    {
+      "word": "Purpose",
+      "meaning": "目的；意圖"
+    },
+    {
+      "word": "Pursue",
+      "meaning": "追求；求愛； 追趕"
+    },
+    {
+      "word": "Pursuit",
+      "meaning": "追求；尋求"
+    }
+  ]
+}

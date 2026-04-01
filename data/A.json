@@ -1,0 +1,1125 @@
+{
+  "letter": "A",
+  "vocabulary": [
+    {
+      "word": "Abandon",
+      "meaning": "拋棄；遺棄"
+    },
+    {
+      "word": "Abide",
+      "meaning": "忍受；容忍"
+    },
+    {
+      "word": "Ability",
+      "meaning": "能力；才能"
+    },
+    {
+      "word": "Able",
+      "meaning": "能；可；會"
+    },
+    {
+      "word": "Abnormal",
+      "meaning": "不正常的；反 常的"
+    },
+    {
+      "word": "Abroad",
+      "meaning": "在國外；到國外"
+    },
+    {
+      "word": "Aboard",
+      "meaning": "在（交通工具） 上；上（交通工具）"
+    },
+    {
+      "word": "Abolish",
+      "meaning": "廢除；廢止"
+    },
+    {
+      "word": "Aborigine",
+      "meaning": "土著；原住民"
+    },
+    {
+      "word": "Abort",
+      "meaning": "流產；夭折；（計 畫等）失敗"
+    },
+    {
+      "word": "Abound",
+      "meaning": "富足；充滿"
+    },
+    {
+      "word": "About",
+      "meaning": "在四周；到處"
+    },
+    {
+      "word": "Above",
+      "meaning": "在上面；向上面"
+    },
+    {
+      "word": "Above-average",
+      "meaning": "在平均 水平以上；超過平均水平"
+    },
+    {
+      "word": "Abrupt",
+      "meaning": "突然的；唐突的"
+    },
+    {
+      "word": "Abruptly",
+      "meaning": "突然地；唐突 地"
+    },
+    {
+      "word": "Absence",
+      "meaning": "不在，缺席"
+    },
+    {
+      "word": "Absent",
+      "meaning": "缺席的，不在場 的"
+    },
+    {
+      "word": "Absolute",
+      "meaning": "純粹的；完全 的"
+    },
+    {
+      "word": "Absolutely",
+      "meaning": "絕對地，完 全地"
+    },
+    {
+      "word": "Absorb",
+      "meaning": "吸收；理解"
+    },
+    {
+      "word": "Abstract",
+      "meaning": "抽象的；深奧 的"
+    },
+    {
+      "word": "Absurd",
+      "meaning": "不合理的，荒謬 的"
+    },
+    {
+      "word": "Abundance",
+      "meaning": "豐富；充足"
+    },
+    {
+      "word": "Abundant",
+      "meaning": "大量的；充 足的"
+    },
+    {
+      "word": "Abuse",
+      "meaning": "濫用；虐待"
+    },
+    {
+      "word": "Abusive",
+      "meaning": "辱罵的；濫用 的"
+    },
+    {
+      "word": "Academic",
+      "meaning": "學校的；學 術的"
+    },
+    {
+      "word": "Academy",
+      "meaning": "學院；大學"
+    },
+    {
+      "word": "Accelerate",
+      "meaning": "加快；增長"
+    },
+    {
+      "word": "Accent",
+      "meaning": "口音，腔調"
+    },
+    {
+      "word": "Accept",
+      "meaning": "接受；答應"
+    },
+    {
+      "word": "Acceptable",
+      "meaning": "可以接受 的；令人滿意的"
+    },
+    {
+      "word": "Acceptance",
+      "meaning": "接受；贊 同"
+    },
+    {
+      "word": "Access",
+      "meaning": "進入；入口"
+    },
+    {
+      "word": "Accessibility",
+      "meaning": "易接近； 易受影響"
+    },
+    {
+      "word": "Accessible",
+      "meaning": "可接近的； 可進入的"
+    },
+    {
+      "word": "Accessory",
+      "meaning": "附件；配件"
+    },
+    {
+      "word": "Accident",
+      "meaning": "事故；災禍"
+    },
+    {
+      "word": "Accidental",
+      "meaning": "偶然的；意 外的"
+    },
+    {
+      "word": "Accident-prone",
+      "meaning": "容易受 傷的；容易出意外的"
+    },
+    {
+      "word": "Acclaim",
+      "meaning": "歡呼；喝采"
+    },
+    {
+      "word": "Acclimatize",
+      "meaning": "使適應新環 境"
+    },
+    {
+      "word": "Accommodate",
+      "meaning": "使適應； 使相符"
+    },
+    {
+      "word": "Accommodation",
+      "meaning": "適應； 調節"
+    },
+    {
+      "word": "Accompany",
+      "meaning": "陪同，伴 隨"
+    },
+    {
+      "word": "Accomplish",
+      "meaning": "完成，實 現，達到"
+    },
+    {
+      "word": "Accomplishment",
+      "meaning": "成就； 成績"
+    },
+    {
+      "word": "Accord",
+      "meaning": "使一致，調解"
+    },
+    {
+      "word": "According",
+      "meaning": "相符的；和 諧的"
+    },
+    {
+      "word": "Account",
+      "meaning": "帳目，帳單"
+    },
+    {
+      "word": "Accountable",
+      "meaning": "應負責任 的；可說明的"
+    },
+    {
+      "word": "Accountant",
+      "meaning": "會計師；會 計人員"
+    },
+    {
+      "word": "Accounting",
+      "meaning": "會計學；結 帳"
+    },
+    {
+      "word": "Accrue",
+      "meaning": "積累；獲得"
+    },
+    {
+      "word": "Accumulate",
+      "meaning": "累積；積 聚"
+    },
+    {
+      "word": "Accumulation",
+      "meaning": "積累；積 聚"
+    },
+    {
+      "word": "Accuracy",
+      "meaning": "正確；準確"
+    },
+    {
+      "word": "Accurate",
+      "meaning": "準確的；精確 的"
+    },
+    {
+      "word": "Accuse",
+      "meaning": "控告；譴責"
+    },
+    {
+      "word": "Accustom",
+      "meaning": "習慣（於）"
+    },
+    {
+      "word": "Ache",
+      "meaning": "疼痛"
+    },
+    {
+      "word": "Achieve",
+      "meaning": "完成，實現"
+    },
+    {
+      "word": "Achievement",
+      "meaning": "達成；完 成"
+    },
+    {
+      "word": "Acknowledge",
+      "meaning": "承認"
+    },
+    {
+      "word": "Acknowledgement",
+      "meaning": "承 認；確認；認可"
+    },
+    {
+      "word": "Acquire",
+      "meaning": "取得；獲得"
+    },
+    {
+      "word": "Acquisitive",
+      "meaning": "想獲得的； 貪得無厭的"
+    },
+    {
+      "word": "Acquisition",
+      "meaning": "獲得，取得"
+    },
+    {
+      "word": "Acre",
+      "meaning": "英畝；地產"
+    },
+    {
+      "word": "Across",
+      "meaning": "橫越，穿過； 在⋯⋯那邊"
+    },
+    {
+      "word": "Act",
+      "meaning": "扮演；做事；見效"
+    },
+    {
+      "word": "Action",
+      "meaning": "行動；行為"
+    },
+    {
+      "word": "Activate",
+      "meaning": "使活化；使活 潑"
+    },
+    {
+      "word": "Active",
+      "meaning": "活躍的；活潑的； 積極的"
+    },
+    {
+      "word": "Activity",
+      "meaning": "活動；行動"
+    },
+    {
+      "word": "Actor",
+      "meaning": "演員；行動者"
+    },
+    {
+      "word": "Actress",
+      "meaning": "女演員"
+    },
+    {
+      "word": "Actual",
+      "meaning": "實際的；事實上 的"
+    },
+    {
+      "word": "Actually",
+      "meaning": "實際上；真的"
+    },
+    {
+      "word": "Acute",
+      "meaning": "嚴重的；敏銳的"
+    },
+    {
+      "word": "Adapt",
+      "meaning": "使適應，使適合"
+    },
+    {
+      "word": "Adapter",
+      "meaning": "改編者；轉接 器"
+    },
+    {
+      "word": "Add",
+      "meaning": "添加；增加"
+    },
+    {
+      "word": "Addict",
+      "meaning": "使沉溺；使醉心"
+    },
+    {
+      "word": "Addiction",
+      "meaning": "沉溺；成癮"
+    },
+    {
+      "word": "Addictive",
+      "meaning": "成癮的；上癮 的"
+    },
+    {
+      "word": "Addition",
+      "meaning": "加；附加"
+    },
+    {
+      "word": "Additionally",
+      "meaning": "附加地； 同時；此外"
+    },
+    {
+      "word": "Address",
+      "meaning": "住址；地址"
+    },
+    {
+      "word": "Adept",
+      "meaning": "能手；內行"
+    },
+    {
+      "word": "Adequate",
+      "meaning": "足夠的；適 當的"
+    },
+    {
+      "word": "Adhere",
+      "meaning": "黏附；遵守；堅 持"
+    },
+    {
+      "word": "Adjust",
+      "meaning": "調整；校正"
+    },
+    {
+      "word": "Adjustment",
+      "meaning": "調整；校正"
+    },
+    {
+      "word": "Administrate",
+      "meaning": "管理；支 配"
+    },
+    {
+      "word": "Administration",
+      "meaning": "管理； 經營；行政"
+    },
+    {
+      "word": "Administrator",
+      "meaning": "管理人； 行政官員"
+    },
+    {
+      "word": "Admirable",
+      "meaning": "值得讚揚的； 令人欽佩的"
+    },
+    {
+      "word": "Admiration",
+      "meaning": "欽佩；欣賞"
+    },
+    {
+      "word": "Admire",
+      "meaning": "欽佩；欣賞"
+    },
+    {
+      "word": "Admit",
+      "meaning": "承認；准許進入"
+    },
+    {
+      "word": "Admittance",
+      "meaning": "進入；入 場許可"
+    },
+    {
+      "word": "Adolescence",
+      "meaning": "青春期； 青少年時期"
+    },
+    {
+      "word": "Adolescent",
+      "meaning": "青少年的； 幼稚的"
+    },
+    {
+      "word": "Adopt",
+      "meaning": "採取；採納"
+    },
+    {
+      "word": "Adoption",
+      "meaning": "採納；採用"
+    },
+    {
+      "word": "Adorn",
+      "meaning": "裝飾；使生色"
+    },
+    {
+      "word": "Adult",
+      "meaning": "成年人"
+    },
+    {
+      "word": "Advance",
+      "meaning": "前進；進展"
+    },
+    {
+      "word": "Advanced",
+      "meaning": "在前面的； 先進的；開明的"
+    },
+    {
+      "word": "Advantage",
+      "meaning": "優點；利益"
+    },
+    {
+      "word": "Adventure",
+      "meaning": "冒險 ;冒險 精神"
+    },
+    {
+      "word": "Adversary",
+      "meaning": "敵手；敵人"
+    },
+    {
+      "word": "Adverse",
+      "meaning": "反面的；不利 的"
+    },
+    {
+      "word": "Advertise",
+      "meaning": "廣告；公布"
+    },
+    {
+      "word": "Advertisement",
+      "meaning": "廣告； 宣傳"
+    },
+    {
+      "word": "Advice",
+      "meaning": "勸告；忠告"
+    },
+    {
+      "word": "Advisable",
+      "meaning": "可取的；適 當的"
+    },
+    {
+      "word": "Advise",
+      "meaning": "勸告；忠告"
+    },
+    {
+      "word": "Adviser",
+      "meaning": "顧問；勸告者"
+    },
+    {
+      "word": "Advocate",
+      "meaning": "提倡者；辯 護者；律師"
+    },
+    {
+      "word": "Affair",
+      "meaning": "事件；事務"
+    },
+    {
+      "word": "Affect",
+      "meaning": "影響；對⋯⋯發生作用"
+    },
+    {
+      "word": "Affection",
+      "meaning": "愛；情愛"
+    },
+    {
+      "word": "Affirm",
+      "meaning": "申明；堅稱；證 實"
+    },
+    {
+      "word": "Affirmative",
+      "meaning": "肯定的；表 示贊成的"
+    },
+    {
+      "word": "Affix",
+      "meaning": "貼上；添上；附上"
+    },
+    {
+      "word": "Afraid",
+      "meaning": "害怕的；恐怕； 遺憾"
+    },
+    {
+      "word": "After",
+      "meaning": "在⋯之後"
+    },
+    {
+      "word": "Afternoon",
+      "meaning": "下午；午後"
+    },
+    {
+      "word": "After-tax",
+      "meaning": "稅後；淨收的"
+    },
+    {
+      "word": "Afterward",
+      "meaning": "之後；以後"
+    },
+    {
+      "word": "Again",
+      "meaning": "再；再一次"
+    },
+    {
+      "word": "Against",
+      "meaning": "反對；違反"
+    },
+    {
+      "word": "Age",
+      "meaning": "年齡"
+    },
+    {
+      "word": "Agency",
+      "meaning": "經銷處；代理 機構"
+    },
+    {
+      "word": "Agenda",
+      "meaning": "待議諸事項； 議程"
+    },
+    {
+      "word": "Agent",
+      "meaning": "代理商；仲介人"
+    },
+    {
+      "word": "Aggression",
+      "meaning": "侵略"
+    },
+    {
+      "word": "Aggressive",
+      "meaning": "侵略的； 好鬥的"
+    },
+    {
+      "word": "Agility",
+      "meaning": "敏捷；靈活 143."
+    },
+    {
+      "word": "Agree",
+      "meaning": "同意；贊同"
+    },
+    {
+      "word": "Agreement",
+      "meaning": "同意；協定"
+    },
+    {
+      "word": "Agricultural",
+      "meaning": "農業的； 務農的"
+    },
+    {
+      "word": "Ahead",
+      "meaning": "在前；向前； 預先"
+    },
+    {
+      "word": "Aid",
+      "meaning": "幫助；救助"
+    },
+    {
+      "word": "Aim",
+      "meaning": "瞄準；目的"
+    },
+    {
+      "word": "Air-conditioner",
+      "meaning": "冷氣機"
+    },
+    {
+      "word": "Aircraft",
+      "meaning": "飛機；飛艇"
+    },
+    {
+      "word": "Airline",
+      "meaning": "航線；航空公司"
+    },
+    {
+      "word": "Airport",
+      "meaning": "機場"
+    },
+    {
+      "word": "Aisle",
+      "meaning": "通道；走道"
+    },
+    {
+      "word": "Alarm",
+      "meaning": "警報；鬧鐘"
+    },
+    {
+      "word": "Alert",
+      "meaning": "使警覺；使注意"
+    },
+    {
+      "word": "Align",
+      "meaning": "排成直線；使結 盟"
+    },
+    {
+      "word": "Alike",
+      "meaning": "相同的；相像的"
+    },
+    {
+      "word": "Allege",
+      "meaning": "斷言；宣稱"
+    },
+    {
+      "word": "Allegedly",
+      "meaning": "據傳說；據 宣稱"
+    },
+    {
+      "word": "Allergy",
+      "meaning": "過敏症"
+    },
+    {
+      "word": "Alley",
+      "meaning": "小巷；小徑"
+    },
+    {
+      "word": "Alliance",
+      "meaning": "結盟；聯盟"
+    },
+    {
+      "word": "Allocate",
+      "meaning": "分派；分配"
+    },
+    {
+      "word": "Allow",
+      "meaning": "允許；准許"
+    },
+    {
+      "word": "Allowance",
+      "meaning": "津貼；補貼"
+    },
+    {
+      "word": "Allure",
+      "meaning": "引誘；誘惑"
+    },
+    {
+      "word": "Almost",
+      "meaning": "幾乎；差不多"
+    },
+    {
+      "word": "Along",
+      "meaning": "沿著；順著"
+    },
+    {
+      "word": "Already",
+      "meaning": "已經；先前"
+    },
+    {
+      "word": "Alter",
+      "meaning": "改變；修改"
+    },
+    {
+      "word": "Alternate",
+      "meaning": "交替的；輪流 的"
+    },
+    {
+      "word": "Alternative",
+      "meaning": "替代的；供 選擇的"
+    },
+    {
+      "word": "Altogether",
+      "meaning": "完全；全然"
+    },
+    {
+      "word": "Amateur",
+      "meaning": "業餘的；外行 的"
+    },
+    {
+      "word": "Amaze",
+      "meaning": "使驚奇；使驚愕"
+    },
+    {
+      "word": "Ambiguous",
+      "meaning": "含糊不清 的；引起歧義的"
+    },
+    {
+      "word": "Ambition",
+      "meaning": "雄心；抱負"
+    },
+    {
+      "word": "Amend",
+      "meaning": "修訂；修改"
+    },
+    {
+      "word": "Amendment",
+      "meaning": "改正；修 正；修正案"
+    },
+    {
+      "word": "Amid",
+      "meaning": "在⋯之間；被⋯包圍"
+    },
+    {
+      "word": "Among",
+      "meaning": "在⋯之中；在⋯中間"
+    },
+    {
+      "word": "Amount",
+      "meaning": "總數；總額"
+    },
+    {
+      "word": "Amplify",
+      "meaning": "增強；擴大"
+    },
+    {
+      "word": "Amuse",
+      "meaning": "使歡樂；使發笑"
+    },
+    {
+      "word": "Analyze",
+      "meaning": "分析"
+    },
+    {
+      "word": "Angle",
+      "meaning": "角；角度"
+    },
+    {
+      "word": "Animate",
+      "meaning": "賦予生命；使 有生命"
+    },
+    {
+      "word": "Anniversary",
+      "meaning": "週年紀念"
+    },
+    {
+      "word": "Announce",
+      "meaning": "宣布；發布"
+    },
+    {
+      "word": "Announcement",
+      "meaning": "通告； 布告"
+    },
+    {
+      "word": "Annual",
+      "meaning": "一年一次的；每 年的"
+    },
+    {
+      "word": "Annually",
+      "meaning": "每年；每年 一次"
+    },
+    {
+      "word": "Anonymous",
+      "meaning": "匿名的； 姓氏不明的"
+    },
+    {
+      "word": "Another",
+      "meaning": "又一；再一"
+    },
+    {
+      "word": "Answer",
+      "meaning": "回答；答覆"
+    },
+    {
+      "word": "Antibiotic",
+      "meaning": "抗生的；抗 菌的"
+    },
+    {
+      "word": "Anxiety",
+      "meaning": "焦慮；掛念"
+    },
+    {
+      "word": "Anxious",
+      "meaning": "焦慮的；掛念 的"
+    },
+    {
+      "word": "Any",
+      "meaning": "任一；每一"
+    },
+    {
+      "word": "Apart",
+      "meaning": "分開地；有距離 地"
+    },
+    {
+      "word": "Apologetic",
+      "meaning": "道歉的；認 錯的"
+    },
+    {
+      "word": "Apology",
+      "meaning": "道歉；陪罪"
+    },
+    {
+      "word": "Apparent",
+      "meaning": "表面的；外 觀的"
+    },
+    {
+      "word": "Apparently",
+      "meaning": "顯然地； 表面上"
+    },
+    {
+      "word": "Appeal",
+      "meaning": "呼籲；懇求"
+    },
+    {
+      "word": "Appear",
+      "meaning": "出現；顯露"
+    },
+    {
+      "word": "Appearance",
+      "meaning": "出現；顯 露"
+    },
+    {
+      "word": "Appetite",
+      "meaning": "食慾；胃口"
+    },
+    {
+      "word": "Applaud",
+      "meaning": "鼓掌歡迎；喝 采"
+    },
+    {
+      "word": "Appliance",
+      "meaning": "用具；裝置"
+    },
+    {
+      "word": "Applicant",
+      "meaning": "申請人"
+    },
+    {
+      "word": "Apply",
+      "meaning": "申請；請求"
+    },
+    {
+      "word": "Appoint",
+      "meaning": "任命；指派"
+    },
+    {
+      "word": "Appraise",
+      "meaning": "估計；估量"
+    },
+    {
+      "word": "Apprehend",
+      "meaning": "逮捕； 對⋯⋯擔慮"
+    },
+    {
+      "word": "Apprentice",
+      "meaning": "徒弟；見習 生"
+    },
+    {
+      "word": "Approach",
+      "meaning": "接近；靠近"
+    },
+    {
+      "word": "Appropriate",
+      "meaning": "適當的； 恰當的"
+    },
+    {
+      "word": "Approval",
+      "meaning": "批准；認可"
+    },
+    {
+      "word": "Approve",
+      "meaning": "同意；贊許"
+    },
+    {
+      "word": "Approximate",
+      "meaning": "接近的； 大約的"
+    },
+    {
+      "word": "Apt",
+      "meaning": "易於⋯的；有⋯傾向的"
+    },
+    {
+      "word": "Architect",
+      "meaning": "建築師；設計 師"
+    },
+    {
+      "word": "Architecture",
+      "meaning": "建築物； 建築學；結構"
+    },
+    {
+      "word": "Archive",
+      "meaning": "把⋯存檔；把⋯收集歸檔"
+    },
+    {
+      "word": "Area",
+      "meaning": "地區；區域"
+    },
+    {
+      "word": "Arena",
+      "meaning": "圓形運動場；比 賽場"
+    },
+    {
+      "word": "Argue",
+      "meaning": "爭論；辯論；主 張"
+    },
+    {
+      "word": "Argument",
+      "meaning": "爭執；爭吵"
+    },
+    {
+      "word": "Arise",
+      "meaning": "升起；上升；產 生"
+    },
+    {
+      "word": "Around",
+      "meaning": "到處；周圍"
+    },
+    {
+      "word": "Arouse",
+      "meaning": "喚起；激動； 使奮發"
+    },
+    {
+      "word": "Arrange",
+      "meaning": "整理；安排； 籌備"
+    },
+    {
+      "word": "Arrest",
+      "meaning": "逮捕；拘留"
+    },
+    {
+      "word": "Arrival",
+      "meaning": "到達；到來"
+    },
+    {
+      "word": "Arrive",
+      "meaning": "到達；到來"
+    },
+    {
+      "word": "Articulate",
+      "meaning": "清楚地講話； 清晰地發音；明確有力地 表達"
+    },
+    {
+      "word": "Artificial",
+      "meaning": "人工的；人造 的"
+    },
+    {
+      "word": "Ascend",
+      "meaning": "登高；上升"
+    },
+    {
+      "word": "Assemble",
+      "meaning": "集合；召集"
+    },
+    {
+      "word": "Assert",
+      "meaning": "斷言；聲稱"
+    },
+    {
+      "word": "Assess",
+      "meaning": "對⋯⋯進行估價；評價"
+    },
+    {
+      "word": "Assign",
+      "meaning": "分配；分派"
+    },
+    {
+      "word": "Assignment",
+      "meaning": "任務；工 作"
+    },
+    {
+      "word": "Assimilate",
+      "meaning": "被吸收；被 消化"
+    },
+    {
+      "word": "Assist",
+      "meaning": "幫助；協助"
+    },
+    {
+      "word": "Assistance",
+      "meaning": "援助；幫助"
+    },
+    {
+      "word": "Associate",
+      "meaning": "夥伴；同事"
+    },
+    {
+      "word": "Association",
+      "meaning": "協會；公 會；聯盟"
+    },
+    {
+      "word": "Assume",
+      "meaning": "以為；假定為"
+    },
+    {
+      "word": "Assurance",
+      "meaning": "保證"
+    },
+    {
+      "word": "Assure",
+      "meaning": "向⋯⋯保證；擔保"
+    },
+    {
+      "word": "Astonish",
+      "meaning": "使吃驚；使驚 訝"
+    },
+    {
+      "word": "At",
+      "meaning": "在⋯地點；在⋯時刻"
+    },
+    {
+      "word": "ATM",
+      "meaning": "自動存提款機 (="
+    },
+    {
+      "word": "Attach",
+      "meaning": "附屬；附加"
+    },
+    {
+      "word": "Attachment",
+      "meaning": "附屬物； 附件"
+    },
+    {
+      "word": "Attain",
+      "meaning": "達到；獲得"
+    },
+    {
+      "word": "Attempt",
+      "meaning": "企圖；嘗試"
+    },
+    {
+      "word": "Attend",
+      "meaning": "出席；參加"
+    },
+    {
+      "word": "Attendance",
+      "meaning": "到場；出 席"
+    },
+    {
+      "word": "Attention",
+      "meaning": "注意力；專心"
+    },
+    {
+      "word": "Attest",
+      "meaning": "證實；證明"
+    },
+    {
+      "word": "Attorney",
+      "meaning": "律師"
+    },
+    {
+      "word": "Attract",
+      "meaning": "吸引；引起"
+    },
+    {
+      "word": "Attribute",
+      "meaning": "把⋯歸因於；把⋯歸咎於"
+    },
+    {
+      "word": "Auction",
+      "meaning": "拍賣"
+    },
+    {
+      "word": "Audience",
+      "meaning": "聽眾；觀眾"
+    },
+    {
+      "word": "Audit",
+      "meaning": "審計；查帳"
+    },
+    {
+      "word": "Auditory",
+      "meaning": "耳朵的；聽覺 的"
+    },
+    {
+      "word": "Author",
+      "meaning": "作者；作家"
+    },
+    {
+      "word": "Automatic",
+      "meaning": "自動的；習 慣性的"
+    },
+    {
+      "word": "Available",
+      "meaning": "可用的；可 利用的"
+    },
+    {
+      "word": "Avenue",
+      "meaning": "大街；大道"
+    },
+    {
+      "word": "Average",
+      "meaning": "平均；中等"
+    },
+    {
+      "word": "Avert",
+      "meaning": "避開；移開"
+    },
+    {
+      "word": "Avoid",
+      "meaning": "避開；躲開"
+    },
+    {
+      "word": "Avoidance",
+      "meaning": "逃避；迴避"
+    },
+    {
+      "word": "Await",
+      "meaning": "等候；期待"
+    },
+    {
+      "word": "Awareness",
+      "meaning": "察覺；覺 悟"
+    }
+  ]
+}

@@ -1,0 +1,777 @@
+{
+  "letter": "E",
+  "vocabulary": [
+    {
+      "word": "Each",
+      "meaning": "各個；每個"
+    },
+    {
+      "word": "Eager",
+      "meaning": "熱心的；熱切的"
+    },
+    {
+      "word": "Earn",
+      "meaning": "掙得；博得"
+    },
+    {
+      "word": "Earnings",
+      "meaning": "收入；薪資"
+    },
+    {
+      "word": "Ease",
+      "meaning": "減輕，緩和"
+    },
+    {
+      "word": "East",
+      "meaning": "東方；東"
+    },
+    {
+      "word": "Easy",
+      "meaning": "簡單的；輕易的"
+    },
+    {
+      "word": "Eco-friendly",
+      "meaning": "對環境友 善的"
+    },
+    {
+      "word": "Economical",
+      "meaning": "經濟的； 節儉的"
+    },
+    {
+      "word": "Economize",
+      "meaning": "節約；節 省"
+    },
+    {
+      "word": "Economy",
+      "meaning": "節約；經濟"
+    },
+    {
+      "word": "Edge",
+      "meaning": "稜；邊緣"
+    },
+    {
+      "word": "Edit",
+      "meaning": "編輯；校訂"
+    },
+    {
+      "word": "Editor",
+      "meaning": "編輯"
+    },
+    {
+      "word": "Editorial",
+      "meaning": "社論"
+    },
+    {
+      "word": "Education",
+      "meaning": "教育"
+    },
+    {
+      "word": "Effect",
+      "meaning": "造成；產生"
+    },
+    {
+      "word": "Effective",
+      "meaning": "有效的；生 效的"
+    },
+    {
+      "word": "Efficiencyn",
+      "meaning": "效率；效 能；功效"
+    },
+    {
+      "word": "Efficient",
+      "meaning": "效率高的；有 能力的"
+    },
+    {
+      "word": "Effort",
+      "meaning": "努力；盡力"
+    },
+    {
+      "word": "Either",
+      "meaning": "任一的"
+    },
+    {
+      "word": "Eject",
+      "meaning": "逐出；轟出"
+    },
+    {
+      "word": "Elaborate",
+      "meaning": "精心製作； 詳盡闡述"
+    },
+    {
+      "word": "Elder",
+      "meaning": "年長的"
+    },
+    {
+      "word": "Elect",
+      "meaning": "選舉；推選"
+    },
+    {
+      "word": "Election",
+      "meaning": "選舉；推選"
+    },
+    {
+      "word": "Electric",
+      "meaning": "電的；導電的"
+    },
+    {
+      "word": "Electrician",
+      "meaning": "電工；電氣 技師"
+    },
+    {
+      "word": "Electricity",
+      "meaning": "電力"
+    },
+    {
+      "word": "Electronic",
+      "meaning": "電子的；電 子操縱的"
+    },
+    {
+      "word": "Elegance",
+      "meaning": "優雅"
+    },
+    {
+      "word": "Elegant",
+      "meaning": "優雅的"
+    },
+    {
+      "word": "Element",
+      "meaning": "元素；構成"
+    },
+    {
+      "word": "Elemental",
+      "meaning": "基本的；原 始的"
+    },
+    {
+      "word": "Elementary",
+      "meaning": "基本的； 初級的"
+    },
+    {
+      "word": "Elevate",
+      "meaning": "舉起；抬起"
+    },
+    {
+      "word": "Elevation",
+      "meaning": "提高；提升"
+    },
+    {
+      "word": "Elevator",
+      "meaning": "電梯"
+    },
+    {
+      "word": "Eligible",
+      "meaning": "有資格當選 的；法律上合格的"
+    },
+    {
+      "word": "Eliminate",
+      "meaning": "排除；消滅"
+    },
+    {
+      "word": "Elimination",
+      "meaning": "排除；消 滅"
+    },
+    {
+      "word": "Elite",
+      "meaning": "精華；菁英"
+    },
+    {
+      "word": "Else",
+      "meaning": "其他；另外"
+    },
+    {
+      "word": "Elsewhere",
+      "meaning": "在別處； 往別處"
+    },
+    {
+      "word": "Embark",
+      "meaning": "從事；著手"
+    },
+    {
+      "word": "Embrace",
+      "meaning": "擁抱；包括"
+    },
+    {
+      "word": "Emerge",
+      "meaning": "浮現；出現"
+    },
+    {
+      "word": "Emergency",
+      "meaning": "緊急情 況；突然事件"
+    },
+    {
+      "word": "Emit",
+      "meaning": "散發；放射"
+    },
+    {
+      "word": "Emotion",
+      "meaning": "情感；情緒"
+    },
+    {
+      "word": "Empathy",
+      "meaning": "同感"
+    },
+    {
+      "word": "Emphasis",
+      "meaning": "強調；重視"
+    },
+    {
+      "word": "Emphasize",
+      "meaning": "強調；重 視"
+    },
+    {
+      "word": "Employ",
+      "meaning": "僱用；使用"
+    },
+    {
+      "word": "Employee",
+      "meaning": "員工"
+    },
+    {
+      "word": "Employer",
+      "meaning": "雇主"
+    },
+    {
+      "word": "Employment",
+      "meaning": "僱用； 受僱"
+    },
+    {
+      "word": "Emulate",
+      "meaning": "同⋯競爭；盡力趕上"
+    },
+    {
+      "word": "Enable",
+      "meaning": "使能夠；賦予⋯能力"
+    },
+    {
+      "word": "Enclose",
+      "meaning": "圍住；圈起"
+    },
+    {
+      "word": "Enclosure",
+      "meaning": "圍住；封入"
+    },
+    {
+      "word": "Encounter",
+      "meaning": "遭遇；衝突"
+    },
+    {
+      "word": "Encourage",
+      "meaning": "鼓勵；鼓 舞"
+    },
+    {
+      "word": "Encouragement",
+      "meaning": "鼓 勵；鼓舞"
+    },
+    {
+      "word": "Endanger",
+      "meaning": "危及；使遭 到危險"
+    },
+    {
+      "word": "Endeavor",
+      "meaning": "努力；力圖"
+    },
+    {
+      "word": "Endorsement",
+      "meaning": "背書； 贊同"
+    },
+    {
+      "word": "Endure",
+      "meaning": "忍耐；忍受"
+    },
+    {
+      "word": "Energetic",
+      "meaning": "精力旺盛 的；-精神飽滿的"
+    },
+    {
+      "word": "Energy",
+      "meaning": "活力；幹勁"
+    },
+    {
+      "word": "Enforce",
+      "meaning": "實施；執行"
+    },
+    {
+      "word": "Engage",
+      "meaning": "吸引；佔用"
+    },
+    {
+      "word": "Engagement",
+      "meaning": "訂婚； 婚約"
+    },
+    {
+      "word": "Engine",
+      "meaning": "引擎"
+    },
+    {
+      "word": "Engineer",
+      "meaning": "工程師"
+    },
+    {
+      "word": "Enhance",
+      "meaning": "提高；升高"
+    },
+    {
+      "word": "Enlarge",
+      "meaning": "擴大；擴展"
+    },
+    {
+      "word": "Enlargement",
+      "meaning": "擴大； 擴展"
+    },
+    {
+      "word": "Enlist",
+      "meaning": "從軍；入伍"
+    },
+    {
+      "word": "Enrich",
+      "meaning": "使富裕；使豐 富"
+    },
+    {
+      "word": "Enrichment",
+      "meaning": "致富；豐 富"
+    },
+    {
+      "word": "Enroll",
+      "meaning": "記入名冊；被登 記"
+    },
+    {
+      "word": "Ensure",
+      "meaning": "保證；擔保"
+    },
+    {
+      "word": "Enterprise",
+      "meaning": "企業；公司"
+    },
+    {
+      "word": "Entertain",
+      "meaning": "娛樂；款待"
+    },
+    {
+      "word": "Entertainer",
+      "meaning": "請客者； 表演者"
+    },
+    {
+      "word": "Entertainment",
+      "meaning": "演藝； 餘興"
+    },
+    {
+      "word": "Enthusiasm",
+      "meaning": "熱忱"
+    },
+    {
+      "word": "Enthusiastic",
+      "meaning": "熱忱的； 熱血的"
+    },
+    {
+      "word": "Entire",
+      "meaning": "全部的；整個的"
+    },
+    {
+      "word": "Entirel",
+      "meaning": "全部地；整個 地"
+    },
+    {
+      "word": "Entitle",
+      "meaning": "給⋯權力（或資格）"
+    },
+    {
+      "word": "Entitled",
+      "meaning": "給予權利；使 有資格"
+    },
+    {
+      "word": "Entrance",
+      "meaning": "入口；門口"
+    },
+    {
+      "word": "Entrust",
+      "meaning": "信託；委託"
+    },
+    {
+      "word": "Entry",
+      "meaning": "入場；參加"
+    },
+    {
+      "word": "Environment",
+      "meaning": "環境"
+    },
+    {
+      "word": "Environmental",
+      "meaning": "環境的"
+    },
+    {
+      "word": "Envision",
+      "meaning": "想像；展望"
+    },
+    {
+      "word": "Equal",
+      "meaning": "平等的；均等的"
+    },
+    {
+      "word": "Equality",
+      "meaning": "平等；相等"
+    },
+    {
+      "word": "Equip",
+      "meaning": "裝備；配備"
+    },
+    {
+      "word": "Equipment",
+      "meaning": "裝備；配 備"
+    },
+    {
+      "word": "Equity",
+      "meaning": "公平；公正"
+    },
+    {
+      "word": "Equivalent",
+      "meaning": "相等的； 相同的"
+    },
+    {
+      "word": "Error",
+      "meaning": "錯誤；失誤"
+    },
+    {
+      "word": "Escort",
+      "meaning": "護送；陪同"
+    },
+    {
+      "word": "Especially",
+      "meaning": "特別；尤 其"
+    },
+    {
+      "word": "Essay",
+      "meaning": "論文；散文"
+    },
+    {
+      "word": "Essence",
+      "meaning": "本質；實質"
+    },
+    {
+      "word": "Essential",
+      "meaning": "必要的；不 可缺的"
+    },
+    {
+      "word": "Establish",
+      "meaning": "建立；設立"
+    },
+    {
+      "word": "Establishment",
+      "meaning": "建立； 設立"
+    },
+    {
+      "word": "Estate",
+      "meaning": "財產；資產"
+    },
+    {
+      "word": "Esteem",
+      "meaning": "尊重；尊敬"
+    },
+    {
+      "word": "Estimate",
+      "meaning": "估算；估量"
+    },
+    {
+      "word": "Eternal",
+      "meaning": "永恆的；永久 的"
+    },
+    {
+      "word": "Ethic",
+      "meaning": "倫理；道德"
+    },
+    {
+      "word": "Ethical",
+      "meaning": "倫理的；道德 的"
+    },
+    {
+      "word": "Ethics",
+      "meaning": "倫理學；道德學"
+    },
+    {
+      "word": "Evade",
+      "meaning": "躲避；逃避"
+    },
+    {
+      "word": "Evaluate",
+      "meaning": "估價；評價"
+    },
+    {
+      "word": "Evaluation",
+      "meaning": "估價；評 價"
+    },
+    {
+      "word": "Evasive",
+      "meaning": "逃避的；託辭 的"
+    },
+    {
+      "word": "Even",
+      "meaning": "平的；平坦的"
+    },
+    {
+      "word": "Event",
+      "meaning": "事件；大事"
+    },
+    {
+      "word": "Eventual",
+      "meaning": "最終的；最 後的"
+    },
+    {
+      "word": "Evidence",
+      "meaning": "證據；證詞"
+    },
+    {
+      "word": "Evident",
+      "meaning": "明顯的；明白 的"
+    },
+    {
+      "word": "Evoke",
+      "meaning": "喚起；引起"
+    },
+    {
+      "word": "Evolve",
+      "meaning": "逐步形成；發 展"
+    },
+    {
+      "word": "Exact",
+      "meaning": "正確的；精準的"
+    },
+    {
+      "word": "Exaggerate",
+      "meaning": "誇大；誇 張"
+    },
+    {
+      "word": "Exaggeration",
+      "meaning": "誇大： 誇張"
+    },
+    {
+      "word": "Exam",
+      "meaning": "考試；測驗"
+    },
+    {
+      "word": "Examination",
+      "meaning": "考試；測 驗"
+    },
+    {
+      "word": "Examine",
+      "meaning": "檢驗；測試"
+    },
+    {
+      "word": "Examiner",
+      "meaning": "主考人；檢 查人"
+    },
+    {
+      "word": "Example",
+      "meaning": "範例；示範"
+    },
+    {
+      "word": "Exceed",
+      "meaning": "超過；勝過"
+    },
+    {
+      "word": "Excel",
+      "meaning": "勝過；優於"
+    },
+    {
+      "word": "Excellent",
+      "meaning": "出色的；傑 出的"
+    },
+    {
+      "word": "Except",
+      "meaning": "除⋯⋯之外"
+    },
+    {
+      "word": "Exception",
+      "meaning": "例外；例外 的人"
+    },
+    {
+      "word": "Excess",
+      "meaning": "超越，超過"
+    },
+    {
+      "word": "Exchange",
+      "meaning": "交換；調換"
+    },
+    {
+      "word": "Excite",
+      "meaning": "刺激；使興奮"
+    },
+    {
+      "word": "Exclude",
+      "meaning": "排除在外；不 包括"
+    },
+    {
+      "word": "Exclusion",
+      "meaning": "排斥；排除 在外"
+    },
+    {
+      "word": "Exclusive",
+      "meaning": "排外的；除 外的"
+    },
+    {
+      "word": "Exclusively",
+      "meaning": "專門地； 專有地"
+    },
+    {
+      "word": "Execute",
+      "meaning": "實施；處死"
+    },
+    {
+      "word": "Executive",
+      "meaning": "執行的；實 施的"
+    },
+    {
+      "word": "Exert",
+      "meaning": "運用；行使"
+    },
+    {
+      "word": "Exhibit",
+      "meaning": "展示，陳列"
+    },
+    {
+      "word": "Exhibition",
+      "meaning": "展覽；展示"
+    },
+    {
+      "word": "Exist",
+      "meaning": "存在；生存"
+    },
+    {
+      "word": "Existence",
+      "meaning": "存在；實在"
+    },
+    {
+      "word": "Exit",
+      "meaning": "出口；通道"
+    },
+    {
+      "word": "Expand",
+      "meaning": "展開；張開"
+    },
+    {
+      "word": "Expansion",
+      "meaning": "擴展；擴 張"
+    },
+    {
+      "word": "Expect",
+      "meaning": "期待；預期"
+    },
+    {
+      "word": "Expectation",
+      "meaning": "期待；預 期"
+    },
+    {
+      "word": "Expedite",
+      "meaning": "迅速執行； 促進"
+    },
+    {
+      "word": "Expel",
+      "meaning": "驅逐；趕走"
+    },
+    {
+      "word": "Expenditure",
+      "meaning": "消費；支 出"
+    },
+    {
+      "word": "Expense",
+      "meaning": "費用；價錢"
+    },
+    {
+      "word": "Expensive",
+      "meaning": "高價的； 昂貴的"
+    },
+    {
+      "word": "Experience",
+      "meaning": "經驗；經 歷"
+    },
+    {
+      "word": "Experiment",
+      "meaning": "實驗；試 驗"
+    },
+    {
+      "word": "Expert",
+      "meaning": "專家；能手"
+    },
+    {
+      "word": "Expertise",
+      "meaning": "專門知識； 專長"
+    },
+    {
+      "word": "Expiration",
+      "meaning": "終結；期滿"
+    },
+    {
+      "word": "Expire",
+      "meaning": "屆期；終止"
+    },
+    {
+      "word": "Explain",
+      "meaning": "解釋；說明"
+    },
+    {
+      "word": "Explanation",
+      "meaning": "解釋；說 明"
+    },
+    {
+      "word": "Explode",
+      "meaning": "爆發；爆炸"
+    },
+    {
+      "word": "Explore",
+      "meaning": "探險；挖掘"
+    },
+    {
+      "word": "Explorer",
+      "meaning": "探險者"
+    },
+    {
+      "word": "Explosion",
+      "meaning": "爆發；爆炸"
+    },
+    {
+      "word": "Export",
+      "meaning": "輸出；出品"
+    },
+    {
+      "word": "Expose",
+      "meaning": "使暴露於；使 接觸到"
+    },
+    {
+      "word": "Exposure",
+      "meaning": "暴露；揭露"
+    },
+    {
+      "word": "Express",
+      "meaning": "表達，陳述"
+    },
+    {
+      "word": "Expression",
+      "meaning": "表達；表 示"
+    },
+    {
+      "word": "Extend",
+      "meaning": "延長，延伸"
+    },
+    {
+      "word": "Extension",
+      "meaning": "伸展；伸長"
+    },
+    {
+      "word": "Extensive",
+      "meaning": "廣大的；廣 闊的"
+    },
+    {
+      "word": "Extent",
+      "meaning": "廣度；程度"
+    },
+    {
+      "word": "Extra",
+      "meaning": "額外的"
+    },
+    {
+      "word": "Extract",
+      "meaning": "抽出（物）； 採掘"
+    },
+    {
+      "word": "Extraordinary",
+      "meaning": "異常 的；特別的"
+    }
+  ]
+}

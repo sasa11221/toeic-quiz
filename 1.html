@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>多益單字測驗</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-color: #f5ede4;
+    --card-bg: #fffaf5;
+    --text-main: #4a3728;
+    --text-sub: #a1887f;
+    --primary: #8b5e3c;
+    --primary-hover: #7a5035;
+    --border-color: #e6ddd4;
+    --correct: #6dba7a;
+    --correct-bg: #e8f5e9;
+    --wrong: #e57373;
+    --wrong-bg: #fbe9e7;
+    --shadow-sm: 0 2px 8px rgba(0,0,0,0.06);
+    --shadow-md: 0 6px 20px rgba(139,94,60,0.10);
+    --shadow-lg: 0 12px 40px rgba(139,94,60,0.12);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Noto Sans TC', 'Inter', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  }
+
+  body {
+    background: linear-gradient(135deg, #f5ede4 0%, #ece0d1 50%, #e8d5c4 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+  }
+
+  .app-container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 30px 40px;
+    max-width: 960px;
+  }
+
+  @media (max-width: 600px) {
+    .app-container { padding: 16px; }
+  }
+
+  /* --- Header --- */
+  .app-header {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+
+  .app-header .logo {
+    font-size: 40px;
+    margin-bottom: 4px;
+  }
+
+  .app-header h1 {
+    color: var(--text-main);
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 1px;
+  }
+
+  .app-header .subtitle {
+    color: var(--text-sub);
+    font-size: 13px;
+    margin-top: 4px;
+  }
+
+  /* --- Section Titles --- */
+  .section-title {
+    color: var(--text-sub);
+    font-size: 13px;
+    margin-bottom: 12px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    text-align: center;
+  }
+
+  /* --- A-Z Letter Grid --- */
+  .letter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(68px, 1fr));
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  @media (min-width: 700px) {
+    .letter-grid { grid-template-columns: repeat(9, 1fr); }
+  }
+
+  .letter-btn {
+    background: var(--card-bg);
+    border: 1.5px solid var(--border-color);
+    color: var(--text-main);
+    padding: 14px 0;
+    border-radius: 14px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.15s, background 0.15s, box-shadow 0.15s;
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    user-select: none;
+  }
+
+  .letter-btn:hover {
+    background-color: #fdf5e6;
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .letter-btn:active { transform: translateY(0); }
+
+  .letter-btn .word-count {
+    display: block;
+    font-size: 10px;
+    color: var(--text-sub);
+    font-weight: 400;
+    margin-top: 3px;
+  }
+
+  /* --- Menu Buttons --- */
+  .menu-btn {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto 12px;
+    display: block;
+    background: var(--card-bg);
+    border: 2px solid var(--border-color);
+    color: var(--text-main);
+    padding: 18px;
+    border-radius: 18px;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s, background 0.2s, box-shadow 0.2s;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .menu-btn:hover {
+    background-color: #fdf5e6;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .menu-btn.primary {
+    background: linear-gradient(135deg, #8b5e3c, #a0704d);
+    color: white;
+    border-color: transparent;
+  }
+
+  .menu-btn.primary:hover {
+    background: linear-gradient(135deg, #7a5035, #8b5e3c);
+  }
+
+  /* --- Question Count Selector --- */
+  #count-screen {
+    text-align: center;
+    padding-top: 60px;
+  }
+
+  .count-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 8px;
+  }
+
+  .count-subtitle {
+    font-size: 14px;
+    color: var(--text-sub);
+    margin-bottom: 32px;
+  }
+
+  .count-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    max-width: 400px;
+    margin: 0 auto 30px;
+  }
+
+  .count-btn {
+    background: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 20px;
+    padding: 28px 16px;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+  }
+
+  .count-btn:hover:not(.disabled) {
+    background-color: #fdf5e6;
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--primary);
+  }
+
+  .count-btn .num {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--primary);
+    display: block;
+  }
+
+  .count-btn .label {
+    font-size: 13px;
+    color: var(--text-sub);
+    margin-top: 4px;
+    display: block;
+  }
+
+  .count-btn.disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    background: #f0ebe5;
+  }
+
+  .count-btn.disabled .num {
+    color: #bbb;
+  }
+
+  .count-back-btn {
+    background: none;
+    border: none;
+    color: var(--text-sub);
+    font-size: 14px;
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: color 0.2s;
+  }
+
+  .count-back-btn:hover {
+    color: var(--text-main);
+  }
+
+  /* --- Quiz Screen --- */
+  #quiz-screen {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 24px;
+  }
+
+  .back-btn {
+    cursor: pointer;
+    color: var(--text-sub);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: background 0.2s;
+  }
+
+  .back-btn:hover {
+    background: rgba(0,0,0,0.05);
+  }
+
+  .progress-container {
+    flex-grow: 1;
+    margin: 0 14px;
+    height: 8px;
+    background-color: var(--border-color);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, var(--primary), #c48b5c);
+    width: 0%;
+    transition: width 0.4s ease;
+    border-radius: 4px;
+  }
+
+  .progress-text {
+    font-size: 13px;
+    color: var(--text-sub);
+    font-weight: 600;
+    min-width: 50px;
+    text-align: right;
+  }
+
+  .mode-label {
+    display: inline-block;
+    background: var(--card-bg);
+    color: var(--primary);
+    padding: 5px 14px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 24px;
+    border: 1px solid var(--border-color);
+  }
+
+  .question-card {
+    background: var(--card-bg);
+    border-radius: 24px;
+    padding: 48px 24px;
+    text-align: center;
+    box-shadow: var(--shadow-lg);
+    margin-bottom: 28px;
+    border: 1px solid rgba(255,255,255,0.8);
+  }
+
+  .target-word {
+    font-family: 'Inter', sans-serif;
+    font-size: 42px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 20px;
+    letter-spacing: -0.5px;
+  }
+
+  .audio-btn {
+    background: #fdf5e6;
+    border: 1.5px solid var(--border-color);
+    padding: 10px 24px;
+    border-radius: 30px;
+    font-size: 14px;
+    color: var(--text-main);
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    font-weight: 500;
+  }
+
+  .audio-btn:hover {
+    background: #f7ecdd;
+    transform: scale(1.05);
+  }
+
+  .question-hint {
+    font-size: 14px;
+    color: var(--text-sub);
+    margin-bottom: 14px;
+    text-align: center;
+  }
+
+  .options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .option-btn {
+    background: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 18px;
+    padding: 24px 14px;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--text-main);
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .option-btn:hover {
+    border-color: var(--primary);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .option-btn.correct {
+    background: var(--correct-bg);
+    color: #2e7d32;
+    border-color: var(--correct);
+    box-shadow: 0 0 0 3px rgba(109,186,122,0.2);
+    transform: scale(1.03);
+  }
+
+  .option-btn.wrong {
+    background: var(--wrong-bg);
+    color: #c62828;
+    border-color: var(--wrong);
+    box-shadow: 0 0 0 3px rgba(229,115,115,0.2);
+    animation: shake 0.4s ease;
+  }
+
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    20% { transform: translateX(-6px); }
+    40% { transform: translateX(6px); }
+    60% { transform: translateX(-4px); }
+    80% { transform: translateX(4px); }
+  }
+
+  /* --- Result Screen --- */
+  #result-screen {
+    text-align: center;
+    padding-top: 80px;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .result-title {
+    color: var(--text-main);
+    font-size: 26px;
+    font-weight: 700;
+  }
+
+  .score-circle {
+    width: 160px;
+    height: 160px;
+    border: 8px solid var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 52px;
+    font-weight: 800;
+    color: var(--primary);
+    margin: 32px auto;
+    box-shadow: 0 8px 30px rgba(139,94,60,0.15);
+    background: var(--card-bg);
+  }
+
+  #result-msg {
+    color: var(--text-sub);
+    font-size: 16px;
+    white-space: pre-line;
+  }
+
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+
+<div class="app-container">
+  
+  <!-- ===== 首頁 ===== -->
+  <div id="home-screen">
+    <div class="app-header">
+      <div class="logo">☕</div>
+      <h1>多益單字測驗</h1>
+      <div class="subtitle">TOEIC 必考單字 3000</div>
+    </div>
+    
+    <div class="section-title">── 選擇字母開始練習 ──</div>
+    <div class="letter-grid" id="letter-grid"></div>
+
+    <div class="section-title">── 綜合測驗 ──</div>
+    <button class="menu-btn primary" onclick="showCountScreen('RANDOM', 'A-Z')">🎲 A-Z 隨機測驗</button>
+  </div>
+
+  <!-- ===== 題數選擇 ===== -->
+  <div id="count-screen" class="hidden">
+    <div class="count-title" id="count-title">字母 A 練習</div>
+    <div class="count-subtitle" id="count-subtitle">請選擇題數</div>
+    <div class="count-grid" id="count-grid"></div>
+    <button class="count-back-btn" onclick="goHome()">← 返回首頁</button>
+  </div>
+
+  <!-- ===== 測驗畫面 ===== -->
+  <div id="quiz-screen" class="hidden">
+    <div class="header">
+      <div class="back-btn" onclick="goHome()">✕ 結束</div>
+      <div class="progress-container">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <div class="progress-text" id="progress-text">1/20</div>
+    </div>
+
+    <div class="mode-label" id="current-mode-label">隨機測驗</div>
+
+    <div class="question-card">
+      <div class="target-word" id="target-word">Word</div>
+      <button class="audio-btn" onclick="playAudio()">🔊 點擊朗讀</button>
+    </div>
+
+    <p class="question-hint">對應的中文意思是？</p>
+    <div class="options-grid" id="options-container"></div>
+  </div>
+
+  <!-- ===== 結果畫面 ===== -->
+  <div id="result-screen" class="hidden">
+    <h2 class="result-title">測驗完成！</h2>
+    <div class="score-circle" id="final-score">85</div>
+    <p id="result-msg"></p>
+    <button class="menu-btn primary" style="margin-top: 40px;" onclick="goHome()">返回首頁</button>
+  </div>
+
+</div>
+
+<script>
+  // ========== Sound Effects (Web Audio API) ==========
+  const AudioCtx = window.AudioContext || window.webkitAudioContext;
+  let audioCtx = null;
+
+  function getAudioCtx() {
+    if (!audioCtx) audioCtx = new AudioCtx();
+    return audioCtx;
+  }
+
+  function playCorrectSound() {
+    const ctx = getAudioCtx();
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+
+    osc.type = 'sine';
+    const now = ctx.currentTime;
+
+    // Two-note ascending chime
+    osc.frequency.setValueAtTime(523.25, now);      // C5
+    osc.frequency.setValueAtTime(659.25, now + 0.1); // E5
+    osc.frequency.setValueAtTime(783.99, now + 0.2); // G5
+
+    gain.gain.setValueAtTime(0.25, now);
+    gain.gain.exponentialRampToValueAtTime(0.01, now + 0.5);
+
+    osc.start(now);
+    osc.stop(now + 0.5);
+  }
+
+  function playWrongSound() {
+    const ctx = getAudioCtx();
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+
+    osc.type = 'sawtooth';
+    const now = ctx.currentTime;
+
+    // Low buzz descending tone
+    osc.frequency.setValueAtTime(300, now);
+    osc.frequency.linearRampToValueAtTime(200, now + 0.3);
+
+    gain.gain.setValueAtTime(0.15, now);
+    gain.gain.exponentialRampToValueAtTime(0.01, now + 0.4);
+
+    osc.start(now);
+    osc.stop(now + 0.4);
+  }
+
+  // ========== Data ==========
+  const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+  const QUESTION_COUNTS = [10, 20, 30, 50];
+  const dataCache = {};
+
+  let currentQuestions = [];
+  let currentVocab = [];
+  let currentIndex = 0;
+  let score = 0;
+  let isAnswering = false;
+  let pendingLetter = null; // for count screen
+
+  // ========== Load JSON ==========
+  async function loadLetterData(letter) {
+    if (dataCache[letter]) return dataCache[letter];
+    try {
+      const resp = await fetch(`data/${letter}.json`);
+      if (!resp.ok) return null;
+      const data = await resp.json();
+      dataCache[letter] = data;
+      return data;
+    } catch (e) {
+      console.warn(`Failed to load ${letter}.json`, e);
+      return null;
+    }
+  }
+
+  // ========== Init Homepage ==========
+  async function initHome() {
+    const grid = document.getElementById('letter-grid');
+    grid.innerHTML = '';
+    for (const letter of LETTERS) {
+      const btn = document.createElement('button');
+      btn.className = 'letter-btn';
+      btn.innerHTML = `${letter}<span class="word-count">⋯</span>`;
+      btn.onclick = () => showCountScreen('LETTER', letter);
+      grid.appendChild(btn);
+
+      loadLetterData(letter).then(data => {
+        const count = data ? data.vocabulary.length : 0;
+        btn.querySelector('.word-count').textContent = `${count} 字`;
+      });
+    }
+  }
+
+  // ========== Count Selection Screen ==========
+  async function showCountScreen(mode, letterOrLabel) {
+    // Calculate total word count for this mode
+    let totalWords = 0;
+    if (mode === 'LETTER') {
+      const data = await loadLetterData(letterOrLabel);
+      totalWords = data ? data.vocabulary.length : 0;
+      document.getElementById('count-title').textContent = `字母 ${letterOrLabel} 練習`;
+      document.getElementById('count-subtitle').textContent = `共 ${totalWords} 個單字，請選擇題數`;
+    } else {
+      // Random A-Z mode
+      for (const l of LETTERS) {
+        const data = await loadLetterData(l);
+        if (data) totalWords += data.vocabulary.length;
+      }
+      document.getElementById('count-title').textContent = '🎲 A-Z 隨機測驗';
+      document.getElementById('count-subtitle').textContent = `共 ${totalWords} 個單字，請選擇題數`;
+    }
+
+    pendingLetter = { mode, letterOrLabel, totalWords };
+
+    const grid = document.getElementById('count-grid');
+    grid.innerHTML = '';
+
+    // If total words is less than the minimum option (10), skip selection and start with all words
+    if (totalWords < QUESTION_COUNTS[0]) {
+      startQuiz(totalWords);
+      return;
+    }
+
+    for (const count of QUESTION_COUNTS) {
+      const btn = document.createElement('div');
+      const disabled = totalWords < count;
+      btn.className = 'count-btn' + (disabled ? ' disabled' : '');
+      btn.innerHTML = `<span class="num">${count}</span><span class="label">題</span>`;
+      if (!disabled) {
+        btn.onclick = () => startQuiz(count);
+      } else {
+        // If disabled but it's the first button you click, maybe start with max available? 
+        // We'll just leave it disabled as requested, but user can't click it.
+      }
+      grid.appendChild(btn);
+    }
+
+    hideAll();
+    document.getElementById('count-screen').classList.remove('hidden');
+  }
+
+  // ========== Start Quiz ==========
+  async function startQuiz(questionCount) {
+    const { mode, letterOrLabel } = pendingLetter;
+    let pool = [];
+
+    if (mode === 'LETTER') {
+      const data = await loadLetterData(letterOrLabel);
+      if (!data) return;
+      pool = [...data.vocabulary];
+      document.getElementById('current-mode-label').textContent = `字母 ${letterOrLabel}（${questionCount} 題）`;
+    } else {
+      for (const l of LETTERS) {
+        const data = await loadLetterData(l);
+        if (data) pool.push(...data.vocabulary);
+      }
+      document.getElementById('current-mode-label').textContent = `🎲 A-Z 隨機（${questionCount} 題）`;
+    }
+
+    currentVocab = pool;
+    // ensure we don't request more questions than we have
+    const actualCount = Math.min(questionCount, pool.length);
+    currentQuestions = shuffle([...pool]).slice(0, actualCount);
+    
+    // Update the label with actual count
+    let baseLabel = mode === 'LETTER' ? `字母 ${letterOrLabel}` : '🎲 A-Z 隨機';
+    document.getElementById('current-mode-label').textContent = `${baseLabel}（${actualCount} 題）`;
+
+    score = 0;
+    currentIndex = 0;
+
+    hideAll();
+    document.getElementById('quiz-screen').classList.remove('hidden');
+    loadQuestion();
+  }
+
+  // ========== Quiz Logic ==========
+  function loadQuestion() {
+    isAnswering = false;
+    const q = currentQuestions[currentIndex];
+    const total = currentQuestions.length;
+
+    document.getElementById('target-word').textContent = q.word;
+    document.getElementById('progress-bar').style.width = ((currentIndex) / total) * 100 + '%';
+    document.getElementById('progress-text').textContent = `${currentIndex + 1}/${total}`;
+
+    // 1 correct + 3 random wrong from the pool
+    const wrongOptions = currentVocab
+      .filter(v => v.meaning !== q.meaning)
+      .sort(() => 0.5 - Math.random())
+      .slice(0, 3)
+      .map(v => v.meaning);
+
+    const options = shuffle([q.meaning, ...wrongOptions]);
+
+    const container = document.getElementById('options-container');
+    container.innerHTML = '';
+    options.forEach(opt => {
+      const btn = document.createElement('button');
+      btn.className = 'option-btn';
+      btn.textContent = opt;
+      btn.onclick = () => checkAnswer(btn, opt, q.meaning);
+      container.appendChild(btn);
+    });
+  }
+
+  function checkAnswer(btn, selected, correct) {
+    if (isAnswering) return;
+    isAnswering = true;
+
+    if (selected === correct) {
+      btn.classList.add('correct');
+      score++;
+      playCorrectSound();
+    } else {
+      btn.classList.add('wrong');
+      playWrongSound();
+      document.querySelectorAll('.option-btn').forEach(b => {
+        if (b.textContent === correct) b.classList.add('correct');
+      });
+    }
+
+    setTimeout(() => {
+      currentIndex++;
+      if (currentIndex < currentQuestions.length) {
+        loadQuestion();
+      } else {
+        showResult();
+      }
+    }, 1000);
+  }
+
+  function showResult() {
+    hideAll();
+    document.getElementById('result-screen').classList.remove('hidden');
+
+    const total = currentQuestions.length;
+    const pct = Math.round((score / total) * 100);
+    document.getElementById('final-score').textContent = pct;
+
+    let msg = `共答對 ${score} 題 / 總計 ${total} 題`;
+    if (pct === 100) msg += '\n🎉 完美！太厲害了！';
+    else if (pct >= 80) msg += '\n👍 表現優秀！';
+    else if (pct >= 60) msg += '\n💪 繼續加油！';
+    else msg += '\n📖 多練習幾次吧！';
+
+    document.getElementById('result-msg').textContent = msg;
+  }
+
+  // ========== Navigation ==========
+  function hideAll() {
+    document.getElementById('home-screen').classList.add('hidden');
+    document.getElementById('count-screen').classList.add('hidden');
+    document.getElementById('quiz-screen').classList.add('hidden');
+    document.getElementById('result-screen').classList.add('hidden');
+  }
+
+  function goHome() {
+    hideAll();
+    document.getElementById('home-screen').classList.remove('hidden');
+  }
+
+  function playAudio() {
+    const word = document.getElementById('target-word').textContent;
+    const utterance = new SpeechSynthesisUtterance(word);
+    utterance.lang = 'en-US';
+    window.speechSynthesis.speak(utterance);
+  }
+
+  function shuffle(arr) {
+    for (let i = arr.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [arr[i], arr[j]] = [arr[j], arr[i]];
+    }
+    return arr;
+  }
+
+  // Init
+  initHome();
+</script>
+
+</body>
+</html>

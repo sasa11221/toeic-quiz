@@ -1,0 +1,317 @@
+{
+  "letter": "O",
+  "vocabulary": [
+    {
+      "word": "Object",
+      "meaning": "對象；目標"
+    },
+    {
+      "word": "Objection",
+      "meaning": "反對；異議"
+    },
+    {
+      "word": "Objective",
+      "meaning": "客觀的；如 實的"
+    },
+    {
+      "word": "Obligation",
+      "meaning": "義務；責任"
+    },
+    {
+      "word": "Obligatory",
+      "meaning": "義不容辭 的；有義務的"
+    },
+    {
+      "word": "Observe",
+      "meaning": "觀察；注意"
+    },
+    {
+      "word": "Obsolete",
+      "meaning": "廢棄的；淘 汰的"
+    },
+    {
+      "word": "Obtain",
+      "meaning": "得到；獲得"
+    },
+    {
+      "word": "Obvious",
+      "meaning": "明顯的"
+    },
+    {
+      "word": "Obviously",
+      "meaning": "明顯地"
+    },
+    {
+      "word": "Occasion",
+      "meaning": "場合；狀況"
+    },
+    {
+      "word": "Occupancy",
+      "meaning": "佔有；入 住"
+    },
+    {
+      "word": "Occupation",
+      "meaning": "工作，職 業"
+    },
+    {
+      "word": "Occupied",
+      "meaning": "佔用的；在 使用的"
+    },
+    {
+      "word": "Occur",
+      "meaning": "發生；出現"
+    },
+    {
+      "word": "Occurrence",
+      "meaning": "發生；出 現"
+    },
+    {
+      "word": "Offence",
+      "meaning": "罪過；犯法 (="
+    },
+    {
+      "word": "Offender",
+      "meaning": "違法者；犯 規的人"
+    },
+    {
+      "word": "Offense",
+      "meaning": "罪過；犯法"
+    },
+    {
+      "word": "Offensive",
+      "meaning": "冒犯的；唐 突的"
+    },
+    {
+      "word": "Offer",
+      "meaning": "提供"
+    },
+    {
+      "word": "Office",
+      "meaning": "辦公室；職務"
+    },
+    {
+      "word": "Official",
+      "meaning": "官方的；公務 上的"
+    },
+    {
+      "word": "Offset",
+      "meaning": "補償；抵銷"
+    },
+    {
+      "word": "Omission",
+      "meaning": "遺漏；省略"
+    },
+    {
+      "word": "Omit",
+      "meaning": "遺漏；省略"
+    },
+    {
+      "word": "Operate",
+      "meaning": "營業；運轉"
+    },
+    {
+      "word": "Operation",
+      "meaning": "營業；運轉"
+    },
+    {
+      "word": "Operational",
+      "meaning": "操作上 的；經營上的"
+    },
+    {
+      "word": "Operator",
+      "meaning": "操作者"
+    },
+    {
+      "word": "Opinion",
+      "meaning": "意見；評論"
+    },
+    {
+      "word": "Opportune",
+      "meaning": "恰好的； 適宜的"
+    },
+    {
+      "word": "Opportunity",
+      "meaning": "機會"
+    },
+    {
+      "word": "Opposite",
+      "meaning": "相反的； 對立的"
+    },
+    {
+      "word": "Option",
+      "meaning": "選項；選擇"
+    },
+    {
+      "word": "Order",
+      "meaning": "順序；狀況；命 令"
+    },
+    {
+      "word": "Ordinarily",
+      "meaning": "通常地；慣 常地"
+    },
+    {
+      "word": "Ordinary",
+      "meaning": "平凡的；通 常的"
+    },
+    {
+      "word": "Organize",
+      "meaning": "組織；安排"
+    },
+    {
+      "word": "Origin",
+      "meaning": "起源；由來"
+    },
+    {
+      "word": "Original",
+      "meaning": "本來的；最初 的"
+    },
+    {
+      "word": "Originality",
+      "meaning": "創造力；獨 創性"
+    },
+    {
+      "word": "Originally",
+      "meaning": "本來的；最 初的"
+    },
+    {
+      "word": "Originate",
+      "meaning": "發源；來自"
+    },
+    {
+      "word": "Outbound a",
+      "meaning": "向外去 的；駛向外國的"
+    },
+    {
+      "word": "Outdo",
+      "meaning": "勝過；超越"
+    },
+    {
+      "word": "Outdoor",
+      "meaning": "戶外的，露天 的"
+    },
+    {
+      "word": "Outer",
+      "meaning": "外面的；外表的"
+    },
+    {
+      "word": "Outgoing",
+      "meaning": "友好的 ; 外 向的"
+    },
+    {
+      "word": "Outgun",
+      "meaning": "火力壓過；武 器多於"
+    },
+    {
+      "word": "Outlaw",
+      "meaning": "歹徒；罪犯"
+    },
+    {
+      "word": "Outlet",
+      "meaning": "銷路；商店"
+    },
+    {
+      "word": "Outline",
+      "meaning": "外形；輪廓"
+    },
+    {
+      "word": "Outlook",
+      "meaning": "觀點；看法"
+    },
+    {
+      "word": "Outmaneuver",
+      "meaning": "以計謀 勝過"
+    },
+    {
+      "word": "Out-of-date",
+      "meaning": "不流行的"
+    },
+    {
+      "word": "Output",
+      "meaning": "出產；生產"
+    },
+    {
+      "word": "Outrage",
+      "meaning": "惡行；暴行"
+    },
+    {
+      "word": "Outrageous",
+      "meaning": "可憎的； 可恥的"
+    },
+    {
+      "word": "Outrun",
+      "meaning": "超過；超出"
+    },
+    {
+      "word": "Outskirt",
+      "meaning": "市郊；郊區"
+    },
+    {
+      "word": "Outsmart",
+      "meaning": "用計謀打敗"
+    },
+    {
+      "word": "Outstanding",
+      "meaning": "顯著的； 傑出的"
+    },
+    {
+      "word": "Outward",
+      "meaning": "向外的；往外 去的"
+    },
+    {
+      "word": "Outweigh",
+      "meaning": "比⋯⋯重；超過"
+    },
+    {
+      "word": "Overall",
+      "meaning": "總的，全部的"
+    },
+    {
+      "word": "Overcome",
+      "meaning": "戰勝；克服"
+    },
+    {
+      "word": "Overhead",
+      "meaning": "在頭頂上 的；在上頭的"
+    },
+    {
+      "word": "Overlap",
+      "meaning": "部分重疊"
+    },
+    {
+      "word": "Overlook",
+      "meaning": "看漏；忽略"
+    },
+    {
+      "word": "Overseas",
+      "meaning": "在海外；在 國外"
+    },
+    {
+      "word": "Oversee",
+      "meaning": "監視；監督"
+    },
+    {
+      "word": "Overtime",
+      "meaning": "加班"
+    },
+    {
+      "word": "Overview",
+      "meaning": "概觀；概要"
+    },
+    {
+      "word": "Overwhelm",
+      "meaning": "戰勝；征 服"
+    },
+    {
+      "word": "Ow",
+      "meaning": "欠；歸功於"
+    },
+    {
+      "word": "Own",
+      "meaning": "自己的"
+    },
+    {
+      "word": "Owner",
+      "meaning": "物主；所有人"
+    }
+  ]
+}

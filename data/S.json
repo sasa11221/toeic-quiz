@@ -1,0 +1,945 @@
+{
+  "letter": "S",
+  "vocabulary": [
+    {
+      "word": "Sacrifice",
+      "meaning": "牲禮，祭品"
+    },
+    {
+      "word": "Sadden",
+      "meaning": "使悲傷；使難 過"
+    },
+    {
+      "word": "Sadly",
+      "meaning": "悲哀地；傷心地"
+    },
+    {
+      "word": "Sadness",
+      "meaning": "悲哀；悲傷"
+    },
+    {
+      "word": "Safe",
+      "meaning": "平安的；無損的"
+    },
+    {
+      "word": "Safeguard",
+      "meaning": "保護；防衛"
+    },
+    {
+      "word": "Safety",
+      "meaning": "安全；平安"
+    },
+    {
+      "word": "Salary",
+      "meaning": "薪資；薪水"
+    },
+    {
+      "word": "Sale",
+      "meaning": "賣；出售；拍賣"
+    },
+    {
+      "word": "Salvage",
+      "meaning": "搶救；挽救"
+    },
+    {
+      "word": "Sample",
+      "meaning": "樣品，樣本"
+    },
+    {
+      "word": "Sanitary",
+      "meaning": "公共廁所"
+    },
+    {
+      "word": "Satisfaction",
+      "meaning": "滿意；滿 足"
+    },
+    {
+      "word": "Satisfy",
+      "meaning": "使滿意；使高 興"
+    },
+    {
+      "word": "Savvy",
+      "meaning": "懂；知曉"
+    },
+    {
+      "word": "Scale",
+      "meaning": "大小；規模"
+    },
+    {
+      "word": "Scan",
+      "meaning": "細看；審視"
+    },
+    {
+      "word": "Scanner",
+      "meaning": "掃描機"
+    },
+    {
+      "word": "Scene",
+      "meaning": "布景；景色；背 景"
+    },
+    {
+      "word": "Scenery",
+      "meaning": "景色；風景"
+    },
+    {
+      "word": "Schedule",
+      "meaning": "時間表"
+    },
+    {
+      "word": "Scope",
+      "meaning": "顯微鏡；望遠鏡"
+    },
+    {
+      "word": "Scratch",
+      "meaning": "抓；搔劃出"
+    },
+    {
+      "word": "Screen",
+      "meaning": "螢幕；掩蔽物"
+    },
+    {
+      "word": "Scrutinize",
+      "meaning": "詳細檢查； 細看"
+    },
+    {
+      "word": "Seam",
+      "meaning": "縫；縫合處"
+    },
+    {
+      "word": "Seamlessly",
+      "meaning": "無縫地"
+    },
+    {
+      "word": "Search",
+      "meaning": "搜查；探究"
+    },
+    {
+      "word": "Season",
+      "meaning": "季節"
+    },
+    {
+      "word": "Secret",
+      "meaning": "秘密"
+    },
+    {
+      "word": "Section",
+      "meaning": "部分；區域"
+    },
+    {
+      "word": "Secure",
+      "meaning": "安全的，無危 險的"
+    },
+    {
+      "word": "Security",
+      "meaning": "安全感；防備； 保安"
+    },
+    {
+      "word": "Seek",
+      "meaning": "尋找；探索"
+    },
+    {
+      "word": "Segment",
+      "meaning": "部分；部門"
+    },
+    {
+      "word": "Seldom",
+      "meaning": "不常；很少"
+    },
+    {
+      "word": "Select",
+      "meaning": "選擇；挑選"
+    },
+    {
+      "word": "Selection",
+      "meaning": "選擇；選拔"
+    },
+    {
+      "word": "Selective",
+      "meaning": "有選擇性的"
+    },
+    {
+      "word": "Self",
+      "meaning": "自身；自己"
+    },
+    {
+      "word": "Self-employed",
+      "meaning": "自由業 的；自僱的"
+    },
+    {
+      "word": "Semester",
+      "meaning": "半學年；一 學期"
+    },
+    {
+      "word": "Seminar",
+      "meaning": "專題討論會"
+    },
+    {
+      "word": "Senior",
+      "meaning": "年長的；前輩 的"
+    },
+    {
+      "word": "Sense",
+      "meaning": "感官；官能；見 識"
+    },
+    {
+      "word": "Sensible",
+      "meaning": "明智的；合 情理的"
+    },
+    {
+      "word": "Sensitive",
+      "meaning": "敏感的；靈 敏的"
+    },
+    {
+      "word": "Separate",
+      "meaning": "分隔；分割"
+    },
+    {
+      "word": "Separation",
+      "meaning": "分開；分 居"
+    },
+    {
+      "word": "Sequence",
+      "meaning": "連續；接續"
+    },
+    {
+      "word": "Series",
+      "meaning": "連續；系列"
+    },
+    {
+      "word": "Serious",
+      "meaning": "嚴重的；危急 的"
+    },
+    {
+      "word": "Serve",
+      "meaning": "服務"
+    },
+    {
+      "word": "Service",
+      "meaning": "服務；效勞"
+    },
+    {
+      "word": "Session",
+      "meaning": "會議；集會"
+    },
+    {
+      "word": "Set",
+      "meaning": "放；置；開始"
+    },
+    {
+      "word": "Setback",
+      "meaning": "挫折；失敗"
+    },
+    {
+      "word": "Setup",
+      "meaning": "組織；機構"
+    },
+    {
+      "word": "Several",
+      "meaning": "幾個的；數個 的"
+    },
+    {
+      "word": "Severe",
+      "meaning": "嚴重的；劇烈 的"
+    },
+    {
+      "word": "Severely",
+      "meaning": "嚴重地；劇 烈地"
+    },
+    {
+      "word": "Shape",
+      "meaning": "形狀；樣子"
+    },
+    {
+      "word": "Share",
+      "meaning": "分享"
+    },
+    {
+      "word": "Shareholder",
+      "meaning": "股東"
+    },
+    {
+      "word": "Sharp",
+      "meaning": "尖銳的；苛刻的"
+    },
+    {
+      "word": "Shelf",
+      "meaning": "架子"
+    },
+    {
+      "word": "Ship",
+      "meaning": "船；艦"
+    },
+    {
+      "word": "Shipment",
+      "meaning": "運輸；運送"
+    },
+    {
+      "word": "Shipping",
+      "meaning": "運輸；運輸 業"
+    },
+    {
+      "word": "Shortage",
+      "meaning": "缺少；不足"
+    },
+    {
+      "word": "Should",
+      "meaning": "可能；該"
+    },
+    {
+      "word": "Shredder",
+      "meaning": "碎紙機"
+    },
+    {
+      "word": "Sight",
+      "meaning": "視覺；景象；觀 光地"
+    },
+    {
+      "word": "Sign",
+      "meaning": "徵象；前兆"
+    },
+    {
+      "word": "Significance",
+      "meaning": "重要性； 重要"
+    },
+    {
+      "word": "Significant",
+      "meaning": "有意義的； 重要的"
+    },
+    {
+      "word": "Signify",
+      "meaning": "表示；預示"
+    },
+    {
+      "word": "Similar",
+      "meaning": "相像的；相仿"
+    },
+    {
+      "word": "Simulate",
+      "meaning": "假裝；冒充"
+    },
+    {
+      "word": "Simulation",
+      "meaning": "偽裝；模仿"
+    },
+    {
+      "word": "Sincere",
+      "meaning": "衷心的；真誠 的"
+    },
+    {
+      "word": "Sincerely",
+      "meaning": "真誠地；誠 懇地"
+    },
+    {
+      "word": "Sinful",
+      "meaning": "罪孽深重的；有 罪的"
+    },
+    {
+      "word": "Sink",
+      "meaning": "下沉；下陷"
+    },
+    {
+      "word": "Site",
+      "meaning": "地點；場所"
+    },
+    {
+      "word": "Situation",
+      "meaning": "狀況；處境"
+    },
+    {
+      "word": "Size",
+      "meaning": "尺寸"
+    },
+    {
+      "word": "Skill",
+      "meaning": "技巧；技術"
+    },
+    {
+      "word": "Skillful",
+      "meaning": "有技巧的"
+    },
+    {
+      "word": "Skim",
+      "meaning": "撇去；瀏覽；略 讀"
+    },
+    {
+      "word": "Slash",
+      "meaning": "減低；砍傷；抨 擊"
+    },
+    {
+      "word": "Slice",
+      "meaning": "薄片；切片"
+    },
+    {
+      "word": "Slip",
+      "meaning": "滑動；滑跤"
+    },
+    {
+      "word": "Slippery",
+      "meaning": "滑的；油滑的"
+    },
+    {
+      "word": "Slogan",
+      "meaning": "口號；標語"
+    },
+    {
+      "word": "Slope",
+      "meaning": "傾斜；坡度"
+    },
+    {
+      "word": "Sloppy",
+      "meaning": "稀薄的；邋遢 的"
+    },
+    {
+      "word": "Slot",
+      "meaning": "投幣口；自動販賣 機"
+    },
+    {
+      "word": "Slump",
+      "meaning": "倒下；陷落"
+    },
+    {
+      "word": "Smoothl",
+      "meaning": "平滑地；流 暢地"
+    },
+    {
+      "word": "Soar",
+      "meaning": "往上飛舞，升"
+    },
+    {
+      "word": "Society",
+      "meaning": "社會；交際"
+    },
+    {
+      "word": "Software",
+      "meaning": "軟體"
+    },
+    {
+      "word": "Solace",
+      "meaning": "安慰；慰藉"
+    },
+    {
+      "word": "Sola",
+      "meaning": "太陽的；日光的"
+    },
+    {
+      "word": "Solely",
+      "meaning": "單獨地；唯一 地"
+    },
+    {
+      "word": "Solicit",
+      "meaning": "請求；懇求"
+    },
+    {
+      "word": "Solve",
+      "meaning": "解決；解答"
+    },
+    {
+      "word": "Sophisticated",
+      "meaning": "世故 的；精緻的"
+    },
+    {
+      "word": "Sort",
+      "meaning": "挑選；區分"
+    },
+    {
+      "word": "Sound",
+      "meaning": "聲音；響聲"
+    },
+    {
+      "word": "Source",
+      "meaning": "根源；來源"
+    },
+    {
+      "word": "Space",
+      "meaning": "空間；宇宙"
+    },
+    {
+      "word": "Span",
+      "meaning": "礅距；跨度"
+    },
+    {
+      "word": "Special",
+      "meaning": "特別的"
+    },
+    {
+      "word": "Specialize",
+      "meaning": "專精於"
+    },
+    {
+      "word": "Specialty",
+      "meaning": "專業；專長"
+    },
+    {
+      "word": "Specification",
+      "meaning": "載明； 詳述"
+    },
+    {
+      "word": "Specify",
+      "meaning": "具體指定；詳 細指明"
+    },
+    {
+      "word": "Speech",
+      "meaning": "演說；言論"
+    },
+    {
+      "word": "Speed",
+      "meaning": "快速；迅速"
+    },
+    {
+      "word": "Spend",
+      "meaning": "花費；浪費"
+    },
+    {
+      "word": "Splendid",
+      "meaning": "壯麗的；輝 煌的"
+    },
+    {
+      "word": "Sponsor",
+      "meaning": "贊助商"
+    },
+    {
+      "word": "Sponsorship",
+      "meaning": "資助；支 持"
+    },
+    {
+      "word": "Spot",
+      "meaning": "斑點；場所"
+    },
+    {
+      "word": "Spray",
+      "meaning": "噴霧；浪花"
+    },
+    {
+      "word": "Spread",
+      "meaning": "伸展；傳播"
+    },
+    {
+      "word": "Spring",
+      "meaning": "春天；活力"
+    },
+    {
+      "word": "Sprinkle",
+      "meaning": "灑；噴；淋"
+    },
+    {
+      "word": "Spy",
+      "meaning": "間諜；密探"
+    },
+    {
+      "word": "Square",
+      "meaning": "正方形；廣場"
+    },
+    {
+      "word": "Stability",
+      "meaning": "穩定；穩定性"
+    },
+    {
+      "word": "Stable",
+      "meaning": "馬；馬棚；畜舍"
+    },
+    {
+      "word": "Stack",
+      "meaning": "一堆，一疊；乾 草堆"
+    },
+    {
+      "word": "Staff",
+      "meaning": "職員；工作人員"
+    },
+    {
+      "word": "Stage",
+      "meaning": "舞臺；階段"
+    },
+    {
+      "word": "Stake",
+      "meaning": "危險；股本"
+    },
+    {
+      "word": "Stance",
+      "meaning": "立場；態度"
+    },
+    {
+      "word": "Stand",
+      "meaning": "站立；站著"
+    },
+    {
+      "word": "Standard",
+      "meaning": "標準；水準"
+    },
+    {
+      "word": "Standpoint",
+      "meaning": "立場；觀 點"
+    },
+    {
+      "word": "Staple",
+      "meaning": "主要產品"
+    },
+    {
+      "word": "State",
+      "meaning": "狀況，形態；國 家；州"
+    },
+    {
+      "word": "Statement",
+      "meaning": "陳述；說明"
+    },
+    {
+      "word": "Station",
+      "meaning": "車站；駐地； 身分"
+    },
+    {
+      "word": "Stationary",
+      "meaning": "固定的；停 滯的"
+    },
+    {
+      "word": "Stationery",
+      "meaning": "文具；信"
+    },
+    {
+      "word": "Statistics",
+      "meaning": "統計；統計 資料"
+    },
+    {
+      "word": "Status",
+      "meaning": "地位；身分"
+    },
+    {
+      "word": "Steadfast",
+      "meaning": "堅定的；不 動搖的"
+    },
+    {
+      "word": "Steady",
+      "meaning": "穩固的；平穩 的"
+    },
+    {
+      "word": "Steam",
+      "meaning": "蒸汽；水蒸汽"
+    },
+    {
+      "word": "Stem",
+      "meaning": "起源於；攔住； 阻擋"
+    },
+    {
+      "word": "Stick",
+      "meaning": "枝條；棒狀物"
+    },
+    {
+      "word": "Stock",
+      "meaning": "進貨；庫存品； 股票"
+    },
+    {
+      "word": "Storage",
+      "meaning": "貯藏；保管"
+    },
+    {
+      "word": "Store",
+      "meaning": "店舖；貯存"
+    },
+    {
+      "word": "Storm",
+      "meaning": "暴風雨；爆發； 激動"
+    },
+    {
+      "word": "Stormy",
+      "meaning": "暴風雨的；暴 躁的"
+    },
+    {
+      "word": "Storyline",
+      "meaning": "故事；情節"
+    },
+    {
+      "word": "Stout",
+      "meaning": "頑強的；牢固的； 粗壯的"
+    },
+    {
+      "word": "Straight",
+      "meaning": "筆直的；正直 的"
+    },
+    {
+      "word": "Straightforward",
+      "meaning": "徑直 的；簡單的"
+    },
+    {
+      "word": "Strategy",
+      "meaning": "策略；計謀"
+    },
+    {
+      "word": "Stream",
+      "meaning": "小河；溪流"
+    },
+    {
+      "word": "Streamline",
+      "meaning": "流線型的"
+    },
+    {
+      "word": "Strength",
+      "meaning": "力氣；實力 強度"
+    },
+    {
+      "word": "Strengthen",
+      "meaning": "增強；鞏 固"
+    },
+    {
+      "word": "Stress",
+      "meaning": "壓力；緊張；著 重"
+    },
+    {
+      "word": "Stretch",
+      "meaning": "伸直；展開， 曲解"
+    },
+    {
+      "word": "Strike",
+      "meaning": "打擊；攻擊"
+    },
+    {
+      "word": "Strive",
+      "meaning": "力爭；苦幹"
+    },
+    {
+      "word": "Structure",
+      "meaning": "結構"
+    },
+    {
+      "word": "Study",
+      "meaning": "學習；研究"
+    },
+    {
+      "word": "Style",
+      "meaning": "風格；作風"
+    },
+    {
+      "word": "Subject",
+      "meaning": "主題；題目"
+    },
+    {
+      "word": "Subjectively",
+      "meaning": "主觀地"
+    },
+    {
+      "word": "Submit",
+      "meaning": "屈從；忍受； 提交；呈遞；主張"
+    },
+    {
+      "word": "Subordinate",
+      "meaning": "次要的； 隸屬的"
+    },
+    {
+      "word": "Subscribe",
+      "meaning": "訂閱；同意"
+    },
+    {
+      "word": "Subscription",
+      "meaning": "訂閱；同 意"
+    },
+    {
+      "word": "Subside",
+      "meaning": "消退；平息； 減弱"
+    },
+    {
+      "word": "Subsidiary",
+      "meaning": "輔助的；附 帶的"
+    },
+    {
+      "word": "Subsidize",
+      "meaning": "補助；資助"
+    },
+    {
+      "word": "Subsidy",
+      "meaning": "津貼；補貼"
+    },
+    {
+      "word": "Substantial",
+      "meaning": "真實的； 堅固的"
+    },
+    {
+      "word": "Substantiate",
+      "meaning": "證實；證 明"
+    },
+    {
+      "word": "Substitute",
+      "meaning": "代替人；代 替物"
+    },
+    {
+      "word": "Subtract",
+      "meaning": "減去；去掉"
+    },
+    {
+      "word": "Subway",
+      "meaning": "地下鐵"
+    },
+    {
+      "word": "Succeed",
+      "meaning": "成功；繼任"
+    },
+    {
+      "word": "Success",
+      "meaning": "成功；成就"
+    },
+    {
+      "word": "Sufficient",
+      "meaning": "足夠的；充 分的"
+    },
+    {
+      "word": "Suggest",
+      "meaning": "建議"
+    },
+    {
+      "word": "Suggestion",
+      "meaning": "建議"
+    },
+    {
+      "word": "Suit",
+      "meaning": "西裝；套；副"
+    },
+    {
+      "word": "Suitable",
+      "meaning": "適當的；合適 的"
+    },
+    {
+      "word": "Suitcase",
+      "meaning": "小型旅行箱； 手提箱"
+    },
+    {
+      "word": "Suite",
+      "meaning": "套房；隨從"
+    },
+    {
+      "word": "Sum",
+      "meaning": "總數；總和"
+    },
+    {
+      "word": "Summarize",
+      "meaning": "作總結； 作概括"
+    },
+    {
+      "word": "Superb",
+      "meaning": "堂皇的；宏偉 的"
+    },
+    {
+      "word": "Superior",
+      "meaning": "較高的；上 級的；高傲的"
+    },
+    {
+      "word": "Supervise",
+      "meaning": "監督；管理"
+    },
+    {
+      "word": "Supervisor",
+      "meaning": "管理人； 指導者"
+    },
+    {
+      "word": "Supervisory",
+      "meaning": "管理 （員）的"
+    },
+    {
+      "word": "Supplement",
+      "meaning": "增補，補 充；副刊"
+    },
+    {
+      "word": "Supplementary",
+      "meaning": "增補 的；補充的"
+    },
+    {
+      "word": "Supplier",
+      "meaning": "供應者"
+    },
+    {
+      "word": "Supply",
+      "meaning": "供給；供應"
+    },
+    {
+      "word": "Support",
+      "meaning": "支持；擁護"
+    },
+    {
+      "word": "Supportive",
+      "meaning": "支援的； 贊助的"
+    },
+    {
+      "word": "Suppose",
+      "meaning": "猜想；以為"
+    },
+    {
+      "word": "Surely",
+      "meaning": "確實；無疑"
+    },
+    {
+      "word": "Surface",
+      "meaning": "面；表面"
+    },
+    {
+      "word": "Surmise",
+      "meaning": "推測；猜測"
+    },
+    {
+      "word": "Surplus",
+      "meaning": "剩餘物；順差"
+    },
+    {
+      "word": "Surprise",
+      "meaning": "驚喜；驚訝"
+    },
+    {
+      "word": "Survey",
+      "meaning": "問卷"
+    },
+    {
+      "word": "Survive",
+      "meaning": "生存；生還"
+    },
+    {
+      "word": "Susceptible",
+      "meaning": "易被感動 的；敏感的"
+    },
+    {
+      "word": "Suspect",
+      "meaning": "懷疑；不信任"
+    },
+    {
+      "word": "Suspend",
+      "meaning": "懸掛；使飄 浮"
+    },
+    {
+      "word": "Sustain",
+      "meaning": "支撐；承受"
+    },
+    {
+      "word": "Sweater",
+      "meaning": "毛線衣"
+    },
+    {
+      "word": "Swift",
+      "meaning": "快速的；快捷的"
+    },
+    {
+      "word": "Switch",
+      "meaning": "開關；轉換"
+    },
+    {
+      "word": "Sympathetic",
+      "meaning": "同情的"
+    },
+    {
+      "word": "Sympathize",
+      "meaning": "同情；憐 憫"
+    },
+    {
+      "word": "Sympathy",
+      "meaning": "同情；同情 心"
+    },
+    {
+      "word": "Symposium",
+      "meaning": "討論會； 座談會"
+    },
+    {
+      "word": "Synthesis",
+      "meaning": "綜合體；綜 合"
+    },
+    {
+      "word": "System",
+      "meaning": "制度；體制"
+    },
+    {
+      "word": "Systematically",
+      "meaning": "有系 統地；有組織地"
+    }
+  ]
+}

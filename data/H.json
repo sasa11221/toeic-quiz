@@ -1,0 +1,397 @@
+{
+  "letter": "H",
+  "vocabulary": [
+    {
+      "word": "Habit",
+      "meaning": "嗜好；興趣"
+    },
+    {
+      "word": "Habitat",
+      "meaning": "棲息地；產地"
+    },
+    {
+      "word": "Habitual",
+      "meaning": "習慣的"
+    },
+    {
+      "word": "Hack",
+      "meaning": "劈；砍"
+    },
+    {
+      "word": "Haircut",
+      "meaning": "髮型；理髮"
+    },
+    {
+      "word": "Hairdresser",
+      "meaning": "美髮師"
+    },
+    {
+      "word": "Half",
+      "meaning": "一半"
+    },
+    {
+      "word": "Halfway",
+      "meaning": "中途的"
+    },
+    {
+      "word": "Hall",
+      "meaning": "會堂；大廳"
+    },
+    {
+      "word": "Hallmark",
+      "meaning": "品質證明； 戳記"
+    },
+    {
+      "word": "Hallway",
+      "meaning": "玄關；門廳"
+    },
+    {
+      "word": "Halt",
+      "meaning": "暫停；停止"
+    },
+    {
+      "word": "Handbag",
+      "meaning": "手提包"
+    },
+    {
+      "word": "Handbook",
+      "meaning": "手冊；旅行 指南"
+    },
+    {
+      "word": "Handful",
+      "meaning": "一把；一握"
+    },
+    {
+      "word": "Handicap",
+      "meaning": "障礙，殘障"
+    },
+    {
+      "word": "Handle",
+      "meaning": "操作；操縱"
+    },
+    {
+      "word": "Handling",
+      "meaning": "操作；管理"
+    },
+    {
+      "word": "Handout",
+      "meaning": "施捨物；傳 單；印刷品"
+    },
+    {
+      "word": "Handshake",
+      "meaning": "握手"
+    },
+    {
+      "word": "Harbor",
+      "meaning": "港灣；海港"
+    },
+    {
+      "word": "Hardly",
+      "meaning": "幾乎不；簡直 不"
+    },
+    {
+      "word": "Hardware",
+      "meaning": "器件；器具"
+    },
+    {
+      "word": "Harm",
+      "meaning": "傷害；危害"
+    },
+    {
+      "word": "Harmful",
+      "meaning": "有害的；不良 的"
+    },
+    {
+      "word": "Harmony",
+      "meaning": "和睦；融洽"
+    },
+    {
+      "word": "Harvest",
+      "meaning": "收成；產量"
+    },
+    {
+      "word": "Hasty",
+      "meaning": "匆忙的；急忙的"
+    },
+    {
+      "word": "Hazard",
+      "meaning": "危險；危害物"
+    },
+    {
+      "word": "Hazardous",
+      "meaning": "有危險的； 冒險的"
+    },
+    {
+      "word": "Headline",
+      "meaning": "標題；大標 題"
+    },
+    {
+      "word": "Headquarter",
+      "meaning": "總部"
+    },
+    {
+      "word": "Heal",
+      "meaning": "癒合；痊癒"
+    },
+    {
+      "word": "Health",
+      "meaning": "健康"
+    },
+    {
+      "word": "Healthy",
+      "meaning": "健康的；健全 的"
+    },
+    {
+      "word": "Hear",
+      "meaning": "聽見；聽"
+    },
+    {
+      "word": "Heat",
+      "meaning": "熱度；熱烈"
+    },
+    {
+      "word": "Heater",
+      "meaning": "加熱器；暖氣 機"
+    },
+    {
+      "word": "Heel",
+      "meaning": "腳後跟"
+    },
+    {
+      "word": "Height",
+      "meaning": "高度；海拔"
+    },
+    {
+      "word": "Helmet",
+      "meaning": "帽盔；安全帽"
+    },
+    {
+      "word": "Help",
+      "meaning": "幫助"
+    },
+    {
+      "word": "Helpful",
+      "meaning": "有幫助的；有 益的"
+    },
+    {
+      "word": "Hemisphere",
+      "meaning": "半球；半 球體"
+    },
+    {
+      "word": "Hence",
+      "meaning": "因此；由此"
+    },
+    {
+      "word": "Herd",
+      "meaning": "畜群；牧群"
+    },
+    {
+      "word": "Heritage",
+      "meaning": "遺產；命運"
+    },
+    {
+      "word": "Hesitate",
+      "meaning": "躊躇；猶豫"
+    },
+    {
+      "word": "Hesitation",
+      "meaning": "躊躇；猶豫"
+    },
+    {
+      "word": "Hidden",
+      "meaning": "隱藏的；隱祕 的"
+    },
+    {
+      "word": "Hide",
+      "meaning": "隱藏"
+    },
+    {
+      "word": "High",
+      "meaning": "高的；高級的"
+    },
+    {
+      "word": "Highway",
+      "meaning": "公路；幹道"
+    },
+    {
+      "word": "Hike",
+      "meaning": "健行；遠足"
+    },
+    {
+      "word": "Hilarious",
+      "meaning": "可笑的；荒 謬的"
+    },
+    {
+      "word": "Hinder",
+      "meaning": "妨礙；阻礙"
+    },
+    {
+      "word": "Hint",
+      "meaning": "暗示"
+    },
+    {
+      "word": "Hire",
+      "meaning": "僱用"
+    },
+    {
+      "word": "Hobby",
+      "meaning": "興趣；癖好"
+    },
+    {
+      "word": "Hold",
+      "meaning": "握著；抓住"
+    },
+    {
+      "word": "Hole",
+      "meaning": "洞；破洞"
+    },
+    {
+      "word": "Holiday",
+      "meaning": "節日；假日"
+    },
+    {
+      "word": "Home",
+      "meaning": "家庭；家庭生活"
+    },
+    {
+      "word": "Homesick",
+      "meaning": "思家的"
+    },
+    {
+      "word": "Hometown",
+      "meaning": "故鄉；家 鄉"
+    },
+    {
+      "word": "Honest",
+      "meaning": "誠實的；正直 的"
+    },
+    {
+      "word": "Honesty",
+      "meaning": "誠實；正直"
+    },
+    {
+      "word": "Honor",
+      "meaning": "榮譽；名譽"
+    },
+    {
+      "word": "Honorary",
+      "meaning": "榮譽的 ; 名 譽的"
+    },
+    {
+      "word": "Hopeful",
+      "meaning": "有希望的；有 前途的"
+    },
+    {
+      "word": "Hopeless",
+      "meaning": "無望的；沒 有辦法的"
+    },
+    {
+      "word": "Horizon",
+      "meaning": "地平線；眼界； 視野"
+    },
+    {
+      "word": "Horizontal",
+      "meaning": "水平的；橫 的"
+    },
+    {
+      "word": "Horrible",
+      "meaning": "可怕的；令人 毛骨悚然的"
+    },
+    {
+      "word": "Horrify",
+      "meaning": "使恐懼；使驚 懼"
+    },
+    {
+      "word": "Hospital",
+      "meaning": "醫院"
+    },
+    {
+      "word": "Hospitality",
+      "meaning": "好客；殷勤 招待"
+    },
+    {
+      "word": "Host",
+      "meaning": "主人；主辦"
+    },
+    {
+      "word": "Hostile",
+      "meaning": "敵人的；敵方 的"
+    },
+    {
+      "word": "Hotel",
+      "meaning": "旅館；飯店"
+    },
+    {
+      "word": "Hour",
+      "meaning": "小時；時刻"
+    },
+    {
+      "word": "Hourly",
+      "meaning": "每小時的"
+    },
+    {
+      "word": "House",
+      "meaning": "房子；住宅"
+    },
+    {
+      "word": "Household",
+      "meaning": "家庭，戶"
+    },
+    {
+      "word": "Housekeeper",
+      "meaning": "管家； 佣人"
+    },
+    {
+      "word": "Housing",
+      "meaning": "房屋，住宅"
+    },
+    {
+      "word": "Hub",
+      "meaning": "集線器"
+    },
+    {
+      "word": "Huge",
+      "meaning": "龐大的；巨大的"
+    },
+    {
+      "word": "Humane",
+      "meaning": "人道的；仁 慈的"
+    },
+    {
+      "word": "Humankind",
+      "meaning": "人類"
+    },
+    {
+      "word": "Human resource",
+      "meaning": "人力 資源"
+    },
+    {
+      "word": "Humble",
+      "meaning": "謙遜的；謙恭 的"
+    },
+    {
+      "word": "Humid",
+      "meaning": "潮濕的"
+    },
+    {
+      "word": "Humidity",
+      "meaning": "濕氣；濕度"
+    },
+    {
+      "word": "Humor",
+      "meaning": "幽默感；幽默"
+    },
+    {
+      "word": "Hurry",
+      "meaning": "使趕緊；催促"
+    },
+    {
+      "word": "Hurt",
+      "meaning": "受傷；疼痛"
+    },
+    {
+      "word": "Hush",
+      "meaning": "靜寂，沉默"
+    }
+  ]
+}

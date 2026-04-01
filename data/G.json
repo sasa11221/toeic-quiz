@@ -1,0 +1,353 @@
+{
+  "letter": "G",
+  "vocabulary": [
+    {
+      "word": "Gamble",
+      "meaning": "賭博；打賭"
+    },
+    {
+      "word": "Gap",
+      "meaning": "裂開"
+    },
+    {
+      "word": "Garbage",
+      "meaning": "垃圾"
+    },
+    {
+      "word": "Garment",
+      "meaning": "服裝；衣著"
+    },
+    {
+      "word": "Gasoline",
+      "meaning": "汽油"
+    },
+    {
+      "word": "Gas",
+      "meaning": "氣體；瓦斯"
+    },
+    {
+      "word": "Gate",
+      "meaning": "大門；柵欄門"
+    },
+    {
+      "word": "Gatekeeper",
+      "meaning": "看門人； 守門員"
+    },
+    {
+      "word": "Gather",
+      "meaning": "收集；召集"
+    },
+    {
+      "word": "Gathering",
+      "meaning": "集會；聚集"
+    },
+    {
+      "word": "Gear",
+      "meaning": "工具；設備"
+    },
+    {
+      "word": "Gender",
+      "meaning": "性別"
+    },
+    {
+      "word": "General",
+      "meaning": "普通的；一般 的"
+    },
+    {
+      "word": "Generally",
+      "meaning": "通常；一般 地"
+    },
+    {
+      "word": "Generate",
+      "meaning": "產生；發生"
+    },
+    {
+      "word": "Generation",
+      "meaning": "世代；一 代"
+    },
+    {
+      "word": "Generosity",
+      "meaning": "慷慨；大 方"
+    },
+    {
+      "word": "Generous",
+      "meaning": "慷慨的"
+    },
+    {
+      "word": "Genius",
+      "meaning": "天才；天資"
+    },
+    {
+      "word": "Gentle",
+      "meaning": "紳士的"
+    },
+    {
+      "word": "Gentleman",
+      "meaning": "紳士"
+    },
+    {
+      "word": "Genuine",
+      "meaning": "真誠的；不造 作的"
+    },
+    {
+      "word": "Geographic",
+      "meaning": "地理學 的；地理的"
+    },
+    {
+      "word": "Geography",
+      "meaning": "地理；地 理學"
+    },
+    {
+      "word": "Germ",
+      "meaning": "微生物；細菌"
+    },
+    {
+      "word": "Gesture",
+      "meaning": "姿勢；手勢"
+    },
+    {
+      "word": "Getaway",
+      "meaning": "逃走；起步"
+    },
+    {
+      "word": "Giant",
+      "meaning": "巨人"
+    },
+    {
+      "word": "Gift",
+      "meaning": "禮物；天賦"
+    },
+    {
+      "word": "Gifted",
+      "meaning": "有天資的；有天 賦的"
+    },
+    {
+      "word": "Gift-wrap",
+      "meaning": "用包裝紙包 裝"
+    },
+    {
+      "word": "Glamor",
+      "meaning": "魅力；魔力"
+    },
+    {
+      "word": "Glance",
+      "meaning": "掃視；瞥見"
+    },
+    {
+      "word": "Glitch",
+      "meaning": "小故障；失靈"
+    },
+    {
+      "word": "Global",
+      "meaning": "球狀的；全世界 的"
+    },
+    {
+      "word": "Globe",
+      "meaning": "球狀物；地球"
+    },
+    {
+      "word": "Gloom",
+      "meaning": "黑暗；陰暗"
+    },
+    {
+      "word": "Glorify",
+      "meaning": "讚美；美化"
+    },
+    {
+      "word": "Glory",
+      "meaning": "光榮；榮譽"
+    },
+    {
+      "word": "Glossary",
+      "meaning": "詞彙表；術 語"
+    },
+    {
+      "word": "Glove",
+      "meaning": "手套"
+    },
+    {
+      "word": "Glow",
+      "meaning": "發光；發熱"
+    },
+    {
+      "word": "Goodwill",
+      "meaning": "善意；好心"
+    },
+    {
+      "word": "Gorgeous",
+      "meaning": "燦爛的；華 麗的"
+    },
+    {
+      "word": "Gossip",
+      "meaning": "閒話；聊天"
+    },
+    {
+      "word": "Govern",
+      "meaning": "統治；管理"
+    },
+    {
+      "word": "Government",
+      "meaning": "政府"
+    },
+    {
+      "word": "Grab",
+      "meaning": "抓取；拾取"
+    },
+    {
+      "word": "Grace",
+      "meaning": "優雅"
+    },
+    {
+      "word": "Graceful",
+      "meaning": "優雅的"
+    },
+    {
+      "word": "Grade",
+      "meaning": "成績；等級"
+    },
+    {
+      "word": "Gradual",
+      "meaning": "逐漸的；逐步 的"
+    },
+    {
+      "word": "Gradually",
+      "meaning": "逐漸地"
+    },
+    {
+      "word": "Graduate",
+      "meaning": "准予畢業； 授與學位"
+    },
+    {
+      "word": "Grand",
+      "meaning": "雄偉的；堂皇的"
+    },
+    {
+      "word": "Grant",
+      "meaning": "同意；允許"
+    },
+    {
+      "word": "Graph",
+      "meaning": "圖表；圖解"
+    },
+    {
+      "word": "Grasp",
+      "meaning": "抓牢；握緊"
+    },
+    {
+      "word": "Grateful",
+      "meaning": "感激的；感謝 的"
+    },
+    {
+      "word": "Gratitude",
+      "meaning": "感恩；感謝"
+    },
+    {
+      "word": "Gratuity",
+      "meaning": "賞錢；小費"
+    },
+    {
+      "word": "Gravity",
+      "meaning": "重力；引力"
+    },
+    {
+      "word": "Greed",
+      "meaning": "貪心"
+    },
+    {
+      "word": "Greenhouse",
+      "meaning": "溫室；暖 房"
+    },
+    {
+      "word": "Grin",
+      "meaning": "露齒而笑；齜牙咧 嘴"
+    },
+    {
+      "word": "Grip",
+      "meaning": "緊握；夾住"
+    },
+    {
+      "word": "Grocer",
+      "meaning": "食品雜貨商"
+    },
+    {
+      "word": "Grocery",
+      "meaning": "食品雜貨店"
+    },
+    {
+      "word": "Groom",
+      "meaning": "新郎"
+    },
+    {
+      "word": "Gross",
+      "meaning": "總的；顯著的"
+    },
+    {
+      "word": "Ground",
+      "meaning": "地面；土地"
+    },
+    {
+      "word": "Groundbreaking",
+      "meaning": "開創 性的"
+    },
+    {
+      "word": "Grow",
+      "meaning": "成長；生長"
+    },
+    {
+      "word": "Growth",
+      "meaning": "成長；發育"
+    },
+    {
+      "word": "Guarantee",
+      "meaning": "保證；保 固"
+    },
+    {
+      "word": "Guard",
+      "meaning": "哨兵；衛兵"
+    },
+    {
+      "word": "Guardian",
+      "meaning": "守護者；管 理員"
+    },
+    {
+      "word": "Guess",
+      "meaning": "猜測；臆測"
+    },
+    {
+      "word": "Guest",
+      "meaning": "賓客；客人"
+    },
+    {
+      "word": "Guidance",
+      "meaning": "引領；帶領"
+    },
+    {
+      "word": "Guide",
+      "meaning": "引領；帶領"
+    },
+    {
+      "word": "Guidebook",
+      "meaning": "旅行指南"
+    },
+    {
+      "word": "Guideline",
+      "meaning": "指導方針"
+    },
+    {
+      "word": "Guilt",
+      "meaning": "罪惡；過失"
+    },
+    {
+      "word": "Guilty",
+      "meaning": "有罪的；罪惡的"
+    },
+    {
+      "word": "Gym",
+      "meaning": "體育館：體操"
+    },
+    {
+      "word": "Gymnasium",
+      "meaning": "體育館； 體操"
+    }
+  ]
+}

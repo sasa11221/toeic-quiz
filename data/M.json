@@ -1,0 +1,377 @@
+{
+  "letter": "M",
+  "vocabulary": [
+    {
+      "word": "Mad",
+      "meaning": "發瘋的；發狂的"
+    },
+    {
+      "word": "Madness",
+      "meaning": "瘋狂；神經 錯亂"
+    },
+    {
+      "word": "Magazine",
+      "meaning": "雜誌"
+    },
+    {
+      "word": "Magnificent",
+      "meaning": "壯麗的； 宏偉的"
+    },
+    {
+      "word": "Mail",
+      "meaning": "信件：郵件"
+    },
+    {
+      "word": "Mailing",
+      "meaning": "郵寄；郵件"
+    },
+    {
+      "word": "Main",
+      "meaning": "主要的；最重要 的"
+    },
+    {
+      "word": "Mainframe",
+      "meaning": "主機；中 央處理器"
+    },
+    {
+      "word": "Maintain",
+      "meaning": "維持；保持"
+    },
+    {
+      "word": "Maintenance",
+      "meaning": "維持； 保持"
+    },
+    {
+      "word": "Major",
+      "meaning": "主要的；一流的"
+    },
+    {
+      "word": "Majority",
+      "meaning": "多數派；大多 數"
+    },
+    {
+      "word": "Mall",
+      "meaning": "購物中心"
+    },
+    {
+      "word": "Manage",
+      "meaning": "管理；經營"
+    },
+    {
+      "word": "Management",
+      "meaning": "管理； 經營"
+    },
+    {
+      "word": "Manager",
+      "meaning": "經理；主任"
+    },
+    {
+      "word": "Managerial",
+      "meaning": "管理人 的；經理的"
+    },
+    {
+      "word": "Mandate",
+      "meaning": "命令；指令"
+    },
+    {
+      "word": "Manner",
+      "meaning": "方式；態度； 禮貌"
+    },
+    {
+      "word": "Manual",
+      "meaning": "手的；手工的"
+    },
+    {
+      "word": "Manually",
+      "meaning": "手工地"
+    },
+    {
+      "word": "Manufacture",
+      "meaning": "製造， 加工"
+    },
+    {
+      "word": "Manufacturer",
+      "meaning": "製造業 者；廠商"
+    },
+    {
+      "word": "Margin",
+      "meaning": "邊；邊沿"
+    },
+    {
+      "word": "Mark",
+      "meaning": "痕跡；汙點；記 號"
+    },
+    {
+      "word": "Market",
+      "meaning": "市場；銷路"
+    },
+    {
+      "word": "Match",
+      "meaning": "比賽；競賽"
+    },
+    {
+      "word": "Maternal",
+      "meaning": "母親的；母 性的"
+    },
+    {
+      "word": "Matter",
+      "meaning": "事情；問題； 事件"
+    },
+    {
+      "word": "Maximum",
+      "meaning": "最大量；最 大數"
+    },
+    {
+      "word": "Mayor",
+      "meaning": "市長"
+    },
+    {
+      "word": "Mean",
+      "meaning": "吝嗇的；小氣的"
+    },
+    {
+      "word": "Meaning",
+      "meaning": "意思；含義"
+    },
+    {
+      "word": "Measurable",
+      "meaning": "可測量的"
+    },
+    {
+      "word": "Measure",
+      "meaning": "測量；計量"
+    },
+    {
+      "word": "Measurement",
+      "meaning": "測量； 測定"
+    },
+    {
+      "word": "Medicine",
+      "meaning": "藥；良藥"
+    },
+    {
+      "word": "Mediocre",
+      "meaning": "中等的；平 凡的"
+    },
+    {
+      "word": "Medium",
+      "meaning": "媒介物；手段"
+    },
+    {
+      "word": "Member",
+      "meaning": "會員"
+    },
+    {
+      "word": "Membership",
+      "meaning": "會員身 分；全體會員"
+    },
+    {
+      "word": "Memo",
+      "meaning": "備忘錄 (="
+    },
+    {
+      "word": "Mend",
+      "meaning": "修補；改善"
+    },
+    {
+      "word": "Mental",
+      "meaning": "精神的；心理 的"
+    },
+    {
+      "word": "Mention",
+      "meaning": "提到；說起"
+    },
+    {
+      "word": "Mentor",
+      "meaning": "導師"
+    },
+    {
+      "word": "Menu",
+      "meaning": "菜單；功能選單"
+    },
+    {
+      "word": "Merchandise",
+      "meaning": "商品； 貨物"
+    },
+    {
+      "word": "Merge",
+      "meaning": "合併；融合"
+    },
+    {
+      "word": "Merger",
+      "meaning": "（公司等的） 合併"
+    },
+    {
+      "word": "Message",
+      "meaning": "信息；消息"
+    },
+    {
+      "word": "Messenger",
+      "meaning": "送信人； 使者"
+    },
+    {
+      "word": "Method",
+      "meaning": "方法；手段"
+    },
+    {
+      "word": "Meticulous",
+      "meaning": "過分精細 的；小心翼翼的"
+    },
+    {
+      "word": "Metropolitan",
+      "meaning": "大都市 的"
+    },
+    {
+      "word": "Midday",
+      "meaning": "正午；中午"
+    },
+    {
+      "word": "Midmorning",
+      "meaning": "上午之中 段時間"
+    },
+    {
+      "word": "Mid-range",
+      "meaning": "中等的；平 均的"
+    },
+    {
+      "word": "Mild",
+      "meaning": "溫和的；溫柔的"
+    },
+    {
+      "word": "Mildly",
+      "meaning": "溫和地；溫柔 地"
+    },
+    {
+      "word": "Millennium",
+      "meaning": "千年期"
+    },
+    {
+      "word": "Minimum",
+      "meaning": "最小量；最 小數"
+    },
+    {
+      "word": "Minority",
+      "meaning": "少數；少數派"
+    },
+    {
+      "word": "Minute",
+      "meaning": "分鐘；一會兒"
+    },
+    {
+      "word": "Minutely",
+      "meaning": "每分鐘的； 持續的"
+    },
+    {
+      "word": "Miserable",
+      "meaning": "痛苦的；不 幸的"
+    },
+    {
+      "word": "Miserably",
+      "meaning": "痛苦地； 艱苦地"
+    },
+    {
+      "word": "Mission",
+      "meaning": "使命；任務； 傳教團"
+    },
+    {
+      "word": "Mistake",
+      "meaning": "弄錯；誤解"
+    },
+    {
+      "word": "Mistaken",
+      "meaning": "弄錯的；誤 解的"
+    },
+    {
+      "word": "Mistreat",
+      "meaning": "虐待"
+    },
+    {
+      "word": "Mistreatment",
+      "meaning": "虐待"
+    },
+    {
+      "word": "Misunderstand",
+      "meaning": "誤會； 曲解"
+    },
+    {
+      "word": "Misunderstanding",
+      "meaning": "誤 會；曲解"
+    },
+    {
+      "word": "Mitigate",
+      "meaning": "使緩和；減輕"
+    },
+    {
+      "word": "Mobilize",
+      "meaning": "動員；調動"
+    },
+    {
+      "word": "Moderately",
+      "meaning": "適度地； 有節制地"
+    },
+    {
+      "word": "Modest",
+      "meaning": "謙虛的；審慎 的"
+    },
+    {
+      "word": "Modification",
+      "meaning": "修改；改 變"
+    },
+    {
+      "word": "Momentum",
+      "meaning": "氣勢；衝 力"
+    },
+    {
+      "word": "Monetize",
+      "meaning": "定為貨幣"
+    },
+    {
+      "word": "Money",
+      "meaning": "錢；貨幣"
+    },
+    {
+      "word": "Monitor",
+      "meaning": "顯示器；螢幕"
+    },
+    {
+      "word": "Mood",
+      "meaning": "心境；情緒；氣 氛"
+    },
+    {
+      "word": "Moral",
+      "meaning": "道德的"
+    },
+    {
+      "word": "Mortgag",
+      "meaning": "抵押"
+    },
+    {
+      "word": "Motivate",
+      "meaning": "刺激；激發"
+    },
+    {
+      "word": "Motivation",
+      "meaning": "刺激；推 動"
+    },
+    {
+      "word": "Motive",
+      "meaning": "動機；主旨"
+    },
+    {
+      "word": "Move",
+      "meaning": "移動；推動"
+    },
+    {
+      "word": "Movement",
+      "meaning": "運動；活 動；行動"
+    },
+    {
+      "word": "Mul",
+      "meaning": "深思熟慮"
+    },
+    {
+      "word": "Myriad",
+      "meaning": "無數；大量"
+    }
+  ]
+}

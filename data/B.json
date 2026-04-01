@@ -1,0 +1,1045 @@
+{
+  "letter": "B",
+  "vocabulary": [
+    {
+      "word": "Bachelor",
+      "meaning": "單身漢；學士"
+    },
+    {
+      "word": "Back",
+      "meaning": "背部；後部"
+    },
+    {
+      "word": "Backache",
+      "meaning": "背痛；腰痛"
+    },
+    {
+      "word": "Backbone",
+      "meaning": "脊骨；脊柱"
+    },
+    {
+      "word": "Backbreaking",
+      "meaning": "非常辛 勞的"
+    },
+    {
+      "word": "Backfire",
+      "meaning": "引擎的逆火"
+    },
+    {
+      "word": "Background",
+      "meaning": "背景；遠 因"
+    },
+    {
+      "word": "Backlash",
+      "meaning": "反衝；強烈 反對；後座力"
+    },
+    {
+      "word": "Backlog",
+      "meaning": "存貨；儲備金"
+    },
+    {
+      "word": "Backpack",
+      "meaning": "登山、遠足 用的背包"
+    },
+    {
+      "word": "Back-to-back",
+      "meaning": "背靠背"
+    },
+    {
+      "word": "Backup",
+      "meaning": "備用；備用物"
+    },
+    {
+      "word": "Backward",
+      "meaning": "向後的；反 向的"
+    },
+    {
+      "word": "Backyard",
+      "meaning": "後院"
+    },
+    {
+      "word": "Bacteria",
+      "meaning": "細菌"
+    },
+    {
+      "word": "Bad",
+      "meaning": "壞的；不好的"
+    },
+    {
+      "word": "Badge",
+      "meaning": "徽章；紀念章"
+    },
+    {
+      "word": "Badly",
+      "meaning": "壞地；拙劣地"
+    },
+    {
+      "word": "Bad-tempered",
+      "meaning": "情緒惡 劣的；易怒的"
+    },
+    {
+      "word": "Baffle",
+      "meaning": "使受挫折；阻撓"
+    },
+    {
+      "word": "Baffling",
+      "meaning": "令人困惑的； 難對付的"
+    },
+    {
+      "word": "Bag",
+      "meaning": "袋；提袋"
+    },
+    {
+      "word": "Baggage",
+      "meaning": "行李"
+    },
+    {
+      "word": "Bail",
+      "meaning": "保釋"
+    },
+    {
+      "word": "Bailout",
+      "meaning": "跳傘；緊急（財 政）援助"
+    },
+    {
+      "word": "Bait",
+      "meaning": "餌；引誘物"
+    },
+    {
+      "word": "Bake",
+      "meaning": "烘；烤；烘培"
+    },
+    {
+      "word": "Baker",
+      "meaning": "麵包師：糕點師"
+    },
+    {
+      "word": "Bakery",
+      "meaning": "麵包店；糕點店"
+    },
+    {
+      "word": "Balance",
+      "meaning": "平衡；均衡"
+    },
+    {
+      "word": "Balcony",
+      "meaning": "陽臺；露臺"
+    },
+    {
+      "word": "Bald",
+      "meaning": "禿頭的；赤裸裸的"
+    },
+    {
+      "word": "Ballroom",
+      "meaning": "跳舞的大廳"
+    },
+    {
+      "word": "Ban",
+      "meaning": "禁止；禁令"
+    },
+    {
+      "word": "Band",
+      "meaning": "帶；細繩；樂團"
+    },
+    {
+      "word": "Banish",
+      "meaning": "流放；放逐"
+    },
+    {
+      "word": "Bank",
+      "meaning": "銀行；堤；岸"
+    },
+    {
+      "word": "Bankbook",
+      "meaning": "銀行存摺"
+    },
+    {
+      "word": "Bankcard",
+      "meaning": "銀行信用卡"
+    },
+    {
+      "word": "Banker",
+      "meaning": "銀行家"
+    },
+    {
+      "word": "Banking",
+      "meaning": "銀行業務；銀 行業"
+    },
+    {
+      "word": "Bankrupt",
+      "meaning": "破產的"
+    },
+    {
+      "word": "Bankruptcy",
+      "meaning": "破產；倒 閉"
+    },
+    {
+      "word": "Banner",
+      "meaning": "旗幟；橫幅"
+    },
+    {
+      "word": "Banquet",
+      "meaning": "宴會；盛宴"
+    },
+    {
+      "word": "Bar",
+      "meaning": "棒；條；酒吧"
+    },
+    {
+      "word": "Bar code",
+      "meaning": "條碼"
+    },
+    {
+      "word": "Barbecue",
+      "meaning": "烤肉；燒烤"
+    },
+    {
+      "word": "Bare",
+      "meaning": "裸的；光禿禿的"
+    },
+    {
+      "word": "Barely",
+      "meaning": "僅僅；勉強"
+    },
+    {
+      "word": "Bareness",
+      "meaning": "赤裸；無遮 蓋"
+    },
+    {
+      "word": "Bargain",
+      "meaning": "協議；買賣"
+    },
+    {
+      "word": "Barren",
+      "meaning": "不生育的；貧脊 的"
+    },
+    {
+      "word": "Barrier",
+      "meaning": "障礙物；路障"
+    },
+    {
+      "word": "Bas",
+      "meaning": "基；底；基部"
+    },
+    {
+      "word": "Baseline",
+      "meaning": "基線；底線"
+    },
+    {
+      "word": "Basement",
+      "meaning": "地下室；地 下層"
+    },
+    {
+      "word": "Basic",
+      "meaning": "基礎的；基本的"
+    },
+    {
+      "word": "Basically",
+      "meaning": "在根本上"
+    },
+    {
+      "word": "Basis",
+      "meaning": "基礎；根據"
+    },
+    {
+      "word": "Basket",
+      "meaning": "籃；簍；筐"
+    },
+    {
+      "word": "Bat",
+      "meaning": "球棒；球拍"
+    },
+    {
+      "word": "Batch",
+      "meaning": "一批生產量；一 批"
+    },
+    {
+      "word": "Bath",
+      "meaning": "浴缸；洗澡"
+    },
+    {
+      "word": "Bathe",
+      "meaning": "浸入；浸洗"
+    },
+    {
+      "word": "Bathroom",
+      "meaning": "浴室；化妝 室"
+    },
+    {
+      "word": "Battery",
+      "meaning": "電池；蓄電池"
+    },
+    {
+      "word": "Battle",
+      "meaning": "搏鬥；奮爭"
+    },
+    {
+      "word": "Bay",
+      "meaning": "灣"
+    },
+    {
+      "word": "Be",
+      "meaning": "是；等於"
+    },
+    {
+      "word": "Beach",
+      "meaning": "海灘；海濱度假 地"
+    },
+    {
+      "word": "Bearable",
+      "meaning": "能耐的；忍得 住的"
+    },
+    {
+      "word": "Bearer",
+      "meaning": "持有人；挑夫； 搬運工"
+    },
+    {
+      "word": "Bearing",
+      "meaning": "舉止；體態； 忍耐；忍受"
+    },
+    {
+      "word": "Beat",
+      "meaning": "打；擊；敲"
+    },
+    {
+      "word": "Beaten",
+      "meaning": "挨打的；被打 敗的；筋疲力盡的"
+    },
+    {
+      "word": "Beautiful",
+      "meaning": "漂亮的；出色 的"
+    },
+    {
+      "word": "Beautify",
+      "meaning": "使更加美麗； 美化"
+    },
+    {
+      "word": "Beauty",
+      "meaning": "美麗；美的事物"
+    },
+    {
+      "word": "Because",
+      "meaning": "因為"
+    },
+    {
+      "word": "Become",
+      "meaning": "變成；成為"
+    },
+    {
+      "word": "Becoming",
+      "meaning": "合適的；適 宜的"
+    },
+    {
+      "word": "Bed",
+      "meaning": "床；睡眠處"
+    },
+    {
+      "word": "Bedside",
+      "meaning": "床邊；床側"
+    },
+    {
+      "word": "Bedtime",
+      "meaning": "就寢時間"
+    },
+    {
+      "word": "Begin",
+      "meaning": "開始；著手"
+    },
+    {
+      "word": "Beginner",
+      "meaning": "初學者；新手"
+    },
+    {
+      "word": "Beginning",
+      "meaning": "開始；起始"
+    },
+    {
+      "word": "Behalf",
+      "meaning": "代表；利益"
+    },
+    {
+      "word": "Behave",
+      "meaning": "表現；行為舉 止"
+    },
+    {
+      "word": "Behavior",
+      "meaning": "行為；舉止"
+    },
+    {
+      "word": "Behavioral",
+      "meaning": "行為的"
+    },
+    {
+      "word": "Behind",
+      "meaning": "在背後"
+    },
+    {
+      "word": "Beholder",
+      "meaning": "觀看者；旁觀 者"
+    },
+    {
+      "word": "Beige",
+      "meaning": "米色的"
+    },
+    {
+      "word": "Being",
+      "meaning": "存在；生存"
+    },
+    {
+      "word": "Belated",
+      "meaning": "誤期的；過時 的"
+    },
+    {
+      "word": "Belief",
+      "meaning": "相信；信任"
+    },
+    {
+      "word": "Believe",
+      "meaning": "相信；信任"
+    },
+    {
+      "word": "Believer",
+      "meaning": "信徒；信教者"
+    },
+    {
+      "word": "Bell",
+      "meaning": "鐘；鈴"
+    },
+    {
+      "word": "Belly",
+      "meaning": "腹；腹部"
+    },
+    {
+      "word": "Belong",
+      "meaning": "屬於；合適"
+    },
+    {
+      "word": "Belongings",
+      "meaning": "財產；攜 帶物品"
+    },
+    {
+      "word": "Beloved",
+      "meaning": "心愛的；親愛 的"
+    },
+    {
+      "word": "Below",
+      "meaning": "在下面；到下面"
+    },
+    {
+      "word": "Belt",
+      "meaning": "腰帶；皮帶"
+    },
+    {
+      "word": "Bench",
+      "meaning": "長凳；長椅"
+    },
+    {
+      "word": "Benchmark",
+      "meaning": "水準點； 基準"
+    },
+    {
+      "word": "Bend",
+      "meaning": "彎曲；轉彎"
+    },
+    {
+      "word": "Beneath",
+      "meaning": "在下；向下"
+    },
+    {
+      "word": "Benefactor",
+      "meaning": "捐助人；施 主"
+    },
+    {
+      "word": "Beneficial",
+      "meaning": "有益的；有 利的"
+    },
+    {
+      "word": "Benefit",
+      "meaning": "得益；受惠"
+    },
+    {
+      "word": "Benignl",
+      "meaning": "仁慈的；親切 的"
+    },
+    {
+      "word": "Bent",
+      "meaning": "彎曲的；決心的"
+    },
+    {
+      "word": "Beside",
+      "meaning": "在⋯旁；在旁邊"
+    },
+    {
+      "word": "Besides",
+      "meaning": "此外；而且"
+    },
+    {
+      "word": "Bet",
+      "meaning": "打賭"
+    },
+    {
+      "word": "Betray",
+      "meaning": "背叛；出賣"
+    },
+    {
+      "word": "Betrayal",
+      "meaning": "背叛；密告"
+    },
+    {
+      "word": "Better",
+      "meaning": "較佳的；更好的"
+    },
+    {
+      "word": "Between",
+      "meaning": "在中間；兩 者之間"
+    },
+    {
+      "word": "Beverage",
+      "meaning": "飲料"
+    },
+    {
+      "word": "Beware",
+      "meaning": "注意；提防"
+    },
+    {
+      "word": "Bias",
+      "meaning": "成見；偏心"
+    },
+    {
+      "word": "Bicycle",
+      "meaning": "腳踏車；自行 車"
+    },
+    {
+      "word": "Bid",
+      "meaning": "命令；吩咐；出價"
+    },
+    {
+      "word": "Bidder",
+      "meaning": "出價人；投標人"
+    },
+    {
+      "word": "Bilingual",
+      "meaning": "雙語的"
+    },
+    {
+      "word": "Bill",
+      "meaning": "帳單；票據；議案"
+    },
+    {
+      "word": "Billboard",
+      "meaning": "廣告牌"
+    },
+    {
+      "word": "Billion",
+      "meaning": "十億"
+    },
+    {
+      "word": "Bin",
+      "meaning": "箱子；容器"
+    },
+    {
+      "word": "Bind",
+      "meaning": "捆；綁"
+    },
+    {
+      "word": "Binding",
+      "meaning": "裝訂；封皮"
+    },
+    {
+      "word": "Biological",
+      "meaning": "生物的；生 物學的"
+    },
+    {
+      "word": "Biology",
+      "meaning": "生物學"
+    },
+    {
+      "word": "Birth",
+      "meaning": "出生；誕生"
+    },
+    {
+      "word": "Birthday",
+      "meaning": "生日"
+    },
+    {
+      "word": "Bit",
+      "meaning": "小片；小塊；位元"
+    },
+    {
+      "word": "Bite",
+      "meaning": "咬；啃"
+    },
+    {
+      "word": "Bitter",
+      "meaning": "苦的；痛苦的"
+    },
+    {
+      "word": "Bizarre",
+      "meaning": "奇異的；不尋 常的；奇怪的"
+    },
+    {
+      "word": "Blame",
+      "meaning": "責備；指責"
+    },
+    {
+      "word": "Bland",
+      "meaning": "溫和的；淡而無 味的"
+    },
+    {
+      "word": "Blank",
+      "meaning": "空的；無內容的"
+    },
+    {
+      "word": "Blanket",
+      "meaning": "毛毯；毯子"
+    },
+    {
+      "word": "Bleak",
+      "meaning": "荒涼的；無遮蔽 的"
+    },
+    {
+      "word": "Bleed",
+      "meaning": "出血；流血"
+    },
+    {
+      "word": "Blend",
+      "meaning": "使混雜；使交融"
+    },
+    {
+      "word": "Blender",
+      "meaning": "攪拌機；混合 器"
+    },
+    {
+      "word": "Blind",
+      "meaning": "盲的；視而不見 的；不願承認的"
+    },
+    {
+      "word": "Block",
+      "meaning": "街區；障礙"
+    },
+    {
+      "word": "Blockage",
+      "meaning": "封鎖；妨礙"
+    },
+    {
+      "word": "Blood",
+      "meaning": "血；血液"
+    },
+    {
+      "word": "Bloom",
+      "meaning": "開花；開花期"
+    },
+    {
+      "word": "Blossom",
+      "meaning": "開花；開花期"
+    },
+    {
+      "word": "Blow",
+      "meaning": "吹；吹奏"
+    },
+    {
+      "word": "Blunder",
+      "meaning": "犯大錯；出漏 子"
+    },
+    {
+      "word": "Blur",
+      "meaning": "使模糊不清；使朦 朧"
+    },
+    {
+      "word": "Board",
+      "meaning": "木板；委員會； 理事會"
+    },
+    {
+      "word": "Boardroom",
+      "meaning": "會議室"
+    },
+    {
+      "word": "Boast",
+      "meaning": "自吹自擂；誇耀"
+    },
+    {
+      "word": "Boat",
+      "meaning": "小船"
+    },
+    {
+      "word": "Body",
+      "meaning": "身體；肉體"
+    },
+    {
+      "word": "Boil",
+      "meaning": "沸騰；烹煮"
+    },
+    {
+      "word": "Bold",
+      "meaning": "無畏的；大膽的"
+    },
+    {
+      "word": "Bomb",
+      "meaning": "炸彈；失敗"
+    },
+    {
+      "word": "Bombard",
+      "meaning": "砲擊；轟炸"
+    },
+    {
+      "word": "Bond",
+      "meaning": "聯結；聯繫"
+    },
+    {
+      "word": "Bone",
+      "meaning": "骨；骨頭"
+    },
+    {
+      "word": "Bonus",
+      "meaning": "紅利；獎金"
+    },
+    {
+      "word": "Book",
+      "meaning": "書；書籍"
+    },
+    {
+      "word": "Booklet",
+      "meaning": "小冊子"
+    },
+    {
+      "word": "Bookshelf",
+      "meaning": "書架；書櫃"
+    },
+    {
+      "word": "Bookstore",
+      "meaning": "書店"
+    },
+    {
+      "word": "Boom",
+      "meaning": "激增；繁榮"
+    },
+    {
+      "word": "Boost",
+      "meaning": "推動；幫助"
+    },
+    {
+      "word": "Boot",
+      "meaning": "靴子"
+    },
+    {
+      "word": "Booth",
+      "meaning": "攤販；小隔間"
+    },
+    {
+      "word": "Border",
+      "meaning": "邊緣；邊境"
+    },
+    {
+      "word": "Borderline",
+      "meaning": "邊界；界線"
+    },
+    {
+      "word": "Boring",
+      "meaning": "令人生厭的；乏 味的"
+    },
+    {
+      "word": "Borrow",
+      "meaning": "借用；借"
+    },
+    {
+      "word": "Boss",
+      "meaning": "老闆；上司"
+    },
+    {
+      "word": "Bother",
+      "meaning": "煩擾；打攪"
+    },
+    {
+      "word": "Bothersome",
+      "meaning": "令人討厭 的；麻煩的"
+    },
+    {
+      "word": "Bottle",
+      "meaning": "瓶子"
+    },
+    {
+      "word": "Bottom",
+      "meaning": "底部；下端"
+    },
+    {
+      "word": "Boulevard",
+      "meaning": "大道"
+    },
+    {
+      "word": "Bounce",
+      "meaning": "彈起；彈回"
+    },
+    {
+      "word": "Bound",
+      "meaning": "跳躍；跳起"
+    },
+    {
+      "word": "Boundary",
+      "meaning": "邊界；分界 線"
+    },
+    {
+      "word": "Bow",
+      "meaning": "弓"
+    },
+    {
+      "word": "Bowl",
+      "meaning": "保齡球"
+    },
+    {
+      "word": "Box",
+      "meaning": "箱；盒；匣"
+    },
+    {
+      "word": "Box office",
+      "meaning": "售票處；票 房"
+    },
+    {
+      "word": "Boycott",
+      "meaning": "杯葛；聯合抵 制"
+    },
+    {
+      "word": "Brace",
+      "meaning": "支柱；支撐物"
+    },
+    {
+      "word": "Bracket",
+      "meaning": "托架；撐架"
+    },
+    {
+      "word": "Brain",
+      "meaning": "智力，頭腦"
+    },
+    {
+      "word": "Brainstorm",
+      "meaning": "集體研討； 集思廣益"
+    },
+    {
+      "word": "Brake",
+      "meaning": "煞車"
+    },
+    {
+      "word": "Branch",
+      "meaning": "樹枝；支流； 分部；部門"
+    },
+    {
+      "word": "Brand",
+      "meaning": "品牌；商標"
+    },
+    {
+      "word": "Brand-new",
+      "meaning": "全新的；嶄 新的"
+    },
+    {
+      "word": "Brave",
+      "meaning": "勇敢的：英勇的"
+    },
+    {
+      "word": "Bravely",
+      "meaning": "勇敢地：英勇 地"
+    },
+    {
+      "word": "Bravo",
+      "meaning": "喝采聲"
+    },
+    {
+      "word": "Breach",
+      "meaning": "破壞，違反"
+    },
+    {
+      "word": "Bread",
+      "meaning": "麵包"
+    },
+    {
+      "word": "Breadth",
+      "meaning": "寬度；幅度"
+    },
+    {
+      "word": "Break",
+      "meaning": "打破；折斷"
+    },
+    {
+      "word": "Breakable",
+      "meaning": "會破的；脆 的"
+    },
+    {
+      "word": "Breakdown",
+      "meaning": "故障；損 壞"
+    },
+    {
+      "word": "Breakfast",
+      "meaning": "早餐"
+    },
+    {
+      "word": "Breakout",
+      "meaning": "包圍突破"
+    },
+    {
+      "word": "Breakthrough",
+      "meaning": "突破性 進展；突破"
+    },
+    {
+      "word": "Breakup",
+      "meaning": "中斷；中止"
+    },
+    {
+      "word": "Breathe",
+      "meaning": "呼吸；呼氣"
+    },
+    {
+      "word": "Breathless",
+      "meaning": "呼吸困難 的；扣人心弦的"
+    },
+    {
+      "word": "Breathtaking",
+      "meaning": "驚人的； 令人屏息的"
+    },
+    {
+      "word": "Breeze",
+      "meaning": "微風；和風"
+    },
+    {
+      "word": "Brick",
+      "meaning": "磚；磚塊"
+    },
+    {
+      "word": "Bride",
+      "meaning": "新娘"
+    },
+    {
+      "word": "Bridge",
+      "meaning": "橋：橋墩"
+    },
+    {
+      "word": "Brief",
+      "meaning": "簡短的；短暫的"
+    },
+    {
+      "word": "Briefcase",
+      "meaning": "公事包"
+    },
+    {
+      "word": "Briefly",
+      "meaning": "簡短地；短暫地"
+    },
+    {
+      "word": "Bright",
+      "meaning": "發亮的；晴朗的"
+    },
+    {
+      "word": "Brighten",
+      "meaning": "使明亮；使閃 亮"
+    },
+    {
+      "word": "Brilliant",
+      "meaning": "光輝的；明亮 的"
+    },
+    {
+      "word": "Brisk",
+      "meaning": "活潑的；生氣勃 勃的"
+    },
+    {
+      "word": "Brittle",
+      "meaning": "易碎的；敏感的； 難相處的"
+    },
+    {
+      "word": "Broadcast",
+      "meaning": "廣播；播送"
+    },
+    {
+      "word": "Brochure",
+      "meaning": "小冊子"
+    },
+    {
+      "word": "Broker",
+      "meaning": "代理人，中間人"
+    },
+    {
+      "word": "Brokered",
+      "meaning": "以中間人等 身分安排⋯⋯"
+    },
+    {
+      "word": "Browse",
+      "meaning": "瀏覽；觀看"
+    },
+    {
+      "word": "Browser",
+      "meaning": "瀏覽器"
+    },
+    {
+      "word": "Bruise",
+      "meaning": "傷痕；青腫"
+    },
+    {
+      "word": "Brush",
+      "meaning": "刷；刷洗"
+    },
+    {
+      "word": "Brush-off",
+      "meaning": "拒絕；不理 睬"
+    },
+    {
+      "word": "Bruta",
+      "meaning": "冷酷的；野蠻的"
+    },
+    {
+      "word": "Brutally",
+      "meaning": "冷酷地；野蠻 地"
+    },
+    {
+      "word": "Bubble",
+      "meaning": "泡泡"
+    },
+    {
+      "word": "Bucket",
+      "meaning": "水桶；提桶"
+    },
+    {
+      "word": "Buckle",
+      "meaning": "釦子；搭鉤"
+    },
+    {
+      "word": "Budge",
+      "meaning": "微微移動；讓步"
+    },
+    {
+      "word": "Budget",
+      "meaning": "預算；經費"
+    },
+    {
+      "word": "Build",
+      "meaning": "建造；建立"
+    },
+    {
+      "word": "Building",
+      "meaning": "建築物；大樓"
+    },
+    {
+      "word": "Bulk",
+      "meaning": "體積；容積"
+    },
+    {
+      "word": "Business",
+      "meaning": "商業；職業"
+    },
+    {
+      "word": "Businessman",
+      "meaning": "商人"
+    },
+    {
+      "word": "Busy",
+      "meaning": "忙碌的"
+    },
+    {
+      "word": "Button",
+      "meaning": "鈕扣；按鈕"
+    },
+    {
+      "word": "Buy",
+      "meaning": "買；購買"
+    },
+    {
+      "word": "Buyer",
+      "meaning": "買主；買家"
+    }
+  ]
+}

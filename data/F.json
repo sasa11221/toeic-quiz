@@ -1,0 +1,561 @@
+{
+  "letter": "F",
+  "vocabulary": [
+    {
+      "word": "Fabric",
+      "meaning": "布料；織布"
+    },
+    {
+      "word": "Fabricate",
+      "meaning": "製造；偽造"
+    },
+    {
+      "word": "Face",
+      "meaning": "臉；面孔"
+    },
+    {
+      "word": "Facial",
+      "meaning": "臉的；面部的"
+    },
+    {
+      "word": "Facilitate",
+      "meaning": "促進；幫助"
+    },
+    {
+      "word": "Facilitator",
+      "meaning": "促進者；便 利措施"
+    },
+    {
+      "word": "Facility",
+      "meaning": "設施；配備"
+    },
+    {
+      "word": "Facto",
+      "meaning": "因素；成因"
+    },
+    {
+      "word": "Factory",
+      "meaning": "工廠"
+    },
+    {
+      "word": "Fail",
+      "meaning": "失敗；不及格"
+    },
+    {
+      "word": "Failure",
+      "meaning": "失敗；挫敗"
+    },
+    {
+      "word": "Fair",
+      "meaning": "公平的"
+    },
+    {
+      "word": "Fairly",
+      "meaning": "公平地；公正地"
+    },
+    {
+      "word": "Faith",
+      "meaning": "信念；信任"
+    },
+    {
+      "word": "Faithful",
+      "meaning": "忠實的；忠誠 的"
+    },
+    {
+      "word": "Falter",
+      "meaning": "蹣跚；踉蹌"
+    },
+    {
+      "word": "Familiar",
+      "meaning": "眾所周知的； 熟悉的"
+    },
+    {
+      "word": "Familiarity",
+      "meaning": "熟悉；通曉"
+    },
+    {
+      "word": "Familiarize",
+      "meaning": "使熟悉；使 親近"
+    },
+    {
+      "word": "Fare",
+      "meaning": "票價"
+    },
+    {
+      "word": "Farewell",
+      "meaning": "告別；告別辭"
+    },
+    {
+      "word": "Farm",
+      "meaning": "農場"
+    },
+    {
+      "word": "Fascinate",
+      "meaning": "迷住；使神 魂顛倒"
+    },
+    {
+      "word": "Fascination",
+      "meaning": "魅力；陶 醉"
+    },
+    {
+      "word": "Fashion",
+      "meaning": "時尚"
+    },
+    {
+      "word": "Fashionable",
+      "meaning": "流行的； 時尚的"
+    },
+    {
+      "word": "Fast",
+      "meaning": "快速的；迅速的"
+    },
+    {
+      "word": "Fasten",
+      "meaning": "紮牢；繫緊"
+    },
+    {
+      "word": "Fatal",
+      "meaning": "命運的；決定命 運的"
+    },
+    {
+      "word": "Fate",
+      "meaning": "命運；天命"
+    },
+    {
+      "word": "Father-in-law",
+      "meaning": "岳父"
+    },
+    {
+      "word": "Fatigue",
+      "meaning": "疲勞；勞累"
+    },
+    {
+      "word": "Fault",
+      "meaning": "錯誤；失誤"
+    },
+    {
+      "word": "Faulty",
+      "meaning": "有缺點的；不完 美的"
+    },
+    {
+      "word": "Favor",
+      "meaning": "幫助；善意的行 為"
+    },
+    {
+      "word": "Favorable",
+      "meaning": "贊同的；稱 讚的"
+    },
+    {
+      "word": "Favorite",
+      "meaning": "喜愛的；喜歡 的"
+    },
+    {
+      "word": "Fax",
+      "meaning": "傳真"
+    },
+    {
+      "word": "Fear",
+      "meaning": "恐懼；害怕"
+    },
+    {
+      "word": "Feasibility",
+      "meaning": "可行性；可 能性"
+    },
+    {
+      "word": "Feasible",
+      "meaning": "可行的；可實 行的"
+    },
+    {
+      "word": "Feast",
+      "meaning": "盛宴；筵席"
+    },
+    {
+      "word": "Feat",
+      "meaning": "功績；業績"
+    },
+    {
+      "word": "Feature",
+      "meaning": "特徵；特色"
+    },
+    {
+      "word": "Federal",
+      "meaning": "國家的；聯邦 的"
+    },
+    {
+      "word": "Fee",
+      "meaning": "酬金；服務費"
+    },
+    {
+      "word": "Feed",
+      "meaning": "飼料；牧草"
+    },
+    {
+      "word": "Feedback",
+      "meaning": "回饋"
+    },
+    {
+      "word": "Fellow",
+      "meaning": "同伴的；同事的"
+    },
+    {
+      "word": "Fellowship",
+      "meaning": "夥伴關係； 交情"
+    },
+    {
+      "word": "Female",
+      "meaning": "女性"
+    },
+    {
+      "word": "Feminine",
+      "meaning": "女性的；婦 女的"
+    },
+    {
+      "word": "Ferry",
+      "meaning": "渡過；運送"
+    },
+    {
+      "word": "Fertility",
+      "meaning": "肥沃；豐富"
+    },
+    {
+      "word": "Fertilize",
+      "meaning": "使肥沃；施肥"
+    },
+    {
+      "word": "Fertilizer",
+      "meaning": "肥料"
+    },
+    {
+      "word": "Festival",
+      "meaning": "節日"
+    },
+    {
+      "word": "Fetch",
+      "meaning": "拿來；拿給"
+    },
+    {
+      "word": "Fever",
+      "meaning": "發燒，發熱"
+    },
+    {
+      "word": "Fiber",
+      "meaning": "纖維；纖維製品"
+    },
+    {
+      "word": "Fiction",
+      "meaning": "小說；虛構"
+    },
+    {
+      "word": "Field",
+      "meaning": "原野；田地"
+    },
+    {
+      "word": "Fierce",
+      "meaning": "兇猛的；殘酷的； 好鬥的"
+    },
+    {
+      "word": "Fight",
+      "meaning": "戰鬥；打鬥"
+    },
+    {
+      "word": "Figure",
+      "meaning": "外形；體形"
+    },
+    {
+      "word": "File",
+      "meaning": "文件夾"
+    },
+    {
+      "word": "Fill",
+      "meaning": "裝滿；填滿"
+    },
+    {
+      "word": "Film",
+      "meaning": "膠捲影片；影片"
+    },
+    {
+      "word": "Filter",
+      "meaning": "濾器"
+    },
+    {
+      "word": "Final",
+      "meaning": "最後的；最終的"
+    },
+    {
+      "word": "Finalize",
+      "meaning": "完成；結束"
+    },
+    {
+      "word": "Finance",
+      "meaning": "財政；金融"
+    },
+    {
+      "word": "Finish",
+      "meaning": "結束；完結"
+    },
+    {
+      "word": "Finite",
+      "meaning": "有限的"
+    },
+    {
+      "word": "Fire drill",
+      "meaning": "火災避難訓 練；消防演習"
+    },
+    {
+      "word": "Firm",
+      "meaning": "穩固的；牢固的"
+    },
+    {
+      "word": "Fiscal",
+      "meaning": "財政的；金融的"
+    },
+    {
+      "word": "Fit",
+      "meaning": "合身；適合"
+    },
+    {
+      "word": "Fitnes",
+      "meaning": "健康；適當"
+    },
+    {
+      "word": "Fix",
+      "meaning": "修理；修復"
+    },
+    {
+      "word": "Fixation",
+      "meaning": "固定；注視"
+    },
+    {
+      "word": "Fixture",
+      "meaning": "（房屋等的） 固定裝置"
+    },
+    {
+      "word": "Flaw",
+      "meaning": "裂縫；缺點"
+    },
+    {
+      "word": "Flawed",
+      "meaning": "有缺點的；錯 誤的"
+    },
+    {
+      "word": "Flawless",
+      "meaning": "無瑕的；完美 的"
+    },
+    {
+      "word": "Flexibility",
+      "meaning": "靈活性；彈 性"
+    },
+    {
+      "word": "Flight",
+      "meaning": "班機；航班"
+    },
+    {
+      "word": "Fluctuate",
+      "meaning": "波動；變動"
+    },
+    {
+      "word": "Fluctuation",
+      "meaning": "波動；變 動"
+    },
+    {
+      "word": "Fluency",
+      "meaning": "流暢"
+    },
+    {
+      "word": "Fluent",
+      "meaning": "流暢的；順暢的"
+    },
+    {
+      "word": "Focus",
+      "meaning": "焦點；焦距"
+    },
+    {
+      "word": "Fold",
+      "meaning": "折；折疊"
+    },
+    {
+      "word": "Folder",
+      "meaning": "資料夾"
+    },
+    {
+      "word": "Forecast",
+      "meaning": "預報；預測"
+    },
+    {
+      "word": "Foreign",
+      "meaning": "外國的；陌生 的"
+    },
+    {
+      "word": "Foremost",
+      "meaning": "最前的；最 先的"
+    },
+    {
+      "word": "Foresee",
+      "meaning": "預見；預知"
+    },
+    {
+      "word": "Form",
+      "meaning": "形狀；外形"
+    },
+    {
+      "word": "Formal",
+      "meaning": "正式的；禮節 上的"
+    },
+    {
+      "word": "Format",
+      "meaning": "格式"
+    },
+    {
+      "word": "Formatted",
+      "meaning": "格式化了的"
+    },
+    {
+      "word": "Formula",
+      "meaning": "公式"
+    },
+    {
+      "word": "Formulate",
+      "meaning": "使公式化； 用公式表示"
+    },
+    {
+      "word": "Fortunate",
+      "meaning": "幸運的；僥 倖的"
+    },
+    {
+      "word": "Fortunately",
+      "meaning": "幸運地； 僥倖地"
+    },
+    {
+      "word": "Fortune",
+      "meaning": "財產；好運"
+    },
+    {
+      "word": "Forum",
+      "meaning": "討論會；論壇"
+    },
+    {
+      "word": "Forward",
+      "meaning": "向前"
+    },
+    {
+      "word": "Foundation",
+      "meaning": "建立；創 辦；基金會"
+    },
+    {
+      "word": "Founder",
+      "meaning": "創辦人"
+    },
+    {
+      "word": "Fraction",
+      "meaning": "片段；碎片"
+    },
+    {
+      "word": "Frame",
+      "meaning": "架構；骨架"
+    },
+    {
+      "word": "Framework",
+      "meaning": "構造；機 構"
+    },
+    {
+      "word": "Franchise",
+      "meaning": "特許經銷 權；公民權"
+    },
+    {
+      "word": "Franchisor",
+      "meaning": "特許授予人"
+    },
+    {
+      "word": "Frank",
+      "meaning": "坦白的；直率的"
+    },
+    {
+      "word": "Frankly",
+      "meaning": "率直地；坦白 地"
+    },
+    {
+      "word": "Fraud",
+      "meaning": "欺騙；詭計"
+    },
+    {
+      "word": "Fraudulent",
+      "meaning": "欺詐的；欺 騙的"
+    },
+    {
+      "word": "Free",
+      "meaning": "自由的；免費的"
+    },
+    {
+      "word": "Freedom",
+      "meaning": "自由"
+    },
+    {
+      "word": "Freight",
+      "meaning": "貨物"
+    },
+    {
+      "word": "Frequency",
+      "meaning": "頻率"
+    },
+    {
+      "word": "Frequent",
+      "meaning": "頻繁的"
+    },
+    {
+      "word": "Frequently",
+      "meaning": "頻繁地"
+    },
+    {
+      "word": "Frighten",
+      "meaning": "驚恐；害怕"
+    },
+    {
+      "word": "Fuel",
+      "meaning": "燃料"
+    },
+    {
+      "word": "Fueled",
+      "meaning": "加燃料的"
+    },
+    {
+      "word": "Fulfill",
+      "meaning": "執行；履行"
+    },
+    {
+      "word": "Fulfillment",
+      "meaning": "履行；實現"
+    },
+    {
+      "word": "Function",
+      "meaning": "功能；作用"
+    },
+    {
+      "word": "Functioning",
+      "meaning": "運作的"
+    },
+    {
+      "word": "Fund",
+      "meaning": "資金"
+    },
+    {
+      "word": "Fundamental",
+      "meaning": "基礎的； 根本的"
+    },
+    {
+      "word": "Funding",
+      "meaning": "資金；基金"
+    },
+    {
+      "word": "Fundraiser",
+      "meaning": "資金籌集人"
+    },
+    {
+      "word": "Furniture",
+      "meaning": "傢俱；設備"
+    },
+    {
+      "word": "Further",
+      "meaning": "更遠的"
+    }
+  ]
+}

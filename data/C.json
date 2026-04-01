@@ -1,0 +1,1177 @@
+{
+  "letter": "C",
+  "vocabulary": [
+    {
+      "word": "Cab",
+      "meaning": "計程車"
+    },
+    {
+      "word": "Cabin",
+      "meaning": "客艙；駕駛艙"
+    },
+    {
+      "word": "Cabine",
+      "meaning": "櫥；櫃"
+    },
+    {
+      "word": "Cable",
+      "meaning": "纜；索"
+    },
+    {
+      "word": "Cafeteria",
+      "meaning": "自助餐廳"
+    },
+    {
+      "word": "Caffeine",
+      "meaning": "咖啡因"
+    },
+    {
+      "word": "Calcium",
+      "meaning": "鈣"
+    },
+    {
+      "word": "Calculate",
+      "meaning": "計算；算"
+    },
+    {
+      "word": "Calculation",
+      "meaning": "計算；估計"
+    },
+    {
+      "word": "Calculator",
+      "meaning": "計算機"
+    },
+    {
+      "word": "Calendar",
+      "meaning": "日曆"
+    },
+    {
+      "word": "Caliber",
+      "meaning": "口徑；水準，程 度"
+    },
+    {
+      "word": "Call",
+      "meaning": "叫喊；呼叫"
+    },
+    {
+      "word": "Caller",
+      "meaning": "訪問者；探望者"
+    },
+    {
+      "word": "Calling",
+      "meaning": "呼喊；召喚"
+    },
+    {
+      "word": "Calm",
+      "meaning": "鎮靜的；沉著的"
+    },
+    {
+      "word": "Camera",
+      "meaning": "照相機"
+    },
+    {
+      "word": "Camp",
+      "meaning": "營地；帳篷"
+    },
+    {
+      "word": "Campaign",
+      "meaning": "競選；活動"
+    },
+    {
+      "word": "Campus",
+      "meaning": "校園；校區"
+    },
+    {
+      "word": "Cancel",
+      "meaning": "取消；廢除；中 止"
+    },
+    {
+      "word": "Cancellation",
+      "meaning": "取消"
+    },
+    {
+      "word": "Candid",
+      "meaning": "公正的，公平的"
+    },
+    {
+      "word": "Candidate",
+      "meaning": "候選人；候 補者"
+    },
+    {
+      "word": "Capability",
+      "meaning": "能力；才能"
+    },
+    {
+      "word": "Capable",
+      "meaning": "有能力的；能 幹的"
+    },
+    {
+      "word": "Capacity",
+      "meaning": "容量；容積"
+    },
+    {
+      "word": "Capital",
+      "meaning": "首都；資本"
+    },
+    {
+      "word": "Capitalization",
+      "meaning": "資本化； 資本額"
+    },
+    {
+      "word": "Capitalize",
+      "meaning": "利用；供給 （資本）"
+    },
+    {
+      "word": "Capture",
+      "meaning": "捕獲；俘虜"
+    },
+    {
+      "word": "Care",
+      "meaning": "在乎：關心"
+    },
+    {
+      "word": "Career",
+      "meaning": "職業；工作"
+    },
+    {
+      "word": "Careful",
+      "meaning": "小心翼翼的；仔 細的"
+    },
+    {
+      "word": "Carefully",
+      "meaning": "小心翼翼地； 仔細地"
+    },
+    {
+      "word": "Cargo",
+      "meaning": "貨物"
+    },
+    {
+      "word": "Carpet",
+      "meaning": "地毯"
+    },
+    {
+      "word": "Carrier",
+      "meaning": "運送人；搬運人"
+    },
+    {
+      "word": "Carry",
+      "meaning": "運載；搬運；支 撐"
+    },
+    {
+      "word": "Carry out",
+      "meaning": "實行；執行"
+    },
+    {
+      "word": "Cart",
+      "meaning": "小車，手推車"
+    },
+    {
+      "word": "Carton",
+      "meaning": "紙盒；紙板箱"
+    },
+    {
+      "word": "Case",
+      "meaning": "盒；套"
+    },
+    {
+      "word": "Cash",
+      "meaning": "現金；現款"
+    },
+    {
+      "word": "Cast",
+      "meaning": "投；擲；拋"
+    },
+    {
+      "word": "Catalog",
+      "meaning": "目錄；目錄冊"
+    },
+    {
+      "word": "Categorize",
+      "meaning": "將⋯分類"
+    },
+    {
+      "word": "Category",
+      "meaning": "種類；部屬； 類目"
+    },
+    {
+      "word": "Cater",
+      "meaning": "提供飲食；承辦 宴席"
+    },
+    {
+      "word": "Catering",
+      "meaning": "承辦酒席；提 供飲食及服務"
+    },
+    {
+      "word": "Cause",
+      "meaning": "原因；起因"
+    },
+    {
+      "word": "Caution",
+      "meaning": "小心；謹慎"
+    },
+    {
+      "word": "Cautious",
+      "meaning": "十分小心的； 謹慎的"
+    },
+    {
+      "word": "Central",
+      "meaning": "中心的；中央的"
+    },
+    {
+      "word": "Century",
+      "meaning": "世紀；一百年"
+    },
+    {
+      "word": "Ceremony",
+      "meaning": "儀式；典禮"
+    },
+    {
+      "word": "Certain",
+      "meaning": "確鑿的；無疑的"
+    },
+    {
+      "word": "Certainly",
+      "meaning": "無疑地；必 定"
+    },
+    {
+      "word": "Certificate",
+      "meaning": "證明書；執 照"
+    },
+    {
+      "word": "Certify",
+      "meaning": "證明，證實"
+    },
+    {
+      "word": "Chain",
+      "meaning": "鏈條；連鎖；連 續"
+    },
+    {
+      "word": "Challenge",
+      "meaning": "挑戰；提出 異議"
+    },
+    {
+      "word": "Change",
+      "meaning": "改變；更改"
+    },
+    {
+      "word": "Changeable",
+      "meaning": "易變的； 不定的"
+    },
+    {
+      "word": "Chapter",
+      "meaning": "篇章；篇"
+    },
+    {
+      "word": "Character",
+      "meaning": "角色；性格； 特性"
+    },
+    {
+      "word": "Characteristic",
+      "meaning": "特有的； 獨特的"
+    },
+    {
+      "word": "Characterize",
+      "meaning": "具有⋯⋯的特徵；以⋯⋯為特徵"
+    },
+    {
+      "word": "Charge",
+      "meaning": "控告；索價"
+    },
+    {
+      "word": "Chart",
+      "meaning": "圖表；曲線圖"
+    },
+    {
+      "word": "Check",
+      "meaning": "（美）檢查；支 票；帳單"
+    },
+    {
+      "word": "Chef",
+      "meaning": "廚師"
+    },
+    {
+      "word": "Cheque",
+      "meaning": "（英）支票"
+    },
+    {
+      "word": "Choice",
+      "meaning": "選擇；挑選"
+    },
+    {
+      "word": "Choose",
+      "meaning": "選擇；挑選"
+    },
+    {
+      "word": "Chore",
+      "meaning": "例行工作；家務 活"
+    },
+    {
+      "word": "Circle",
+      "meaning": "圓形的東西；圈"
+    },
+    {
+      "word": "Circumspect",
+      "meaning": "慎重的； 謹慎小心的"
+    },
+    {
+      "word": "Circumstance",
+      "meaning": "情況； 環境；情勢"
+    },
+    {
+      "word": "Circumvent",
+      "meaning": "規避；防 止⋯⋯發生"
+    },
+    {
+      "word": "Citation",
+      "meaning": "引用；引證"
+    },
+    {
+      "word": "Citizen",
+      "meaning": "市民；居民"
+    },
+    {
+      "word": "Citizenship",
+      "meaning": "公民權；公 民身分"
+    },
+    {
+      "word": "City",
+      "meaning": "城市；都市"
+    },
+    {
+      "word": "Civic",
+      "meaning": "城市的；市民的"
+    },
+    {
+      "word": "Claim",
+      "meaning": "主張；斷言；聲 稱"
+    },
+    {
+      "word": "Clarify",
+      "meaning": "澄清；闡明"
+    },
+    {
+      "word": "Clause",
+      "meaning": "條款；款"
+    },
+    {
+      "word": "Clear",
+      "meaning": "明亮的；顯然的"
+    },
+    {
+      "word": "Clearance",
+      "meaning": "清除；清掃"
+    },
+    {
+      "word": "Clearly",
+      "meaning": "顯然地；無疑 地；明亮地"
+    },
+    {
+      "word": "Clerk",
+      "meaning": "辦事員；職員"
+    },
+    {
+      "word": "Client",
+      "meaning": "委託人；客戶"
+    },
+    {
+      "word": "Climate",
+      "meaning": "氣候"
+    },
+    {
+      "word": "Climb",
+      "meaning": "爬；攀爬"
+    },
+    {
+      "word": "Clip",
+      "meaning": "剪；修剪"
+    },
+    {
+      "word": "Clock",
+      "meaning": "時鐘"
+    },
+    {
+      "word": "Coach",
+      "meaning": "教練"
+    },
+    {
+      "word": "Cognition",
+      "meaning": "認知；知識"
+    },
+    {
+      "word": "Coherent",
+      "meaning": "一致的；協調 的"
+    },
+    {
+      "word": "Cohesive",
+      "meaning": "凝聚性的； 有結合力的"
+    },
+    {
+      "word": "Coin",
+      "meaning": "硬幣"
+    },
+    {
+      "word": "Coincidence",
+      "meaning": "巧合；符 合"
+    },
+    {
+      "word": "Collaborate",
+      "meaning": "合作；勾 結"
+    },
+    {
+      "word": "Collaboration",
+      "meaning": "合作；勾 結"
+    },
+    {
+      "word": "Collateral",
+      "meaning": "並行的；附 屬的"
+    },
+    {
+      "word": "Colleague",
+      "meaning": "同事；同僚"
+    },
+    {
+      "word": "Collect",
+      "meaning": "收集；採集"
+    },
+    {
+      "word": "Collectible",
+      "meaning": "可收集的"
+    },
+    {
+      "word": "Collection",
+      "meaning": "採集；收取"
+    },
+    {
+      "word": "College",
+      "meaning": "大學；學院"
+    },
+    {
+      "word": "Collide",
+      "meaning": "碰撞；相撞"
+    },
+    {
+      "word": "Combination",
+      "meaning": "結合；聯 合"
+    },
+    {
+      "word": "Combine",
+      "meaning": "結合；聯合"
+    },
+    {
+      "word": "Come",
+      "meaning": "來；來到"
+    },
+    {
+      "word": "Come across",
+      "meaning": "碰見； 被理解"
+    },
+    {
+      "word": "Comfort",
+      "meaning": "安慰；慰問"
+    },
+    {
+      "word": "Comfortable",
+      "meaning": "舒適的； 舒服的"
+    },
+    {
+      "word": "Comforting",
+      "meaning": "令人欣慰的"
+    },
+    {
+      "word": "Command",
+      "meaning": "指揮；控制"
+    },
+    {
+      "word": "Comment",
+      "meaning": "註釋；評論"
+    },
+    {
+      "word": "Commentary",
+      "meaning": "評論"
+    },
+    {
+      "word": "Commerce",
+      "meaning": "商業；貿易"
+    },
+    {
+      "word": "Commercial",
+      "meaning": "商業的； 商務的"
+    },
+    {
+      "word": "Commission",
+      "meaning": "佣金；委 任"
+    },
+    {
+      "word": "Commit",
+      "meaning": "犯（罪）；做 （錯事等）"
+    },
+    {
+      "word": "Commitment",
+      "meaning": "託付；交 託"
+    },
+    {
+      "word": "Committed",
+      "meaning": "忠誠的，堅 定的"
+    },
+    {
+      "word": "Commodity",
+      "meaning": "商品；日 用品"
+    },
+    {
+      "word": "Common",
+      "meaning": "普通的；常見 的"
+    },
+    {
+      "word": "Communication",
+      "meaning": "溝通； 交流"
+    },
+    {
+      "word": "Commute",
+      "meaning": "通勤；替代； 代償"
+    },
+    {
+      "word": "Commuter",
+      "meaning": "通勤者"
+    },
+    {
+      "word": "Company",
+      "meaning": "陪伴；公司"
+    },
+    {
+      "word": "Comparatively",
+      "meaning": "對比 地；比較地"
+    },
+    {
+      "word": "Compare",
+      "meaning": "比較；對照"
+    },
+    {
+      "word": "Comparison",
+      "meaning": "比較；對 照"
+    },
+    {
+      "word": "Compatible",
+      "meaning": "能共處的； 可並立的"
+    },
+    {
+      "word": "Compel",
+      "meaning": "強迫；強求"
+    },
+    {
+      "word": "Compensate",
+      "meaning": "補償；賠 償"
+    },
+    {
+      "word": "Compensation",
+      "meaning": "補償； 賠償"
+    },
+    {
+      "word": "Compete",
+      "meaning": "對抗；競爭"
+    },
+    {
+      "word": "Competent",
+      "meaning": "有能力的； 能勝任的"
+    },
+    {
+      "word": "Competition",
+      "meaning": "比賽；競 賽"
+    },
+    {
+      "word": "Competitive",
+      "meaning": "競爭性的； 好競爭的"
+    },
+    {
+      "word": "Competitor",
+      "meaning": "競爭者；對 手"
+    },
+    {
+      "word": "Complain",
+      "meaning": "抱怨"
+    },
+    {
+      "word": "Complaint",
+      "meaning": "抱怨"
+    },
+    {
+      "word": "Complete",
+      "meaning": "競爭；比賽"
+    },
+    {
+      "word": "Completion",
+      "meaning": "完成；結 束"
+    },
+    {
+      "word": "Complex",
+      "meaning": "複雜的；錯綜 複雜的"
+    },
+    {
+      "word": "Compliant",
+      "meaning": "順從的；應 允的"
+    },
+    {
+      "word": "Complicate",
+      "meaning": "使複雜化； 使費解"
+    },
+    {
+      "word": "Complicated",
+      "meaning": "複雜的； 難懂的"
+    },
+    {
+      "word": "Compliment",
+      "meaning": "稱讚：讚 美"
+    },
+    {
+      "word": "Comply",
+      "meaning": "依從；順從"
+    },
+    {
+      "word": "Component",
+      "meaning": "構成要素； 零件"
+    },
+    {
+      "word": "Compose",
+      "meaning": "作（詩，曲 等）；使安定"
+    },
+    {
+      "word": "Composition",
+      "meaning": "寫作；作 曲"
+    },
+    {
+      "word": "Composure",
+      "meaning": "平靜；鎮 靜"
+    },
+    {
+      "word": "Comprehend",
+      "meaning": "理解；了 解"
+    },
+    {
+      "word": "Comprehensive",
+      "meaning": "廣泛 的；無所不包的"
+    },
+    {
+      "word": "Comprise",
+      "meaning": "包含；包括"
+    },
+    {
+      "word": "Compromise",
+      "meaning": "妥協；和 解"
+    },
+    {
+      "word": "Compute",
+      "meaning": "計算；估算"
+    },
+    {
+      "word": "Conceal",
+      "meaning": "隱藏；隱瞞"
+    },
+    {
+      "word": "Conceive",
+      "meaning": "想像；設想"
+    },
+    {
+      "word": "Concentrate",
+      "meaning": "集中；聚 集；全神貫注"
+    },
+    {
+      "word": "Concept",
+      "meaning": "概念；觀念"
+    },
+    {
+      "word": "Concern",
+      "meaning": "關於；涉及"
+    },
+    {
+      "word": "Concerning",
+      "meaning": "關於"
+    },
+    {
+      "word": "Conclude",
+      "meaning": "結束；推斷 出"
+    },
+    {
+      "word": "Conclusion",
+      "meaning": "結論"
+    },
+    {
+      "word": "Concrete",
+      "meaning": "有形的；實在 的"
+    },
+    {
+      "word": "Concur",
+      "meaning": "同意；一致"
+    },
+    {
+      "word": "Condition",
+      "meaning": "情況；狀況"
+    },
+    {
+      "word": "Conduct",
+      "meaning": "帶領；實施"
+    },
+    {
+      "word": "Conference",
+      "meaning": "會議"
+    },
+    {
+      "word": "Confident",
+      "meaning": "有自信的； 確信的"
+    },
+    {
+      "word": "Confidential",
+      "meaning": "祕密的； 機密的"
+    },
+    {
+      "word": "Confirm",
+      "meaning": "證實；確定"
+    },
+    {
+      "word": "Confirmation",
+      "meaning": "確定；確 證"
+    },
+    {
+      "word": "Confuse",
+      "meaning": "使困惑；混淆"
+    },
+    {
+      "word": "Confusion",
+      "meaning": "混亂；騷動"
+    },
+    {
+      "word": "Conscious",
+      "meaning": "神志清醒 的；有知覺的"
+    },
+    {
+      "word": "Consciously",
+      "meaning": "有意識 地；自覺地"
+    },
+    {
+      "word": "Consciousness",
+      "meaning": "意念； 意識"
+    },
+    {
+      "word": "Consecutive",
+      "meaning": "連續不斷 的；連貫的"
+    },
+    {
+      "word": "Consequently",
+      "meaning": "結果； 因此；必然地"
+    },
+    {
+      "word": "Conservative",
+      "meaning": "保守的； 守舊的"
+    },
+    {
+      "word": "Conserve",
+      "meaning": "保存；保護"
+    },
+    {
+      "word": "Consider",
+      "meaning": "考慮；細想"
+    },
+    {
+      "word": "Consideration",
+      "meaning": "體貼； 動機；原因"
+    },
+    {
+      "word": "Considering",
+      "meaning": "就⋯⋯而論；考慮到"
+    },
+    {
+      "word": "Consist",
+      "meaning": "組成；構成"
+    },
+    {
+      "word": "Consistency",
+      "meaning": "一致；一 貫"
+    },
+    {
+      "word": "Consistent",
+      "meaning": "始終如一 的；前後一致的"
+    },
+    {
+      "word": "Consistently",
+      "meaning": "一貫地； 固守地"
+    },
+    {
+      "word": "Constant",
+      "meaning": "固定的；不變 的"
+    },
+    {
+      "word": "Constrain",
+      "meaning": "強迫；迫使"
+    },
+    {
+      "word": "Constraint",
+      "meaning": "約束；限制"
+    },
+    {
+      "word": "Construction",
+      "meaning": "建造；建 設"
+    },
+    {
+      "word": "Consultancy",
+      "meaning": "諮詢公 司；顧問公司"
+    },
+    {
+      "word": "Consultant",
+      "meaning": "顧問；諮詢 者"
+    },
+    {
+      "word": "Consume",
+      "meaning": "消耗；花費"
+    },
+    {
+      "word": "Consumer",
+      "meaning": "消費者"
+    },
+    {
+      "word": "Consumption",
+      "meaning": "消費"
+    },
+    {
+      "word": "Contact",
+      "meaning": "接觸；交往； 聯繫"
+    },
+    {
+      "word": "Contain",
+      "meaning": "包含；容納"
+    },
+    {
+      "word": "Contemporary",
+      "meaning": "當代的； 同時代的"
+    },
+    {
+      "word": "Content",
+      "meaning": "滿足"
+    },
+    {
+      "word": "Contest",
+      "meaning": "競爭；角逐"
+    },
+    {
+      "word": "Context",
+      "meaning": "來龍去脈；背 景"
+    },
+    {
+      "word": "Continue",
+      "meaning": "繼續；持續"
+    },
+    {
+      "word": "Continuity",
+      "meaning": "連續性；持 續性"
+    },
+    {
+      "word": "Continuous",
+      "meaning": "連續的； 不斷的"
+    },
+    {
+      "word": "Contract",
+      "meaning": "合約"
+    },
+    {
+      "word": "Contractor",
+      "meaning": "立契約者； 承包人"
+    },
+    {
+      "word": "Contrary",
+      "meaning": "相反的；對立 的"
+    },
+    {
+      "word": "Control",
+      "meaning": "控制；支配"
+    },
+    {
+      "word": "Controlling",
+      "meaning": "管理的；控 制的"
+    },
+    {
+      "word": "Convenience",
+      "meaning": "便利；方 便"
+    },
+    {
+      "word": "Convenient",
+      "meaning": "便利的： 方便的"
+    },
+    {
+      "word": "Convention",
+      "meaning": "會議；大 會；集合"
+    },
+    {
+      "word": "Conventional",
+      "meaning": "習慣的； 慣例的"
+    },
+    {
+      "word": "Conversation",
+      "meaning": "會話；對 話"
+    },
+    {
+      "word": "Convey",
+      "meaning": "告知；傳達"
+    },
+    {
+      "word": "Conviction",
+      "meaning": "定罪；確信"
+    },
+    {
+      "word": "Convince",
+      "meaning": "說服"
+    },
+    {
+      "word": "Cooperation",
+      "meaning": "合作；協 力"
+    },
+    {
+      "word": "Coordinate",
+      "meaning": "協調；調節"
+    },
+    {
+      "word": "Cope",
+      "meaning": "應付；處理"
+    },
+    {
+      "word": "Copy",
+      "meaning": "抄寫；複製"
+    },
+    {
+      "word": "Cordially",
+      "meaning": "熱誠地；誠 摯地"
+    },
+    {
+      "word": "Corner",
+      "meaning": "角落"
+    },
+    {
+      "word": "Corporate",
+      "meaning": "全體的；共 同的"
+    },
+    {
+      "word": "Correct",
+      "meaning": "正確的；對的"
+    },
+    {
+      "word": "Corrupt",
+      "meaning": "腐敗的，貪汙 的"
+    },
+    {
+      "word": "Corruption",
+      "meaning": "墮落；腐化"
+    },
+    {
+      "word": "Cost",
+      "meaning": "花費；付出"
+    },
+    {
+      "word": "Council",
+      "meaning": "會議；議事"
+    },
+    {
+      "word": "Counsel",
+      "meaning": "商議；審議"
+    },
+    {
+      "word": "Counter",
+      "meaning": "反方向地，相 反地"
+    },
+    {
+      "word": "Couple",
+      "meaning": "情侶；夫妻"
+    },
+    {
+      "word": "Coupon",
+      "meaning": "贈券；減價優 待券"
+    },
+    {
+      "word": "Courier",
+      "meaning": "信差；導遊； 情報員"
+    },
+    {
+      "word": "Course",
+      "meaning": "路線；方向；課 程；系列"
+    },
+    {
+      "word": "Court",
+      "meaning": "法庭；法院"
+    },
+    {
+      "word": "Courteously",
+      "meaning": "有禮貌 地；親切地"
+    },
+    {
+      "word": "Courtesy",
+      "meaning": "禮貌；殷勤"
+    },
+    {
+      "word": "Cover",
+      "meaning": "遮蓋；覆蓋"
+    },
+    {
+      "word": "Coverage",
+      "meaning": "覆蓋；覆蓋 範圍"
+    },
+    {
+      "word": "Crack",
+      "meaning": "裂縫；裂痕"
+    },
+    {
+      "word": "Craft",
+      "meaning": "工藝，手藝"
+    },
+    {
+      "word": "Crafted",
+      "meaning": "製作的；工藝 的"
+    },
+    {
+      "word": "Crane",
+      "meaning": "鶴"
+    },
+    {
+      "word": "Crash",
+      "meaning": "碰撞；倒下"
+    },
+    {
+      "word": "Create",
+      "meaning": "創造；製作"
+    },
+    {
+      "word": "Creation",
+      "meaning": "作品；製作物"
+    },
+    {
+      "word": "Creative",
+      "meaning": "有創意的：創 新的"
+    },
+    {
+      "word": "Creativity",
+      "meaning": "創意；創造 力"
+    },
+    {
+      "word": "Creature",
+      "meaning": "生物；動物"
+    },
+    {
+      "word": "Credential",
+      "meaning": "憑據；證書"
+    },
+    {
+      "word": "Credible",
+      "meaning": "可信的；可靠 的"
+    },
+    {
+      "word": "Credit",
+      "meaning": "賒帳；信譽；功 勞"
+    },
+    {
+      "word": "Creditor",
+      "meaning": "債權人；貸方"
+    },
+    {
+      "word": "Crew",
+      "meaning": "工作人員；船員"
+    },
+    {
+      "word": "Crime",
+      "meaning": "犯罪；罪刑"
+    },
+    {
+      "word": "Criminal",
+      "meaning": "罪犯"
+    },
+    {
+      "word": "Crisis",
+      "meaning": "困難；危及"
+    },
+    {
+      "word": "Criterion",
+      "meaning": "標準；準則"
+    },
+    {
+      "word": "Critic",
+      "meaning": "評論家"
+    },
+    {
+      "word": "Critical",
+      "meaning": "批判的；評論的"
+    },
+    {
+      "word": "Criticize",
+      "meaning": "批判；評論"
+    },
+    {
+      "word": "Crop",
+      "meaning": "作物：莊稼"
+    },
+    {
+      "word": "Cross",
+      "meaning": "橫穿；渡過"
+    },
+    {
+      "word": "Crowd",
+      "meaning": "群眾；觀眾"
+    },
+    {
+      "word": "Crowded",
+      "meaning": "擁擠的；滿的"
+    },
+    {
+      "word": "Crucial",
+      "meaning": "重要的；嚴酷的"
+    },
+    {
+      "word": "Cruise",
+      "meaning": "巡航；航遊"
+    },
+    {
+      "word": "Cuisine",
+      "meaning": "烹飪；烹調法； 菜餚"
+    },
+    {
+      "word": "Cupboard",
+      "meaning": "食櫥；碗櫃"
+    },
+    {
+      "word": "Cure",
+      "meaning": "治療；痊癒"
+    },
+    {
+      "word": "Curious",
+      "meaning": "好奇的"
+    },
+    {
+      "word": "Currency",
+      "meaning": "通貨；貨幣"
+    },
+    {
+      "word": "Current",
+      "meaning": "現時的；當前 的"
+    },
+    {
+      "word": "Cushion",
+      "meaning": "墊子；坐墊"
+    },
+    {
+      "word": "Custom",
+      "meaning": "習俗；慣例"
+    },
+    {
+      "word": "Customer",
+      "meaning": "顧客；買主"
+    },
+    {
+      "word": "Customize",
+      "meaning": "訂做；客製 化"
+    },
+    {
+      "word": "Customs",
+      "meaning": "關稅；海關"
+    },
+    {
+      "word": "Cutback",
+      "meaning": "減少；剪修新 芽"
+    },
+    {
+      "word": "Cycle",
+      "meaning": "週期；循環"
+    }
+  ]
+}
